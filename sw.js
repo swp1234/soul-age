@@ -1,4 +1,4 @@
-const CACHE_NAME = 'soul-age-v3-bridge225';
+const CACHE_NAME = 'soul-age-v4-bridge225';
 const urlsToCache = [
   './',
   './index.html',
