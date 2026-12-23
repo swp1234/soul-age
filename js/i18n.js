@@ -52,6 +52,7 @@ class I18n {
         }
         if (updateHistory && targetHref) {
             const nextUrl = new URL(targetHref);
+                nextUrl.search = lang === 'en' ? '' : `?lang=${lang}`;
             nextUrl.hash = currentUrl.hash;
             if (currentUrl.pathname !== nextUrl.pathname || currentUrl.search !== nextUrl.search || currentUrl.hash !== nextUrl.hash) {
                 window.history.replaceState({}, '', nextUrl.pathname + nextUrl.search + nextUrl.hash);

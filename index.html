@@ -22,19 +22,8 @@
     <meta name="twitter:image" content="https://dopabrain.com/portal/img/og/soul-age.png">
 
     <link rel="canonical" href="https://dopabrain.com/soul-age/">
-    <link rel="alternate" hreflang="ko" href="https://dopabrain.com/soul-age/?lang=ko">
-    <link rel="alternate" hreflang="en" href="https://dopabrain.com/soul-age/">
-    <link rel="alternate" hreflang="ja" href="https://dopabrain.com/soul-age/?lang=ja">
-    <link rel="alternate" hreflang="zh" href="https://dopabrain.com/soul-age/?lang=zh">
-    <link rel="alternate" hreflang="es" href="https://dopabrain.com/soul-age/?lang=es">
-    <link rel="alternate" hreflang="pt" href="https://dopabrain.com/soul-age/?lang=pt">
-    <link rel="alternate" hreflang="de" href="https://dopabrain.com/soul-age/?lang=de">
-    <link rel="alternate" hreflang="fr" href="https://dopabrain.com/soul-age/?lang=fr">
-    <link rel="alternate" hreflang="hi" href="https://dopabrain.com/soul-age/?lang=hi">
-    <link rel="alternate" hreflang="ru" href="https://dopabrain.com/soul-age/?lang=ru">
-    <link rel="alternate" hreflang="id" href="https://dopabrain.com/soul-age/?lang=id">
-    <link rel="alternate" hreflang="tr" href="https://dopabrain.com/soul-age/?lang=tr">
-    <link rel="alternate" hreflang="x-default" href="https://dopabrain.com/soul-age/">
+<link rel="alternate" hreflang="en" href="https://dopabrain.com/soul-age/">
+<link rel="alternate" hreflang="x-default" href="https://dopabrain.com/soul-age/">
     <link rel="alternate" type="application/rss+xml" title="DopaBrain Guides RSS" href="https://dopabrain.com/portal/blog/feed.xml">
 
     <script src="/portal/js/ad-loader.js"></script>
@@ -128,12 +117,6 @@
     (function () {
         var lang = new URLSearchParams(window.location.search).get('lang');
         if (!lang) return;
-        var target = document.querySelector('link[rel="alternate"][hreflang="' + lang + '"]');
-        if (!target) return;
-        var canonical = document.querySelector('link[rel="canonical"]');
-        if (canonical) canonical.href = target.href;
-        var ogUrl = document.querySelector('meta[property="og:url"]');
-        if (ogUrl) ogUrl.content = target.href;
         document.documentElement.lang = lang;
     })();
     </script>
@@ -259,7 +242,7 @@
                                 <p class="next-step-desc" data-i18n="nextStep.desc">Bridge your soul perspective with your long-term priorities and energy direction in 8 questions.</p>
                             </div>
                         </div>
-                        <a href="/future-self/?lang=en&amp;start=1&amp;source=soul_age_result" class="next-step-cta" id="nextStepCta" data-i18n="nextStep.cta">Explore Future Self &rarr;</a>
+                        <a href="/future-self/?lang=en&amp;start=1&amp;source=soul_age_result" class="next-step-cta" id="nextStepCta" data-i18n="nextStep.cta">Explore Future Self →</a>
                     </div>
 
                     <div class="curated-resources-card" id="curated-resources-card">
@@ -293,7 +276,7 @@
                             </a>
                             <a href="/portal/tools/emotion-regulation-planner.html" class="related-card" style="--card-color: #e74c3c">
                                 <span class="related-emoji">🧘</span>
-                                <span class="related-name" data-i18n="related.EmotionRegulationPlannerName">Emotion Regulation Planner</span>
+                                <span class="related-name" data-i18n="related.EmotionRegulationPlannerName">Emotion Regulation Action Planner</span>
                             </a>
                             <a href="/love-language/" class="related-card" style="--card-color: #20b2aa">
                                 <span class="related-emoji">💌</span>
@@ -301,7 +284,7 @@
                             </a>
                             <a href="/future-self/" class="related-card" style="--card-color: #9b59b6">
                                 <span class="related-emoji">🔮</span>
-                                <span class="related-name" data-i18n="related.FutureSelfName">Future Self</span>
+                                <span class="related-name" data-i18n="related.FutureSelfName">10 Years From Now</span>
                             </a>
                         </div>
                     </div>
