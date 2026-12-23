@@ -153,7 +153,9 @@
     "dailyTarot": "Таро дня",
     "animalPersonality": "Животный психотип",
     "loveLanguage": "Языки любви",
-    "dreamFortune": "Сонник"
+    "dreamFortune": "Сонник",
+    "EmotionRegulationPlannerName": "Планировщик регуляции эмоций",
+    "FutureSelfName": "10 лет спустя"
   },
   "share": {
     "title": "Поделитесь возрастом души",

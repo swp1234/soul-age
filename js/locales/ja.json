@@ -153,7 +153,9 @@
     "dailyTarot": "今日のタロット",
     "animalPersonality": "動物性格診断",
     "loveLanguage": "愛の言語",
-    "dreamFortune": "夢占い"
+    "dreamFortune": "夢占い",
+    "EmotionRegulationPlannerName": "感情調整アクションプランナー",
+    "FutureSelfName": "10年後のあなた"
   },
   "share": {
     "title": "魂の年齢をシェア",

@@ -153,7 +153,9 @@
     "dailyTarot": "Tarot du Jour",
     "animalPersonality": "Personnalité Animale",
     "loveLanguage": "Langage Amour",
-    "dreamFortune": "Rêves"
+    "dreamFortune": "Rêves",
+    "EmotionRegulationPlannerName": "Planificateur de régulation émotionnelle",
+    "FutureSelfName": "10 Ans Plus Tard"
   },
   "share": {
     "title": "Partagez l'âge de votre âme",

@@ -153,7 +153,9 @@
     "dailyTarot": "Tages-Tarot",
     "animalPersonality": "Tier-Persönlichkeit",
     "loveLanguage": "Liebessprache",
-    "dreamFortune": "Traumdeutung"
+    "dreamFortune": "Traumdeutung",
+    "EmotionRegulationPlannerName": "Planer zur Emotionsregulation",
+    "FutureSelfName": "In 10 Jahren"
   },
   "share": {
     "title": "Teile dein Seelenalter",
