@@ -1,4 +1,4 @@
-const CACHE_NAME = 'soul-age-v6-fortune-theme';
+const CACHE_NAME = 'soul-age-v7-fortune-theme';
 const urlsToCache = [
   './',
   './index.html',
