@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "¿Cuántos años tiene tu alma? Test gratuito | DopaBrain",
-    "description": "¡Descubre la verdadera edad de tu alma con 12 preguntas espirituales! Test gratuito, resultados instantáneos."
+    "description": "Responde 12 preguntas y un gato te cuenta, en forma de cuento, cuántos años tiene tu alma. También te señala tu respuesta más joven y la más vieja. Test gratis, solo por diversión."
   },
   "a11y": {
     "skip": "Saltar al contenido"
@@ -104,48 +104,38 @@
       "name": "Alma Infantil",
       "emoji": "👶",
       "age": "~500 años",
-      "desc": "¡Tu alma es fresca y nueva! Experimentas la vida con pura emoción y asombro. Todo es una aventura y te lanzas al mundo con una curiosidad intrépida.",
-      "good": "Empiezas sin miedo y disfrutas de lo pequeño.",
-      "try": "Termina una cosa antes de empezar la siguiente."
+      "desc": "Esta alma vive en la primera página del cuento del gato. Sin al menos una respuesta de 1 punto no se llega aquí, así que en alguna pregunta saliste corriendo hacia la diversión."
     },
     "young": {
       "name": "Alma Joven",
       "emoji": "⚡",
       "age": "~3,000 años",
-      "desc": "Tu alma es ambiciosa y decidida. Estás aquí para demostrar tu valor y dejar tu marca en el mundo. El éxito, los logros y el reconocimiento alimentan tu fuego.",
-      "good": "Te pones una meta y sigues avanzando.",
-      "try": "Deja una tarde sin plan ni meta."
+      "desc": "En el cuento del gato, esta alma acaba de echarse al camino. La página se abre cuando tus respuestas dan una media de 2 puntos o algo más."
     },
     "mature": {
       "name": "Alma Madura",
       "emoji": "🌿",
       "age": "~10,000 años",
-      "desc": "Tu alma ha vivido muchas vidas. Buscas conexiones profundas, comprendes emociones complejas y valoras el crecimiento personal sobre el éxito material.",
-      "good": "Escuchas y notas lo que otros no dicen.",
-      "try": "Di lo que necesitas antes de ayudar a otra persona."
+      "desc": "Esta alma vive justo en la mitad del cuento del gato. Tu total queda en el centro de la escala, donde las respuestas jóvenes y las viejas tiran cada una de su lado."
     },
     "old": {
       "name": "Alma Vieja",
       "emoji": "🦉",
       "age": "~35,000 años",
-      "desc": "Tu alma lleva sabiduría antigua. Ves el panorama general, valoras la paz sobre la ambición y a menudo sientes que no perteneces del todo a este mundo moderno.",
-      "good": "Mantienes la calma cuando otros corren.",
-      "try": "Di que sí a algo que nunca has hecho."
+      "desc": "Hacia el final del cuento del gato, esta alma se ha quedado con el sitio junto al fuego. Se llega cuando la media de tus respuestas ronda los 3 puntos."
     },
     "transcendent": {
       "name": "Alma Trascendente",
       "emoji": "✨",
       "age": "~100,000+ años",
-      "desc": "Tu alma está cerca del final de su viaje terrenal. Existes entre mundos, ves a través de las ilusiones e irradias una calma que otros pueden sentir.",
-      "good": "Sueltas lo que a otros no les deja dormir.",
-      "try": "Comparte una preocupación con un amigo en vez de resolverla a solas."
+      "desc": "El alma de la última página del cuento del gato. Sin al menos una respuesta de 4 puntos no se llega aquí. Lo de sentarse en la luna, claro, es inventado."
     }
   },
   "result": {
     "title": "La Edad de tu Alma",
     "years": "años",
     "retake": "Repetir Test",
-    "reflectionNote": "Auto-reflexión educativa basada en perspectivas arquetípicas. No es un diagnóstico clínico."
+    "reflectionNote": "Un test con cuento, solo por diversión. No es una prueba psicológica ni un diagnóstico, y la edad de un alma no se puede medir de verdad."
   },
   "share": {
     "copied": "¡Copiado!"
@@ -156,17 +146,17 @@
   "about": {
     "toggle": "Sobre el Test de Edad del Alma",
     "heading1": "Cómo funciona el test",
-    "text1": "El test presenta 12 preguntas sobre tu visión del mundo, valores e instintos. Cada pregunta ofrece 4 respuestas que representan diferentes niveles de madurez del alma.",
-    "heading2": "Comprendiendo los niveles",
-    "text2": "El concepto de edad del alma proviene de la filosofía espiritual. Este test es para entretenimiento y autorreflexión.",
-    "boundary": "Nota Educativa: La prueba de la edad del alma es un marco de autorreflexión inspirado en la psicología transpersonal y no constituye un diagnóstico clínico.",
+    "text1": "Son 12 preguntas. Cada respuesta vale de 1 a 4 puntos: 1 para la que sale corriendo a probar, 4 para la que da un paso atrás y mira. Se suman las 12 respuestas y el total elige una de las cinco almas.",
+    "heading2": "¿De dónde sale la idea de la edad del alma?",
+    "text2": "La idea de que el alma crece a lo largo de muchas vidas viene de libros espirituales. Es una historia, no un hecho comprobado. Aquí un gato la toma prestada para hablarte de las respuestas que elegiste.",
+    "boundary": "Este test es para divertirse y mirar un momento lo que uno elige. La puntuación es solo la suma de tus respuestas. No mide la personalidad ni la salud mental.",
     "faqTitle": "Preguntas Frecuentes (FAQ)",
-    "faq1Q": "Q: ¿Cuáles son las 5 etapas del alma?",
-    "faq1A": "A: Alma Infantil, Alma Joven, Alma Madura, Alma Vieja, Alma Trascendente.",
-    "faq2Q": "Q: ¿Cómo miden las 12 preguntas la madurez espiritual?",
-    "faq2A": "A: Analizan cómo procesas el conflicto, la soledad y la empatía, identificando la motivación esencial que guía tus elecciones de vida.",
+    "faq1Q": "Q: ¿Cuántos puntos tiene cada alma?",
+    "faq1A": "A: Alma Infantil (12–23), Alma Joven (24–28), Alma Madura (29–32), Alma Vieja (33–36), Alma Trascendente (37–48)",
+    "faq2Q": "Q: ¿Cómo se calcula el resultado?",
+    "faq2A": "A: Sumamos los puntos de cada respuesta, de 1 a 4. El total va de 12 a 48 y decide el alma y su edad. El texto depende de cuántas respuestas de cada tipo elegiste y de cuáles fueron exactamente.",
     "faq3Q": "Q: ¿Está vinculada la edad del alma a la edad biológica o al CI?",
-    "faq3A": "A: No. La edad del alma refleja una perspectiva existencial independiente de los años cumplidos o la inteligencia académica.",
+    "faq3A": "A: No. Es una edad de cuento hecha con los puntos de tus respuestas. Si otro día respondes distinto, la edad también cambia.",
     "faq4Q": "Q: ¿Se guardan mis respuestas o resultados?",
     "faq4A": "A: Jamás. Todas las evaluaciones se calculan 100% de manera local y confidencial en su navegador.",
     "reviewDate": "Última actualización: diciembre de 2026",
@@ -184,9 +174,8 @@
   },
   "v2": {
     "back": "Pregunta anterior",
-    "seen": "Lo que tu alma ya ha visto",
+    "seen": "Escenas que habría visto un alma de esta edad",
     "ago": "hace unos {n} años",
-    "good": "Se te da bien",
     "try": "Prueba esta semana",
     "pair": "Compara con un amigo",
     "pairLead": "¿Qué alma tiene tu amigo? Tu elección se queda en esta página.",
@@ -236,6 +225,166 @@
       "zodiac": {
         "name": "Compatibilidad Zodiacal",
         "line": "Verifica tu compatibilidad zodiacal"
+      }
+    }
+  },
+  "read": {
+    "lean": [
+      "Aventura",
+      "Logro",
+      "Vínculo",
+      "Contemplación"
+    ],
+    "note": [
+      "parece divertido, pues vamos",
+      "construir y llegar",
+      "las personas y lo que sienten por dentro",
+      "un paso atrás para mirar"
+    ],
+    "points": [
+      "1 punto",
+      "2 puntos",
+      "3 puntos",
+      "4 puntos"
+    ],
+    "counts": "Adónde fueron tus 12 respuestas",
+    "sum": "Total: {sum} puntos. Esta alma va de {from} a {to}.",
+    "gapTitle": "Tu respuesta más joven y la más vieja",
+    "young": "La más joven",
+    "old": "La más vieja",
+    "why": "Las respuestas que dieron este resultado",
+    "all": "Leer las 12 respuestas",
+    "solo": {
+      "a": "La Aventura corre delante y lo demás recupera el aliento muy atrás. Son respuestas de abrir la puerta y salir.",
+      "b": "El Logro lleva la bandera. Si alguien lo llama, estas respuestas contestan: «Espera, que termino esto».",
+      "c": "El Vínculo se sentó en primera fila. Una y otra vez elegiste con quién y cómo se siente, más que qué se hace.",
+      "d": "La Contemplación se quedó con la ventana más alta. Mientras los demás corren, estas respuestas solo mueven la cola."
+    },
+    "pair": {
+      "ab": "Saltas porque parece divertido y, ya dentro, quieres ganar. Esta mezcla cuelga un marcador hasta en el recreo.",
+      "ac": "Primero sales disparado y luego vuelves a preguntar quién se apunta. La Aventura va delante, pero estas respuestas tienen pocas ganas de irse solas.",
+      "ad": "Corres por toda la casa y de pronto te quedas mirando por la ventana. Arranques rápidos con huecos de silencio en medio.",
+      "ba": "Te pones una meta y vas por el atajo raro. Llegarás arriba, pero por la escalera más entretenida.",
+      "bc": "Primero va lo que quieres conseguir, y al lado hay un asiento guardado para alguien. Seguro que ya sabes a quién llamarías primero con una buena noticia.",
+      "bd": "Haces lo que toca mientras te preguntas de qué va todo esto. Patas ocupadas y cola tranquila en el mismo gato.",
+      "ca": "Primero cuidas a los tuyos y después te los llevas de paseo. Con esta mezcla, las charlas profundas se tienen andando.",
+      "cb": "Aquí el cariño viene con lista de tareas. Estas respuestas no se quedan en la preocupación: arreglan algo.",
+      "cd": "Escuchas mucho rato y en casa le das otra vuelta a solas. En estas respuestas la charla termina, pero no en tu cabeza.",
+      "da": "Estás en silencio junto a la ventana hasta que pasa una mariposa. La calma va delante, pero la curiosidad tiene su propio interruptor.",
+      "db": "Miras de lejos y te mueves solo cuando importa. Casi todo son respuestas tranquilas, con algún objetivo muy claro en medio.",
+      "dc": "Das un paso atrás sin dar la espalda a la gente. Primero un rato a solas y después un sitio junto a alguien cercano."
+    },
+    "tie": {
+      "ab": "Aventura y Logro empataron. Una pata dice que a jugar, la otra que a terminar, y las dos quieren ir primero.",
+      "ac": "Aventura y Vínculo empataron. Irse y quedarse cerca pesan lo mismo, así que la respuesta sale como «vente conmigo».",
+      "ad": "Aventura y Contemplación empataron. Una parte corre por el tejado y la otra está tumbada en el mismo tejado contando estrellas.",
+      "bc": "Logro y Vínculo empataron. Quieres llegar antes que nadie, pero no dejas de mirar atrás por si viene tu amigo.",
+      "bd": "Logro y Contemplación empataron. A mitad del árbol, el gato no sabe si seguir subiendo o disfrutar de la vista.",
+      "cd": "Vínculo y Contemplación empataron. Hay días de estar en un regazo y días de estar dentro del armario."
+    },
+    "mixed": {
+      "a": "Logro, Vínculo y Contemplación salen casi a partes iguales y la Aventura es la que menos. Entre cuidar, construir y pensar, los planes sorpresa se fueron a la última fila.",
+      "b": "Aventura, Vínculo y Contemplación salen casi a partes iguales y el Logro es el que menos. Dejaste el marcador en casa para jugar, ver gente y soñar despierto.",
+      "c": "Aventura, Logro y Contemplación salen casi a partes iguales y el Vínculo es el que menos. Como un gato que se entretiene solo y también descansa solo.",
+      "d": "Aventura, Logro y Vínculo salen casi a partes iguales y la Contemplación es la que menos. Hay tanto que hacer, jugar y visitar que nadie mira por la ventana."
+    },
+    "even": "Los cuatro lados se llevaron tres respuestas exactas. Cuatro gatos comparten un cojín y nadie protesta.",
+    "gap": {
+      "ab": "1 punto y 2 puntos, uno al lado del otro. Hasta tu respuesta más vieja sigue dando saltos, así que el gato dejó de medir y se puso a jugar.",
+      "ac": "Hay dos pasos entre ellas. Una sale por la puerta y la otra mira hacia dentro. Tu velocidad depende mucho de la pregunta.",
+      "ad": "1 punto y 4 puntos, lo más lejos que se puede estar. Un gatito y un ermitaño de montaña comparten manta.",
+      "bc": "2 puntos y 3 puntos, uno al lado del otro. Una mira el resultado y la otra lo que se siente, y se sientan tan tranquilas en el medio.",
+      "bd": "2 puntos y 4 puntos, a dos pasos. Una va a ganar y la otra pregunta qué es ganar.",
+      "cd": "3 puntos y 4 puntos, uno al lado del otro. Hasta tu respuesta más joven ya tiene sitio junto al fuego.",
+      "same": "Las 12 respuestas están en el mismo escalón. El gato venía a separar las jóvenes de las viejas y se quedó sin trabajo."
+    },
+    "try": {
+      "ab": "Elige una cosa que tengas empezada y termínala esta semana. Decide antes qué premio te vas a comer.",
+      "ac": "Elige un sitio al que nunca hayas ido y, esta vez, invita a alguien.",
+      "ad": "Después de algo emocionante, siéntate diez minutos sin hacer nada. Así terminan las cosas los gatos.",
+      "ba": "Toma una vez un camino que no esté en el plan. No hace falta apuntar para qué sirvió.",
+      "bc": "Piensa en algo que hayas logrado hace poco y dale las gracias a quien te ayudó.",
+      "bd": "Una noche, cierra la lista de tareas y mira diez minutos por la ventana. No hace falta marcarlo como hecho.",
+      "ca": "Ve con alguien cercano a un sitio nuevo para los dos. Con una cafetería basta.",
+      "cb": "Quita 30 minutos al tiempo de cuidar a otros y termina algo tuyo que llevaba esperando.",
+      "cd": "Después de una charla larga, no vayas directo a casa. Da antes una vuelta a solas.",
+      "da": "A una invitación que ibas a dejar en «otro día», respóndele que sí.",
+      "db": "Elige una idea que solo vive en tu cabeza y ponle fecha. Una muy pequeña sirve.",
+      "dc": "Cuéntale a un amigo algo que llevas tiempo pensando a solas. No necesita conclusión.",
+      "even": "Cuatro días, una cosa al día: jugar, terminar algo, escribir a alguien, estar en calma. Fíjate en qué día te resultó más fácil."
+    },
+    "answers": {
+      "q1": {
+        "a": "Tus pies salieron antes de abrir el mapa. Perderse contaría como una anécdota de viaje más.",
+        "b": "Giraste la silla del paisaje hacia la gente. Hasta en un lugar extraño, esta respuesta busca mesa de cliente habitual.",
+        "c": "Te da más curiosidad el mercado del barrio que el sitio famoso de las fotos. Yo empezaría la visita por la pescadería.",
+        "d": "¿Una calle nueva que te suena? Se me levantaron las orejas. Aquí no te atrae lo nuevo, sino esa rara familiaridad."
+      },
+      "q2": {
+        "a": "El cuerpo se mueve antes que la idea. Erizar el pelo primero también es mi especialidad.",
+        "b": "Quieres ganar, pero sin trampas. Con un árbitro delante, esta respuesta se siente segura.",
+        "c": "En vez de elegir bando, pusiste sobre la mesa lo que dice cada uno. Tarda más, pero buscas una puerta por la que salgan todos.",
+        "d": "Miras desde la ventana y no te metes. Aunque, de vez en cuando, algo no se arregla solo."
+      },
+      "q3": {
+        "a": "Escribiste diversión en lo más alto de la lista. La golosina que nunca probaste se abre primero.",
+        "b": "Elegiste el gusto de ir sumando pisos. Un árbol para gatos no está hecho hasta llegar arriba.",
+        "c": "Elegiste a la gente que se queda antes que las líneas del currículum. Y te gustaría crecer un poco a su lado.",
+        "d": "Elegiste el silencio de dentro antes que los aplausos de fuera. Y encima el universo entero: calma sí, poca ambición no."
+      },
+      "q4": {
+        "a": "El niño se ríe al momento. Convertiste una pregunta difícil en un juego.",
+        "b": "Le diste un trabajo a la existencia. Esta respuesta confía más en el sentido que se fabrica que en el que viene dado.",
+        "c": "En dos palabras le diste deberes y un regalo. Al pensar en el porqué, imaginaste a más de una persona.",
+        "d": "Devolviste un signo de interrogación. Para esta respuesta, no saber está bien."
+      },
+      "q5": {
+        "a": "Te intriga más lo que aún no ha salido que lo que ya pasó. Cuando llega una caja nueva, la abres tú.",
+        "b": "No viajaste a ninguna época: te quedaste en hoy. Esta respuesta empieza por lo que ya tienes en las manos.",
+        "c": "Dejaste las máquinas y elegiste el tiempo de los cuadros y las estatuas. Esta respuesta quiere saber qué sentía la gente entonces.",
+        "d": "Te fías de lo que ha durado muchísimo. Por cierto, en el antiguo Egipto también trataban bien a los gatos."
+      },
+      "q6": {
+        "a": "Pasaste de largo por esta pregunta. Ahora mismo, el día que tienes delante se ve más grande.",
+        "b": "Leíste «se acaba» como una fecha de entrega. Por eso hay una cosa más en la lista de hoy.",
+        "c": "No viste un muro, sino un cambio de estación. Esta respuesta ni corre ni se esconde.",
+        "d": "Metiste algo enorme y lejano en la palabra casa. Esta respuesta encuentra un rincón conocido en lo extraño."
+      },
+      "q7": {
+        "a": "Ya estás llevando el ritmo con el pie. Más que escuchar la música, te subes a ella.",
+        "b": "Elegiste canciones que todos pueden cantar. Un estribillo compartido vale más que una joya que solo conoces tú.",
+        "c": "Elegiste música que no se acaba en una escucha. La pones otra vez para encontrar el sonido que se te escapó.",
+        "d": "Metiste el silencio en la lista. Para esta respuesta, el hueco entre sonidos también es música."
+      },
+      "q8": {
+        "a": "Recuerdas la risa antes que el nombre. La primera prueba es si podríais jugar juntos.",
+        "b": "Lees primero las pistas de fuera, como la ropa o el cargo. Una elección sincera: el gato asintió.",
+        "c": "Le tomas la temperatura a la persona, no solo a sus palabras. Aquí gana lo torpe y sincero a lo pulido.",
+        "d": "Miras los ojos antes de oír las palabras. Con un gato, parpadea despacio y ya has saludado."
+      },
+      "q9": {
+        "a": "Cuanto más vacío el fin de semana, mejor. Un «¿sales?» y ya llevas los zapatos puestos.",
+        "b": "Hasta un día libre sienta mejor con algo tachado de la lista. Apunta una siesta y el gato votará a favor.",
+        "c": "Elegiste charlas largas antes que una lista larga de invitados. Pocas caras cercanas y nadie mira la hora.",
+        "d": "En vez de ver gente, te fuiste a ver las estrellas. Esta respuesta cuenta el tiempo a solas como descanso."
+      },
+      "q10": {
+        "a": "Un cartel de «prohibido el paso» solo te da más curiosidad. Yo también araño las puertas cerradas.",
+        "b": "Ves las reglas como una escalera, no como una valla. Con los peldaños en orden se llega antes.",
+        "c": "Usaste tu propia vara de medir, no el reglamento de otros. Portarse bien por obligación no va con esta respuesta.",
+        "d": "Diste un paso atrás y viste que las reglas las escribió gente. Te fías más de la voz de dentro que del cartel de la pared."
+      },
+      "q11": {
+        "a": "Un sueño es un sueño y la mañana es la mañana. Primero el desayuno, luego el significado.",
+        "b": "Pondrías a trabajar para el plan hasta lo que sueñas. El gato espera que no fiches también dormido.",
+        "c": "Leíste el sueño como una nota tuya para ti. Seguro que lo apuntas o se lo cuentas a alguien antes de desayunar.",
+        "d": "Leíste el sueño como un cuento de otra vida. Si es verdad no lo sabe ni el gato, pero a tu imaginación le diste mucho sitio."
+      },
+      "q12": {
+        "a": "Gastas el momento ahora en vez de guardarlo. Yo tampoco he dejado nunca una golosina para mañana.",
+        "b": "Miras el tiempo como quien mira la cartera. A los amigos que llegan tarde les haces una factura en silencio.",
+        "c": "Crees que lo que haces hoy vuelve algún día. Por eso los pequeños gestos amables no se te escapan fácilmente.",
+        "d": "Quitaste el reloj de la pared. Guarda solo la hora de quedar con tus amigos y te lo agradecerán."
       }
     }
   }

@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Ruhunuz Kaç Yaşında? Ücretsiz Test | DopaBrain",
-    "description": "12 derin ruhani soruyla ruhunuzun gerçek yaşını keşfedin! Ücretsiz test, anlık sonuçlar."
+    "description": "12 soruyu yanıtlayın, bir kedi ruhunuzun yaşını masal gibi anlatsın, en genç ve en yaşlı cevabınızı da göstersin. Eğlence için ücretsiz bir test."
   },
   "a11y": {
     "skip": "İçeriğe geç"
@@ -104,48 +104,38 @@
       "name": "Bebek Ruh",
       "emoji": "👶",
       "age": "~500 yıl",
-      "desc": "Ruhunuz taze ve yeni! Hayatı saf heyecan ve merakla deneyimliyorsunuz. Her şey bir macera ve korkusuz merakla dünyaya dalıyorsunuz.",
-      "good": "Korkmadan başlar, küçük şeylerin tadını çıkarırsınız.",
-      "try": "Yenisine başlamadan bir işi bitirin."
+      "desc": "Bu ruh, kedinin masal kitabının ilk sayfasında yaşar. En az bir tane 1 puanlık cevap olmadan buraya gelinmez, demek ki bir soruda doğruca eğlenceye koştunuz."
     },
     "young": {
       "name": "Genç Ruh",
       "emoji": "⚡",
       "age": "~3.000 yıl",
-      "desc": "Ruhunuz hırslı ve kararlı. Kendinizi kanıtlamak ve dünyada iz bırakmak için buradasınız. Başarı, kazanım ve tanınma ateşinizi körükler.",
-      "good": "Bir hedef koyar, ona doğru ilerlersiniz.",
-      "try": "Bir akşamı plansız ve hedefsiz bırakın."
+      "desc": "Kedinin masal kitabında bu ruh daha yeni yola çıktı. Cevaplarınızın ortalaması 2 puan ya da biraz üstü olunca bu sayfa açılır."
     },
     "mature": {
       "name": "Olgun Ruh",
       "emoji": "🌿",
       "age": "~10.000 yıl",
-      "desc": "Ruhunuz pek çok yaşam geçirmiş. Derin bağlantılar arıyorsunuz, karmaşık duyguları anlıyorsunuz ve maddi başarıdan çok kişisel gelişime değer veriyorsunuz.",
-      "good": "Dinler ve söylenmeyeni fark edersiniz.",
-      "try": "Birine yardım etmeden önce neye ihtiyacınız olduğunu söyleyin."
+      "desc": "Bu ruh, kedinin masal kitabının tam ortasında yaşar. Toplamınız ölçeğin orta yerinde, genç cevaplarla yaşlı cevapların birbirini çektiği noktada."
     },
     "old": {
       "name": "Yaşlı Ruh",
       "emoji": "🦉",
       "age": "~35.000 yıl",
-      "desc": "Ruhunuz kadim bilgelik taşıyor. Büyük resmi görüyorsunuz, hırstan çok huzura değer veriyorsunuz ve bu modern dünyaya tam olarak ait hissetmiyorsunuz.",
-      "good": "Başkaları acele ederken sakin kalırsınız.",
-      "try": "Hiç yapmadığınız bir şeye evet deyin."
+      "desc": "Kedinin masal kitabının sonlarına doğru bu ruh şömine başını kapmış. Cevaplarınızın ortalaması 3 puana yaklaşınca buraya oturursunuz."
     },
     "transcendent": {
       "name": "Aşkın Ruh",
       "emoji": "✨",
       "age": "~100.000+ yıl",
-      "desc": "Ruhunuz dünyadaki yolculuğunun sonuna yaklaşıyor. Dünyalar arasında var oluyorsunuz, yanılsamaların ötesini görüyorsunuz ve başkalarının hissedebileceği bir huzur yayıyorsunuz.",
-      "good": "Başkalarını uykusuz bırakan şeyleri bırakabilirsiniz.",
-      "try": "Bir derdinizi tek başınıza çözmek yerine bir arkadaşınızla paylaşın."
+      "desc": "Kedinin masal kitabının son sayfasındaki ruh. En az bir tane 4 puanlık cevap olmadan buraya gelinmez. Ayda oturma kısmı elbette uydurma."
     }
   },
   "result": {
     "title": "Ruh Yaşınız",
     "years": "yaşında",
     "retake": "Tekrar Yap",
-    "reflectionNote": "Arketipik ruh perspektiflerine dayalı eğitici öz-düşünüm. Klinik bir teşhis değildir."
+    "reflectionNote": "Eğlence için hazırlanmış masal gibi bir test. Psikolojik ölçüm ya da teşhis değildir, bir ruhun yaşı gerçekten ölçülemez."
   },
   "share": {
     "copied": "Kopyalandı!"
@@ -156,17 +146,17 @@
   "about": {
     "toggle": "Ruh Yaşı Testi Hakkında",
     "heading1": "Ruh Yaşı Testi Nasıl Çalışır",
-    "text1": "Test, dünya görüşünüz, değerleriniz ve içgüdüleriniz hakkında 12 düşündürücü soru sunar.",
-    "heading2": "Ruh Yaşı Seviyelerini Anlamak",
-    "text2": "Ruh yaşı kavramı ruhani felsefeden gelir. Bu test eğlence ve öz-yansıtma içindir.",
-    "boundary": "Eğitici Not: Ruh yaşı testi öz farkındalık amaçlı bir arketip değerlendirmesidir, klinik tanı yerine geçmez.",
+    "text1": "Testte 12 soru var. Her cevap 1 ile 4 puan arasında: hemen koşup deneyen cevap 1, bir adım geri çekilip izleyen cevap 4 puan. 12 cevabın puanları toplanır ve toplam, beş ruhtan birini seçer.",
+    "heading2": "Ruh yaşı fikri nereden geliyor?",
+    "text2": "Ruhun birçok hayat boyunca yaş aldığı düşüncesi ruhani kitaplardan gelir. Bu bir hikâyedir, kanıtlanmış bir gerçek değildir. Burada bir kedi, seçtiğiniz cevaplardan söz etmek için onu ödünç alıyor.",
+    "boundary": "Bu test eğlenmek ve kendi seçimlerinize kısaca bakmak için. Puan yalnızca cevaplarınızın toplamıdır. Kişiliği ya da ruh sağlığını ölçmez.",
     "faqTitle": "Sıkça Sorulan Sorular (SSS)",
-    "faq1Q": "Q: 5 ruh yaşı arketipi nelerdir?",
-    "faq1A": "A: Bebek Ruh, Genç Ruh, Olgun Ruh, Yaşlı Ruh, Aşkın Ruh.",
-    "faq2Q": "Q: 12 soru ruh olgunluğunu nasıl ölçer?",
-    "faq2A": "A: Yalnızlık, çatışma ve hırs karşısındaki sezgisel seçimlerinizi analiz ederek içsel motivasyonunuzu ortaya çıkarır.",
+    "faq1Q": "Q: Her ruh kaç puana denk geliyor?",
+    "faq1A": "A: Bebek Ruh (12–23), Genç Ruh (24–28), Olgun Ruh (29–32), Yaşlı Ruh (33–36), Aşkın Ruh (37–48)",
+    "faq2Q": "Q: Sonuç nasıl hesaplanıyor?",
+    "faq2A": "A: Her cevabın 1 ile 4 arasındaki puanını topluyoruz. Toplam 12 ile 48 arasındadır, ruhu ve yaşını o belirler. Metin ise her türden kaç cevap seçtiğinize ve tam olarak hangilerini seçtiğinize göre değişir.",
     "faq3Q": "Q: Ruh yaşı biyolojik yaş veya IQ ile ilişkili midir?",
-    "faq3A": "A: Hayır. Ruh yaşı doğum yılı veya zekâ skorundan bağımsız, varoluşsal bir bilinç durumunu yansıtır.",
+    "faq3A": "A: Hayır. Bu, cevaplarınızın puanlarından çıkan bir masal yaşıdır. Başka bir gün farklı yanıtlarsanız yaş da değişir.",
     "faq4Q": "Q: Cevaplarım sunucuya kaydediliyor mu?",
     "faq4A": "A: Kesinlikle hayır. Tüm hesaplamalar güvenle sadece tarayıcınızda gerçekleşir.",
     "reviewDate": "Son güncelleme: Aralık 2026",
@@ -184,9 +174,8 @@
   },
   "v2": {
     "back": "Önceki soru",
-    "seen": "Ruhunuzun çoktan gördükleri",
+    "seen": "Bu yaştaki bir ruhun görmüş olacağı sahneler",
     "ago": "yaklaşık {n} yıl önce",
-    "good": "Size kolay gelen",
     "try": "Bu hafta deneyin",
     "pair": "Bir arkadaşınızla karşılaştırın",
     "pairLead": "Arkadaşınızın ruhu hangisi? Seçiminiz yalnızca bu sayfada kalır.",
@@ -236,6 +225,166 @@
       "zodiac": {
         "name": "Burç Uyumu",
         "line": "Burç uyumunuzu kontrol edin"
+      }
+    }
+  },
+  "read": {
+    "lean": [
+      "Macera",
+      "Başarı",
+      "Yakınlık",
+      "Dinginlik"
+    ],
+    "note": [
+      "eğlenceli görünüyor, hadi gidelim",
+      "kurmak ve sonuca varmak",
+      "insanlar ve içlerinden geçenler",
+      "bir adım geriden bakmak"
+    ],
+    "points": [
+      "1 puan",
+      "2 puan",
+      "3 puan",
+      "4 puan"
+    ],
+    "counts": "12 cevabınız nereye gitti",
+    "sum": "Toplam {sum} puan. Bu ruhun aralığı: {from} ile {to} arası.",
+    "gapTitle": "En genç ve en yaşlı cevabınız",
+    "young": "En genç cevap",
+    "old": "En yaşlı cevap",
+    "why": "Bu sonucu getiren cevaplar",
+    "all": "12 cevabın hepsini okuyun",
+    "solo": {
+      "a": "Macera en önde koşuyor, diğerleri çok geride soluklanıyor. Bunlar kapı açılınca hemen dışarı fırlayan cevaplar.",
+      "b": "Başarı bayrağı taşıyor. Biri seslense bu cevaplar “Şunu bitireyim, geliyorum” der.",
+      "c": "Yakınlık en ön sırada oturuyor. Ne yapıldığından çok, kiminle ve hangi duyguyla yapıldığını seçip durmuşsunuz.",
+      "d": "Dinginlik en yüksek pencere pervazını kapmış. Herkes koştururken bu cevaplar yalnızca kuyruğunu oynatıyor."
+    },
+    "pair": {
+      "ab": "Eğlenceli göründüğü için atlıyor, atlayınca da kazanmak istiyorsunuz. Bu karışım oyun saatine bile skor tabelası asar.",
+      "ac": "Önce kapıdan fırlıyor, sonra dönüp kimin geldiğini soruyorsunuz. Macera önde, ama bu cevapların tek başına gitmeye pek niyeti yok.",
+      "ad": "Koşturup duruyor, sonra birden uzun uzun pencereden bakıyorsunuz. Başlangıçlar hızlı, aralarda sessiz boşluklar var.",
+      "ba": "Hedefi koyup ara sokaktan gidiyorsunuz. Zirveye çıkılacak, ama en eğlenceli merdivenden.",
+      "bc": "Önce başarmak istediğiniz şey geliyor, yanında da birine ayrılmış bir yer var. İyi bir haberi ilk kime vereceğinizi büyük ihtimalle biliyorsunuz.",
+      "bd": "İşler bitiyor, içinizden de “Bütün bunlar ne için?” diye soruyorsunuz. Meşgul patiler ve rahat bir kuyruk aynı kedide.",
+      "ca": "Önce yakınlarınızla ilgileniyor, sonra onları gezmeye çıkarıyorsunuz. Bu karışımda derin sohbetler yürürken yapılır.",
+      "cb": "Burada ilgi, yapılacaklar listesiyle geliyor. Bu cevaplar endişede kalmıyor, bir şeyi halledip yardım ediyor.",
+      "cd": "Uzun uzun dinliyor, eve gelince tek başınıza yeniden düşünüyorsunuz. Sohbet bitiyor, ama kafanızda sürüyor.",
+      "da": "Pencerede sessizce otururken tek bir kelebek yetiyor. Sakinlik önde, ama merakın ayrı bir düğmesi var.",
+      "db": "Uzaktan izliyor, yalnızca gerektiğinde tam yerinde hareket ediyorsunuz. Cevapların çoğu sessiz, arada çok net hedefler var.",
+      "dc": "Bir adım geri çekiliyor, ama insanlara sırtınızı dönmüyorsunuz. Önce biraz yalnız vakit, sonra yakın birinin yanında bir yer."
+    },
+    "tie": {
+      "ab": "Macera ile Başarı berabere kaldı. Bir pati oyun diyor, öteki bitirelim diyor, ikisi de öne geçmek istiyor.",
+      "ac": "Macera ile Yakınlık berabere kaldı. Gitme isteği ile yanında kalma isteği aynı ağırlıkta, cevap da “hadi birlikte gidelim” oluyor.",
+      "ad": "Macera ile Dinginlik berabere kaldı. Bir yanınız çatıda koşuyor, öteki yanınız aynı çatıda uzanmış yıldız sayıyor.",
+      "bc": "Başarı ile Yakınlık berabere kaldı. İlk siz varmak istiyorsunuz, ama dönüp dönüp arkadaşınıza bakıyorsunuz.",
+      "bd": "Başarı ile Dinginlik berabere kaldı. Tırmanışın ortasındaki kedi, çıkmaya devam mı etsin manzaraya mı baksın bilemiyor.",
+      "cd": "Yakınlık ile Dinginlik berabere kaldı. Kimi gün kucakta oturmalık, kimi gün dolabın içine girmelik."
+    },
+    "mixed": {
+      "a": "Başarı, Yakınlık ve Dinginlik neredeyse eşit, en az çıkan Macera. İlgilenmek, yapmak ve düşünmek derken ani planlar arka sıraya geçmiş.",
+      "b": "Macera, Yakınlık ve Dinginlik neredeyse eşit, en az çıkan Başarı. Skor tabelası evde kalmış: oyun, buluşma ve hayal kurma zamanı.",
+      "c": "Macera, Başarı ve Dinginlik neredeyse eşit, en az çıkan Yakınlık. Kendi başına oyalanan, kendi başına dinlenen bir kedi gibi.",
+      "d": "Macera, Başarı ve Yakınlık neredeyse eşit, en az çıkan Dinginlik. İş, oyun ve buluşma o kadar çok ki pencereye sıra gelmiyor."
+    },
+    "even": "Dört yön de tam üçer cevap aldı. Dört kedi bir minderi paylaşıyor ve kimse şikâyet etmiyor.",
+    "gap": {
+      "ab": "1 puan ve 2 puan, yan yana. En yaşlı cevabınız bile hâlâ zıplıyor, kedi de ölçmeyi bırakıp oyuna katıldı.",
+      "ac": "Aralarında iki basamak var. Biri dışarı fırlıyor, öteki derine bakıyor. Hızınız soruya göre epey değişiyor.",
+      "ad": "1 puan ve 4 puan, en uzak iki uç. Yavru bir kedi ile dağdaki bilge kedi aynı battaniyenin altında.",
+      "bc": "2 puan ve 3 puan, yan yana. Biri sonuca, öteki duyguya bakmış, ikisi de ortada sakince oturuyor.",
+      "bd": "2 puan ve 4 puan, aralarında iki basamak var. Biri kazanmaya gidiyor, öteki kazanmak nedir diye soruyor.",
+      "cd": "3 puan ve 4 puan, yan yana. En genç cevabınız bile çoktan şöminenin yanına oturmuş.",
+      "same": "12 cevabın hepsi aynı basamakta. Gençleri yaşlılardan ayırmaya gelen kedi işsiz kaldı."
+    },
+    "try": {
+      "ab": "Başladığınız işlerden birini seçip bu hafta bitirin. Sonunda ne yiyeceğinize önceden karar verin.",
+      "ac": "Hiç gitmediğiniz bir yer seçin ve bu kez birini de çağırın.",
+      "ad": "Heyecanlı bir şeyin ardından on dakika oturup hiçbir şey yapmayın. Kediler işi böyle bitirir.",
+      "ba": "Bir kez planda olmayan bir yoldan gidin. Ne kazandığınızı yazmanıza gerek yok.",
+      "bc": "Son zamanlarda başardığınız bir şeyi düşünün ve yardım eden kişiye teşekkür edin.",
+      "bd": "Bir akşam yapılacaklar listesini kapatıp on dakika pencereden bakın. İşaretlemenize gerek yok.",
+      "ca": "Yakın biriyle ikinize de yeni olan bir yere gidin. Tek bir kafe yeter.",
+      "cb": "Başkalarına ayırdığınız vakitten 30 dakika alın ve bekleyen bir işinizi bitirin.",
+      "cd": "Uzun bir sohbetten sonra doğruca eve gitmeyin. Önce tek başınıza bir tur atın.",
+      "da": "“Başka zaman” diyeceğiniz bir davete bu kez “olur” deyin.",
+      "db": "Yalnızca aklınızda duran bir fikri seçin ve yanına tarih yazın. Çok küçük bir şey de olur.",
+      "dc": "Tek başınıza düşündüğünüz bir şeyi bir arkadaşınıza anlatın. Bir sonuca varması gerekmez.",
+      "even": "Dört gün, her gün bir şey: oynayın, bir işi bitirin, birinin hâlini sorun, sessizce oturun. En kolay gelen gün hangisiydi, ona bakın."
+    },
+    "answers": {
+      "q1": {
+        "a": "Harita açılmadan ayaklarınız yola çıkmış. Kaybolmak da bir gezi hikâyesi daha demek.",
+        "b": "Sandalyenizi manzaradan insanlara çevirmişsiniz. Yabancı bir yerde bile bu cevap, müdavim gibi oturacak bir yer arıyor.",
+        "c": "Ünlü fotoğraf noktasından çok mahalle pazarını merak ediyorsunuz. Ben olsam gezmeye balıkçıdan başlardım.",
+        "d": "İlk kez girilen sokak tanıdık mı geldi? Kulaklarım dikildi. Sizi burada yenilik değil, o tuhaf aşinalık çekiyor."
+      },
+      "q2": {
+        "a": "Düşünce gelmeden beden harekete geçiyor. Önce tüyleri kabartmak benim de uzmanlığım.",
+        "b": "Kazanmak istiyorsunuz, ama hileyle değil. Ortada bir hakem varsa bu cevabın içi rahat.",
+        "c": "Taraf tutmak yerine herkesin sözünü masaya koymuşsunuz. Uzun sürer, ama hepinizin çıkabileceği bir kapı arıyorsunuz.",
+        "d": "Pencereden izliyor, araya girmiyorsunuz. Yine de arada bir, kendi kendine çözülmeyen şeyler de olur."
+      },
+      "q3": {
+        "a": "Listenin en üstüne eğlence yazmışsınız. Hiç tatmadığınız mama ilk açılan olur.",
+        "b": "Kat kat yükselmenin tadını seçmişsiniz. Kedi ağacı da tepesine çıkmadan bitmiş sayılmaz.",
+        "c": "Özgeçmişteki satırları değil, yanınızda kalacak insanları seçmişsiniz. Onların yanında siz de biraz büyümek istiyorsunuz.",
+        "d": "Dışarıdaki alkışı değil, içerideki sessizliği seçmişsiniz. Üstüne bir de koca evreni: sessiz, ama hiç mütevazı değil."
+      },
+      "q4": {
+        "a": "Çocuk hemen güler. Zor bir soruyu oyuna çevirmişsiniz.",
+        "b": "Var olmaya bir iş vermişsiniz. Bu cevap, hazır gelen anlamdan çok kendi yaptığı anlama güveniyor.",
+        "c": "İki kelimeyle çocuğa hem ödev hem hediye vermişsiniz. Nedenini düşünürken aklınızda birden fazla kişi varmış.",
+        "d": "Cevap yerine soru işaretini geri vermişsiniz. Burada bilmemek de olur."
+      },
+      "q5": {
+        "a": "Geçmişten çok, henüz çıkmamış olanı merak ediyorsunuz. Yeni bir kutu gelse ilk siz açarsınız.",
+        "b": "Hiçbir çağa gitmeyip bugünde kalmışsınız. Bu cevap işe eldekinden başlıyor.",
+        "c": "Makineleri bırakıp resimlerin ve heykellerin zamanını seçmişsiniz. Bu cevap, o günün insanı ne hissediyordu diye merak ediyor.",
+        "d": "Çok uzun süre ayakta kalana güveniyorsunuz. Bu arada eski Mısır kedilere de iyi davranırdı."
+      },
+      "q6": {
+        "a": "Bu sorunun yanından geçip gitmişsiniz. Şimdilik önünüzdeki gün daha büyük görünüyor.",
+        "b": "“Bir sonu var” sözünü teslim tarihi gibi okumuşsunuz. Bugünün listesine bir madde daha eklenmiş.",
+        "c": "Duvar değil, mevsim değişimi görmüşsünüz. Bu cevap ne acele ediyor ne saklanıyor.",
+        "d": "Kocaman ve uzak bir şeyi ev kelimesine sığdırmışsınız. Bu cevap yabancı olanda tanıdık bir köşe buluyor."
+      },
+      "q7": {
+        "a": "Ayağınız çoktan tempo tutuyor. Müziği dinlemekten çok sırtına biniyorsunuz.",
+        "b": "Herkesin söyleyebileceği şarkıları seçmişsiniz. Birlikte bilinen nakarat, yalnız sizin bildiğiniz şaheserden iyidir.",
+        "c": "Bir dinleyişte bitmeyen bir müzik seçmişsiniz. Kaçırdığınız sesi bulmak için yeniden açarsınız.",
+        "d": "Çalma listesine sessizliği de koymuşsunuz. Bu cevap için seslerin arasındaki boşluk da müzik."
+      },
+      "q8": {
+        "a": "İsimden önce gülüşü aklınızda tutuyorsunuz. İlk sınav, birlikte oynanır mı oynanmaz mı.",
+        "b": "Önce kıyafet ve unvan gibi dış ipuçlarını okuyorsunuz. Dürüst bir seçim, kedi başını salladı.",
+        "c": "Söylenenden çok söyleyenin sıcaklığını ölçüyorsunuz. Burada acemi ama içten olan, parlak nezaketi yeniyor.",
+        "d": "Sözlerden önce gözlere bakıyorsunuz. Kediye yavaşça göz kırpın, selam yerine geçer."
+      },
+      "q9": {
+        "a": "Hafta sonu planı ne kadar boşsa o kadar iyi. Bir “çıkıyor musun?” yeter, ayakkabılar giyilmiş bile.",
+        "b": "İzin gününde bile bir şeyin üstünü çizmek iyi geliyor. Programa şekerleme de koyun, kedi onaylar.",
+        "c": "Uzun davetli listesini değil, uzun sohbeti seçmişsiniz. Birkaç yakın yüz ve saate bakan yok.",
+        "d": "İnsanlarla değil yıldızlarla buluşmaya gitmişsiniz. Bu cevap yalnız geçen vakti dinlenme sayıyor."
+      },
+      "q10": {
+        "a": "“Girilmez” yazısı merakınızı daha da artırıyor. Kapalı kapıları ben de önce bir tırmalarım.",
+        "b": "Kuralları çit değil, merdiven olarak görüyorsunuz. Basamaklar sıralıysa daha çabuk varılır.",
+        "c": "Başkasının kural kitabını değil, kendi ölçünüzü çıkarmışsınız. Söylendiği için iyilik yapmak bu cevaba göre değil.",
+        "d": "Bir adım geri çekilip kuralları da insanların yazdığını görmüşsünüz. Duvardaki yazıdan çok içerideki sese güveniyorsunuz."
+      },
+      "q11": {
+        "a": "Rüya rüyadır, sabah da sabah. Önce kahvaltı, anlamı sonra.",
+        "b": "Uykuda gördüğünüzü bile plana katmak istiyorsunuz. Kedi, rüyada da işe gitmiyorsunuzdur umarım diyor.",
+        "c": "Rüyayı kendinizden gelen bir not gibi okumuşsunuz. Kahvaltıdan önce yazar ya da birine anlatırsınız.",
+        "d": "Rüyayı başka bir hayatın masalı gibi okumuşsunuz. Doğru mu, kedi de bilmez, ama hayal gücünüze geniş yer açmışsınız."
+      },
+      "q12": {
+        "a": "Anı saklamıyor, şimdi harcıyorsunuz. Ben de yarına hiç mama bırakmadım.",
+        "b": "Zamana cüzdana bakar gibi bakıyorsunuz. Geç kalan arkadaşa içinizden fatura kesiyorsunuz.",
+        "c": "Bugün yapılanın bir gün geri döneceğini düşünüyorsunuz. Küçük bir iyilik de gözünüzden kolay kaçmaz.",
+        "d": "Saati duvardan indirmişsiniz. Arkadaşlarla buluşma saatini aklınızda tutun yeter, size teşekkür ederler."
       }
     }
   }

@@ -1,4 +1,4 @@
-const CACHE_NAME = 'soul-age-v11-even-ages';
+const CACHE_NAME = 'soul-age-v12-answer-reading';
 const urlsToCache = [
   './',
   './index.html',

@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Wie alt ist deine Seele? Kostenloser Test | DopaBrain",
-    "description": "Entdecke das wahre Alter deiner Seele mit 12 tiefen spirituellen Fragen! Kostenloser Test, sofortige Ergebnisse."
+    "description": "Beantworte 12 Fragen, und eine Katze erzählt dir eine Geschichte darüber, wie alt deine Seele ist. Sie zeigt dir auch deine jüngste und deine älteste Antwort. Kostenlos und nur zum Spaß."
   },
   "a11y": {
     "skip": "Zum Inhalt springen"
@@ -104,48 +104,38 @@
       "name": "Säuglingsseele",
       "emoji": "👶",
       "age": "~500 Jahre",
-      "desc": "Deine Seele ist frisch und neu! Du erlebst das Leben mit reiner Aufregung und Staunen. Alles ist ein Abenteuer, und du tauchst furchtlos neugierig in die Welt ein.",
-      "good": "Du fängst ohne Angst an und freust dich an Kleinem.",
-      "try": "Beende eine Sache, bevor du die nächste beginnst."
+      "desc": "Diese Seele wohnt auf der ersten Seite im Geschichtenbuch der Katze. Ohne mindestens eine Antwort mit 1 Punkt kommt hier niemand an. Irgendwo bist du also direkt zum Spaß gerannt."
     },
     "young": {
       "name": "Junge Seele",
       "emoji": "⚡",
       "age": "~3.000 Jahre",
-      "desc": "Deine Seele ist ehrgeizig und zielstrebig. Du bist hier, um dich zu beweisen und deine Spuren in der Welt zu hinterlassen. Erfolg, Leistung und Anerkennung treiben dich an.",
-      "good": "Du setzt dir ein Ziel und bleibst dran.",
-      "try": "Lass einen Abend ohne Plan und Ziel."
+      "desc": "Im Geschichtenbuch der Katze hat sich diese Seele gerade auf den Weg gemacht. Die Seite öffnet sich, wenn deine Antworten im Schnitt bei 2 Punkten oder knapp darüber liegen."
     },
     "mature": {
       "name": "Reife Seele",
       "emoji": "🌿",
       "age": "~10.000 Jahre",
-      "desc": "Deine Seele hat viele Leben gelebt. Du suchst tiefe Verbindungen, verstehst komplexe Emotionen und schätzt persönliches Wachstum mehr als materiellen Erfolg.",
-      "good": "Du hörst zu und bemerkst, was ungesagt bleibt.",
-      "try": "Sag, was du brauchst, bevor du jemandem hilfst."
+      "desc": "Diese Seele wohnt genau in der Mitte des Geschichtenbuchs. Deine Summe liegt mitten auf der Skala, wo junge und alte Antworten aneinander ziehen."
     },
     "old": {
       "name": "Alte Seele",
       "emoji": "🦉",
       "age": "~35.000 Jahre",
-      "desc": "Deine Seele trägt uralte Weisheit. Du siehst das große Ganze, schätzt Frieden mehr als Ehrgeiz und fühlst oft, dass du nicht ganz in diese moderne Welt gehörst.",
-      "good": "Du bleibst ruhig, wenn andere hetzen.",
-      "try": "Sag Ja zu etwas, das du noch nie getan hast."
+      "desc": "Weit hinten im Geschichtenbuch der Katze hat diese Seele den Platz am Kamin erobert. Hier sitzt du, wenn deine Antworten im Schnitt fast 3 Punkte haben."
     },
     "transcendent": {
       "name": "Transzendente Seele",
       "emoji": "✨",
       "age": "~100.000+ Jahre",
-      "desc": "Deine Seele nähert sich dem Ende ihrer irdischen Reise. Du existierst zwischen Welten, siehst durch Illusionen hindurch und strahlst eine Ruhe aus, die andere spüren können.",
-      "good": "Du lässt los, was anderen den Schlaf raubt.",
-      "try": "Teile eine Sorge mit jemandem, statt sie allein zu lösen."
+      "desc": "Die Seele auf der letzten Seite im Geschichtenbuch der Katze. Ohne mindestens eine Antwort mit 4 Punkten kommt hier niemand an. Dass sie auf dem Mond sitzt, ist natürlich erfunden."
     }
   },
   "result": {
     "title": "Dein Seelenalter",
     "years": "Jahre alt",
     "retake": "Erneut testen",
-    "reflectionNote": "Pädagogische Selbstreflexion basierend auf archetypischen Seelenperspektiven. Keine klinische Diagnose."
+    "reflectionNote": "Ein Geschichtentest, nur zum Spaß. Er ist kein psychologischer Test und keine Diagnose, und das Alter einer Seele lässt sich nicht wirklich messen."
   },
   "share": {
     "copied": "Kopiert!"
@@ -156,17 +146,17 @@
   "about": {
     "toggle": "Über den Seelenalter-Test",
     "heading1": "Wie der Test funktioniert",
-    "text1": "Der Test präsentiert 12 nachdenkliche Fragen über deine Weltsicht, Werte und Instinkte. Jede Frage bietet 4 Antworten verschiedener Reifegrade.",
-    "heading2": "Die Seelenalter-Stufen verstehen",
-    "text2": "Das Konzept des Seelenalters stammt aus der spirituellen Philosophie. Dieser Test dient der Unterhaltung und Selbstreflexion.",
-    "boundary": "Pädagogischer Hinweis: Der Seelenalter-Test ist ein Modell zur Selbstreflexion und ersetzt keine klinisch-psychologische Diagnostik.",
+    "text1": "Der Test hat 12 Fragen. Jede Antwort zählt 1 bis 4 Punkte: 1 für die Antwort, die sofort losrennt, 4 für die, die einen Schritt zurücktritt und zuschaut. Die Punkte werden addiert, und die Summe wählt eine von fünf Seelen aus.",
+    "heading2": "Woher kommt die Idee vom Seelenalter?",
+    "text2": "Dass Seelen über viele Leben älter werden, stammt aus spirituellen Büchern. Es ist eine Geschichte, keine belegte Tatsache. Hier leiht sich eine Katze die Idee, um über deine Antworten zu reden.",
+    "boundary": "Der Test ist zum Spaß da und für einen kurzen Blick auf die eigenen Entscheidungen. Die Punktzahl ist nur die Summe deiner Antworten. Sie misst weder Persönlichkeit noch psychische Gesundheit.",
     "faqTitle": "Häufig gestellte Fragen (FAQ)",
-    "faq1Q": "Q: Was sind die 5 Stufen des Seelenalters?",
-    "faq1A": "A: Säuglingsseele, Junge Seele, Reife Seele, Alte Seele, Transzendente Seele.",
-    "faq2Q": "Q: Wie erfassen die 12 Fragen die innere Reife?",
-    "faq2A": "A: Situationen rund um Alleinsein, Konflikte und Werte enthüllen deine unbewussten psychologischen Entwicklungsprioritäten.",
+    "faq1Q": "Q: Wie viele Punkte gehören zu welcher Seele?",
+    "faq1A": "A: Säuglingsseele (12–23), Junge Seele (24–28), Reife Seele (29–32), Alte Seele (33–36), Transzendente Seele (37–48)",
+    "faq2Q": "Q: Wie wird das Ergebnis berechnet?",
+    "faq2A": "A: Wir addieren die 1 bis 4 Punkte jeder Antwort. Die Summe liegt zwischen 12 und 48 und bestimmt die Seele und ihr Alter. Der Text richtet sich danach, wie viele Antworten jeder Art du gewählt hast und welche genau.",
     "faq3Q": "Q: Hängt das Seelenalter mit dem biologischen Alter oder dem IQ zusammen?",
-    "faq3A": "A: Nein. Das Seelenalter beschreibt eine existenzielle Geisteshaltung unabhängig von Geburtsjahr oder kognitiver Leistungsfähigkeit.",
+    "faq3A": "A: Nein. Es ist ein Märchenalter aus den Punkten deiner Antworten. Antwortest du an einem anderen Tag anders, ändert sich auch das Alter.",
     "faq4Q": "Q: Werden Antworten auf einem Server gespeichert?",
     "faq4A": "A: Niemals. Die Auswertung läuft vollständig privat und lokal in deinem Webbrowser ab.",
     "reviewDate": "Zuletzt aktualisiert: Dezember 2026",
@@ -184,9 +174,8 @@
   },
   "v2": {
     "back": "Vorherige Frage",
-    "seen": "Was deine Seele schon gesehen hat",
+    "seen": "Szenen, die eine so alte Seele gesehen hätte",
     "ago": "vor etwa {n} Jahren",
-    "good": "Das fällt dir leicht",
     "try": "Probier diese Woche",
     "pair": "Mit Freunden vergleichen",
     "pairLead": "Welche Seele hat die andere Person? Deine Auswahl bleibt auf dieser Seite.",
@@ -236,6 +225,166 @@
       "zodiac": {
         "name": "Sternzeichen-Kompatibilität",
         "line": "Prüfe deine Sternzeichen-Kompatibilität"
+      }
+    }
+  },
+  "read": {
+    "lean": [
+      "Abenteuer",
+      "Erfolg",
+      "Nähe",
+      "Stille"
+    ],
+    "note": [
+      "sieht lustig aus, also los",
+      "etwas aufbauen und ankommen",
+      "Menschen und was in ihnen vorgeht",
+      "einen Schritt zurück und schauen"
+    ],
+    "points": [
+      "1 Punkt",
+      "2 Punkte",
+      "3 Punkte",
+      "4 Punkte"
+    ],
+    "counts": "Wohin deine 12 Antworten gingen",
+    "sum": "Summe: {sum} Punkte. Diese Seele reicht von {from} bis {to}.",
+    "gapTitle": "Deine jüngste und deine älteste Antwort",
+    "young": "Jüngste Antwort",
+    "old": "Älteste Antwort",
+    "why": "Die Antworten hinter diesem Ergebnis",
+    "all": "Alle 12 Antworten lesen",
+    "solo": {
+      "a": "Das Abenteuer rennt vorneweg, der Rest schnappt weit hinten nach Luft. Das sind Antworten nach dem Motto: Tür auf und raus.",
+      "b": "Der Erfolg trägt die Fahne. Ruft jemand, antworten diese Antworten: „Moment, ich mache das noch fertig.“",
+      "c": "Die Nähe sitzt in der ersten Reihe. Immer wieder hast du gewählt, mit wem und mit welchem Gefühl, statt was getan wird.",
+      "d": "Die Stille hat das höchste Fensterbrett besetzt. Während alle herumrennen, zuckt bei diesen Antworten nur die Schwanzspitze."
+    },
+    "pair": {
+      "ab": "Du springst hinein, weil es lustig aussieht, und dann willst du gewinnen. Diese Mischung hängt sogar beim Spielen eine Anzeigetafel auf.",
+      "ac": "Erst flitzt du zur Tür hinaus, dann kommst du zurück und fragst, wer mitkommt. Das Abenteuer führt, aber allein losziehen wollen diese Antworten kaum.",
+      "ad": "Du tobst herum und starrst dann plötzlich ewig aus dem Fenster. Schnelle Starts mit stillen Lücken dazwischen.",
+      "ba": "Du setzt dir ein Ziel und nimmst dann den Schleichweg. Oben kommst du an, aber über die lustigste Treppe.",
+      "bc": "Zuerst kommt, was du schaffen willst, und daneben ist ein Platz für jemanden frei. Wen du mit einer guten Nachricht zuerst anrufst, weißt du wohl schon.",
+      "bd": "Du erledigst die Dinge und fragst dich dabei, was das alles soll. Fleißige Pfoten und ein sehr entspannter Schwanz an derselben Katze.",
+      "ca": "Erst kümmerst du dich um deine Leute, dann nimmst du sie mit nach draußen. Bei dieser Mischung entstehen die tiefen Gespräche im Gehen.",
+      "cb": "Hier kommt Fürsorge mit To-do-Liste. Diese Antworten bleiben nicht beim Sorgenmachen, sie packen etwas an.",
+      "cd": "Du hörst lange zu und denkst zu Hause noch einmal darüber nach. Das Gespräch ist vorbei, nur in deinem Kopf noch nicht.",
+      "da": "Du sitzt still am Fenster, bis ein Schmetterling vorbeikommt. Die Ruhe führt, aber die Neugier hat einen eigenen Schalter.",
+      "db": "Du schaust von Weitem zu und bewegst dich nur, wenn es zählt. Meist leise Antworten, dazwischen ein paar sehr klare Ziele.",
+      "dc": "Du trittst einen Schritt zurück, ohne den Menschen den Rücken zu kehren. Erst etwas Zeit allein, dann ein Platz neben jemand Vertrautem."
+    },
+    "tie": {
+      "ab": "Abenteuer und Erfolg stehen unentschieden. Eine Pfote will spielen, die andere will fertig werden, und beide wollen zuerst.",
+      "ac": "Abenteuer und Nähe stehen unentschieden. Losziehen und Dableiben wiegen gleich viel, also heißt die Antwort ungefähr: „Komm mit.“",
+      "ad": "Abenteuer und Stille stehen unentschieden. Die eine Seite rennt übers Dach, die andere liegt auf demselben Dach und zählt Sterne.",
+      "bc": "Erfolg und Nähe stehen unentschieden. Du willst als Erstes ankommen, schaust dich aber ständig nach deinen Freunden um.",
+      "bd": "Erfolg und Stille stehen unentschieden. Auf halber Höhe am Kratzbaum überlegt die Katze: weiterklettern oder Aussicht genießen?",
+      "cd": "Nähe und Stille stehen unentschieden. Es gibt Tage für den Schoß und Tage für den Kleiderschrank."
+    },
+    "mixed": {
+      "a": "Erfolg, Nähe und Stille sind fast gleich stark, Abenteuer kommt am seltensten vor. Vor lauter Kümmern, Schaffen und Nachdenken sitzen spontane Pläne in der letzten Reihe.",
+      "b": "Abenteuer, Nähe und Stille sind fast gleich stark, Erfolg kommt am seltensten vor. Die Anzeigetafel blieb zu Hause: spielen, Leute treffen, träumen.",
+      "c": "Abenteuer, Erfolg und Stille sind fast gleich stark, Nähe kommt am seltensten vor. Wie eine Katze, die sich allein beschäftigt und sich auch allein ausruht.",
+      "d": "Abenteuer, Erfolg und Nähe sind fast gleich stark, Stille kommt am seltensten vor. So viel zu tun, zu spielen und zu besuchen, dass niemand aus dem Fenster schaut."
+    },
+    "even": "Alle vier Seiten haben genau drei Antworten bekommen. Vier Katzen teilen sich ein Kissen, und keine beschwert sich.",
+    "gap": {
+      "ab": "1 Punkt und 2 Punkte, direkt nebeneinander. Selbst deine älteste Antwort hüpft noch, also hat die Katze das Messen gelassen und mitgespielt.",
+      "ac": "Zwei Stufen liegen dazwischen. Die eine rennt hinaus, die andere schaut in die Tiefe. Dein Tempo hängt stark von der Frage ab.",
+      "ad": "1 Punkt und 4 Punkte, weiter geht es nicht auseinander. Ein Kätzchen und ein Bergeinsiedler liegen unter einer Decke.",
+      "bc": "2 Punkte und 3 Punkte, direkt nebeneinander. Die eine schaut aufs Ergebnis, die andere aufs Gefühl, und beide sitzen ruhig in der Mitte.",
+      "bd": "2 Punkte und 4 Punkte, zwei Stufen auseinander. Die eine will gewinnen, die andere fragt, was Gewinnen eigentlich ist.",
+      "cd": "3 Punkte und 4 Punkte, direkt nebeneinander. Sogar deine jüngste Antwort sitzt schon am Kamin.",
+      "same": "Alle 12 Antworten sitzen auf derselben Stufe. Die Katze wollte junge von alten trennen und hat nun nichts mehr zu tun."
+    },
+    "try": {
+      "ab": "Such dir eine angefangene Sache aus und bring sie diese Woche zu Ende. Leg die Belohnung zum Naschen vorher fest.",
+      "ac": "Such dir einen Ort aus, an dem du noch nie warst, und nimm diesmal jemanden mit.",
+      "ad": "Setz dich nach etwas Aufregendem zehn Minuten hin und tu nichts. So beenden Katzen die Dinge.",
+      "ba": "Nimm einmal einen Weg, der nicht im Plan steht. Was es gebracht hat, musst du nicht aufschreiben.",
+      "bc": "Denk an etwas, das du neulich geschafft hast, und bedank dich bei der Person, die geholfen hat.",
+      "bd": "Klapp an einem Abend die To-do-Liste zu und schau zehn Minuten aus dem Fenster. Abhaken musst du das nicht.",
+      "ca": "Geh mit einem vertrauten Menschen an einen Ort, der für euch beide neu ist. Ein Café reicht.",
+      "cb": "Nimm dir 30 Minuten von der Zeit für andere und erledige etwas Eigenes, das schon lange wartet.",
+      "cd": "Geh nach einem langen Gespräch nicht direkt nach Hause. Dreh erst eine Runde allein.",
+      "da": "Sag zu einer Einladung, die du auf „ein andermal“ schieben würdest, diesmal Ja.",
+      "db": "Such dir eine Idee aus, die nur in deinem Kopf wohnt, und gib ihr ein Datum. Eine ganz kleine genügt.",
+      "dc": "Erzähl einem Freund oder einer Freundin etwas, worüber du allein nachdenkst. Ein Fazit braucht es nicht.",
+      "even": "Vier Tage, jeden Tag eins: spielen, etwas fertig machen, dich bei jemandem melden, still sitzen. Achte darauf, welcher Tag am leichtesten war."
+    },
+    "answers": {
+      "q1": {
+        "a": "Deine Füße waren weg, bevor du die Karte aufgeschlagen hast. Verlaufen zählt hier als eine Reisegeschichte mehr.",
+        "b": "Du hast den Stuhl von der Aussicht zu den Leuten gedreht. Auch in der Fremde sucht diese Antwort einen Stammplatz.",
+        "c": "Der Markt im Viertel macht dich neugieriger als der berühmte Fotopunkt. Ich würde die Tour am Fischstand beginnen.",
+        "d": "Eine neue Gasse, die dir bekannt vorkommt? Meine Ohren stehen. Hier lockt dich nicht das Neue, sondern diese seltsame Vertrautheit."
+      },
+      "q2": {
+        "a": "Der Körper ist schneller als der Gedanke. Erst mal das Fell sträuben, das ist auch meine Spezialität.",
+        "b": "Du willst gewinnen, aber nicht mit Tricks. Mit Schiedsrichter fühlt sich diese Antwort wohl.",
+        "c": "Statt Partei zu ergreifen, hast du alle Stimmen auf den Tisch gelegt. Das dauert, aber du suchst eine Tür, durch die alle passen.",
+        "d": "Du schaust vom Fensterbrett zu und mischst dich nicht ein. Nur löst sich ab und zu etwas doch nicht von selbst."
+      },
+      "q3": {
+        "a": "Ganz oben auf deiner Liste steht Spaß. Das Leckerli, das du noch nicht kennst, wird zuerst geöffnet.",
+        "b": "Du hast die Freude am Aufstocken gewählt. Ein Kratzbaum ist erst fertig, wenn du oben sitzt.",
+        "c": "Du hast Menschen gewählt, die bleiben, nicht Zeilen im Lebenslauf. Und neben ihnen willst du selbst ein Stück wachsen.",
+        "d": "Du hast die Ruhe innen gewählt, nicht den Applaus von außen. Und das Universum gleich dazu: leise, aber nicht bescheiden."
+      },
+      "q4": {
+        "a": "Das Kind lacht sofort. Du hast aus einer schweren Frage ein Spiel gemacht.",
+        "b": "Du hast dem Dasein eine Aufgabe gegeben. Diese Antwort traut dem Sinn, den man selbst macht, mehr als dem fertigen.",
+        "c": "Mit zwei Wörtern gab es Hausaufgabe und Geschenk zugleich. Beim Warum hattest du mehr als einen Menschen vor Augen.",
+        "d": "Du hast ein Fragezeichen zurückgegeben. Nicht zu wissen ist für diese Antwort in Ordnung."
+      },
+      "q5": {
+        "a": "Was es noch nicht gibt, reizt dich mehr als das, was war. Kommt ein neuer Karton, machst du ihn als Erstes auf.",
+        "b": "Du bist nirgendwohin gereist, du bist im Heute geblieben. Diese Antwort fängt mit dem an, was schon da ist.",
+        "c": "Du hast die Maschinen stehen lassen und die Zeit der Bilder und Statuen gewählt. Diese Antwort fragt, was die Menschen damals fühlten.",
+        "d": "Du traust dem, was sehr lange gehalten hat. Übrigens ging es Katzen im alten Ägypten auch recht gut."
+      },
+      "q6": {
+        "a": "An dieser Frage bist du einfach vorbeigelaufen. Im Moment sieht der Tag vor dir größer aus.",
+        "b": "Du hast das Ende wie einen Abgabetermin gelesen. Darum steht heute noch etwas mehr auf der Liste.",
+        "c": "Du hast keine Mauer gesehen, sondern einen Wechsel der Jahreszeit. Diese Antwort hetzt nicht und versteckt sich nicht.",
+        "d": "Du hast etwas Großes und Fernes in das Wort Zuhause gepackt. Diese Antwort findet im Fremden eine vertraute Ecke."
+      },
+      "q7": {
+        "a": "Dein Fuß wippt schon. Du hörst Musik nicht nur, du reitest auf ihr.",
+        "b": "Du hast Lieder gewählt, die alle mitsingen können. Ein gemeinsamer Refrain schlägt das Meisterwerk, das nur du kennst.",
+        "c": "Du hast Musik gewählt, die nach einmal Hören nicht fertig ist. Du spielst sie noch mal und suchst den Ton, der dir entging.",
+        "d": "Du hast die Stille auf die Playlist gesetzt. Für diese Antwort ist auch die Lücke zwischen den Tönen Musik."
+      },
+      "q8": {
+        "a": "Das Lachen merkst du dir vor dem Namen. Die erste Prüfung: Könnt ihr zusammen spielen?",
+        "b": "Du liest zuerst die Hinweise von außen, etwa Kleidung und Beruf. Ehrlich gewählt, da hat die Katze genickt.",
+        "c": "Du misst die Wärme der Person, nicht nur ihre Worte. Unbeholfen und echt gewinnt hier gegen glatt und höflich.",
+        "d": "Du schaust in die Augen, bevor du die Worte hörst. Bei einer Katze gilt langsames Blinzeln schon als Hallo."
+      },
+      "q9": {
+        "a": "Je leerer der Wochenendplan, desto besser. Ein „Kommst du raus?“, und du hast die Schuhe schon an.",
+        "b": "Auch ein freier Tag fühlt sich mit einem Häkchen besser an. Trag ein Nickerchen ein, und die Katze stimmt zu.",
+        "c": "Du hast lange Gespräche gewählt, keine lange Gästeliste. Ein paar vertraute Gesichter, und niemand schaut auf die Uhr.",
+        "d": "Statt Leuten triffst du dieses Wochenende die Sterne. Zeit allein zählt für diese Antwort als Erholung."
+      },
+      "q10": {
+        "a": "Ein Schild mit „Kein Zutritt“ macht dich erst recht neugierig. Ich kratze auch an jeder geschlossenen Tür.",
+        "b": "Für dich sind Regeln eine Leiter, kein Zaun. Wenn die Sprossen stimmen, geht es schneller.",
+        "c": "Du hast deinen eigenen Maßstab genommen, nicht das Regelbuch der anderen. Brav sein auf Befehl passt nicht zu dieser Antwort.",
+        "d": "Du bist einen Schritt zurückgetreten und hast gesehen, dass Menschen die Regeln schrieben. Der Stimme innen traust du mehr als dem Aushang an der Wand."
+      },
+      "q11": {
+        "a": "Traum ist Traum, und Morgen ist Morgen. Erst das Frühstück, dann die Deutung.",
+        "b": "Sogar dein Schlaf soll dem Plan helfen. Die Katze hofft, dass du im Traum nicht zur Arbeit gehst.",
+        "c": "Du hast den Traum als Zettel von dir an dich gelesen. Vermutlich schreibst du ihn auf oder erzählst ihn noch vor dem Frühstück.",
+        "d": "Du hast den Traum als Geschichte aus einem anderen Leben gelesen. Ob das stimmt, weiß auch die Katze nicht, aber deine Fantasie bekam viel Platz."
+      },
+      "q12": {
+        "a": "Du gibst den Moment jetzt aus, statt ihn aufzuheben. Ich habe auch noch nie ein Leckerli für morgen übrig gelassen.",
+        "b": "Du schaust auf die Zeit wie auf dein Portemonnaie. Wer zu spät kommt, kriegt in Gedanken eine Rechnung.",
+        "c": "Du glaubst, dass zurückkommt, was du heute tust. Kleine Freundlichkeiten gehen dir deshalb wohl selten durch.",
+        "d": "Du hast die Uhr von der Wand genommen. Behalte nur die Zeit für Verabredungen, deine Freunde danken es dir."
       }
     }
   }

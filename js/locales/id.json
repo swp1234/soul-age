@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Berapa Umur Jiwamu? Tes Gratis | DopaBrain",
-    "description": "Temukan usia sejati jiwamu dengan 12 pertanyaan spiritual mendalam! Tes gratis, hasil instan."
+    "description": "Jawab 12 pertanyaan, lalu seekor kucing bercerita tentang usia jiwamu dan menunjukkan jawabanmu yang paling muda dan paling tua. Tes gratis, sekadar untuk seru-seruan."
   },
   "a11y": {
     "skip": "Langsung ke konten"
@@ -104,48 +104,38 @@
       "name": "Jiwa Bayi",
       "emoji": "👶",
       "age": "~500 tahun",
-      "desc": "Jiwamu segar dan baru! Kamu mengalami hidup dengan kegembiraan dan keajaiban murni. Semua adalah petualangan, dan kamu terjun ke dunia dengan rasa ingin tahu yang tak kenal takut.",
-      "good": "Kamu berani memulai dan menikmati hal kecil.",
-      "try": "Selesaikan satu hal sebelum memulai yang berikutnya."
+      "desc": "Jiwa ini tinggal di halaman pertama buku cerita si kucing. Tanpa satu pun jawaban 1 poin, kamu tidak bisa sampai di sini. Jadi di suatu pertanyaan kamu pasti lari mengejar yang seru."
     },
     "young": {
       "name": "Jiwa Muda",
       "emoji": "⚡",
       "age": "~3.000 tahun",
-      "desc": "Jiwamu ambisius dan bersemangat. Kamu di sini untuk membuktikan diri dan meninggalkan jejakmu di dunia. Kesuksesan, pencapaian, dan pengakuan membakar semangatmu.",
-      "good": "Kamu menetapkan tujuan dan terus maju.",
-      "try": "Sisakan satu malam tanpa rencana atau tujuan."
+      "desc": "Dalam buku cerita si kucing, jiwa ini baru saja berangkat. Halaman ini terbuka kalau rata-rata jawabanmu 2 poin atau sedikit di atasnya."
     },
     "mature": {
       "name": "Jiwa Dewasa",
       "emoji": "🌿",
       "age": "~10.000 tahun",
-      "desc": "Jiwamu telah menjalani banyak kehidupan. Kamu mencari koneksi mendalam, memahami emosi kompleks, dan menghargai pertumbuhan pribadi di atas kesuksesan materi.",
-      "good": "Kamu mendengar dan menangkap yang tidak diucapkan.",
-      "try": "Katakan kebutuhanmu sebelum membantu orang lain."
+      "desc": "Jiwa ini tinggal tepat di tengah buku cerita si kucing. Totalmu ada di tengah skala, tempat jawaban muda dan jawaban tua saling tarik."
     },
     "old": {
       "name": "Jiwa Tua",
       "emoji": "🦉",
       "age": "~35.000 tahun",
-      "desc": "Jiwamu membawa kebijaksanaan kuno. Kamu melihat gambaran besar, menghargai kedamaian di atas ambisi, dan sering merasa tidak sepenuhnya memiliki dunia modern ini.",
-      "good": "Kamu tetap tenang saat orang lain terburu-buru.",
-      "try": "Katakan ya untuk satu hal yang belum pernah kamu lakukan."
+      "desc": "Di bagian akhir buku cerita si kucing, jiwa ini menguasai tempat di dekat perapian. Kamu duduk di sini kalau rata-rata jawabanmu mendekati 3 poin."
     },
     "transcendent": {
       "name": "Jiwa Transenden",
       "emoji": "✨",
       "age": "~100.000+ tahun",
-      "desc": "Jiwamu mendekati akhir perjalanan duniawinya. Kamu berada di antara dunia, melihat menembus ilusi, dan memancarkan ketenangan yang bisa dirasakan orang lain.",
-      "good": "Kamu bisa melepas hal yang membuat orang lain sulit tidur.",
-      "try": "Ceritakan satu kekhawatiran kepada teman, jangan diselesaikan sendiri."
+      "desc": "Jiwa di halaman terakhir buku cerita si kucing. Tanpa satu pun jawaban 4 poin, kamu tidak bisa sampai di sini. Soal duduk di bulan, tentu saja itu karangan."
     }
   },
   "result": {
     "title": "Usia Jiwamu",
     "years": "tahun",
     "retake": "Ulangi Tes",
-    "reflectionNote": "Refleksi diri edukatif berdasarkan perspektif arketipe jiwa. Bukan diagnosis klinis."
+    "reflectionNote": "Tes berbentuk cerita, sekadar untuk seru-seruan. Ini bukan tes psikologi atau diagnosis, dan usia jiwa tidak bisa benar-benar diukur."
   },
   "share": {
     "copied": "Tersalin!"
@@ -156,17 +146,17 @@
   "about": {
     "toggle": "Tentang Tes Usia Jiwa",
     "heading1": "Cara Kerja Tes Usia Jiwa",
-    "text1": "Tes ini menyajikan 12 pertanyaan tentang pandangan dunia, nilai, dan instingmu. Setiap pertanyaan menawarkan 4 jawaban.",
-    "heading2": "Memahami Tingkat Usia Jiwa",
-    "text2": "Konsep usia jiwa berasal dari filosofi spiritual. Tes ini untuk hiburan dan refleksi diri.",
-    "boundary": "Catatan Edukatif: Uji usia jiwa adalah sarana introspeksi diri berbasis psikologi transpersonal dan bukan diagnosis medis klinis.",
+    "text1": "Ada 12 pertanyaan. Setiap jawaban bernilai 1 sampai 4 poin: 1 untuk jawaban yang langsung lari mencoba, 4 untuk yang mundur selangkah dan mengamati. Poin dari 12 jawaban dijumlahkan, dan totalnya menentukan satu dari lima jiwa.",
+    "heading2": "Dari mana asal gagasan usia jiwa?",
+    "text2": "Gagasan bahwa jiwa menua melalui banyak kehidupan berasal dari buku-buku spiritual. Itu cerita, bukan fakta yang sudah terbukti. Di sini seekor kucing meminjamnya untuk membahas jawaban yang kamu pilih.",
+    "boundary": "Tes ini dibuat untuk bersenang-senang dan melihat sebentar pilihanmu sendiri. Skornya hanya jumlah poin jawabanmu. Skor itu tidak mengukur kepribadian atau kesehatan mental.",
     "faqTitle": "Pertanyaan Umum (FAQ)",
-    "faq1Q": "Q: Apa saja 5 tingkatan usia jiwa?",
-    "faq1A": "A: Jiwa Bayi, Jiwa Muda, Jiwa Dewasa, Jiwa Tua, Jiwa Transenden.",
-    "faq2Q": "Q: Bagaimana 12 pertanyaan mengukur kematangan jiwa?",
-    "faq2A": "A: Menilai reaksi spontanmu terhadap kesendirian, konflik, dan empati untuk memetakan dorongan spiritual terdalam.",
+    "faq1Q": "Q: Berapa poin untuk setiap jiwa?",
+    "faq1A": "A: Jiwa Bayi (12–23), Jiwa Muda (24–28), Jiwa Dewasa (29–32), Jiwa Tua (33–36), Jiwa Transenden (37–48)",
+    "faq2Q": "Q: Bagaimana hasilnya dihitung?",
+    "faq2A": "A: Kami menjumlahkan poin setiap jawaban, dari 1 sampai 4. Totalnya antara 12 dan 48, dan angka itu menentukan jiwa serta usianya. Teksnya bergantung pada berapa banyak jawaban dari tiap jenis dan jawaban mana yang kamu pilih.",
     "faq3Q": "Q: Apakah usia jiwa berkaitan dengan usia fisik atau IQ?",
-    "faq3A": "A: Sama sekali tidak. Usia jiwa menunjukkan kedewasaan pandangan hidup, bukan tahun kelahiran atau skor kognitif.",
+    "faq3A": "A: Tidak. Ini usia dalam cerita, hasil menjumlahkan poin jawabanmu. Kalau lain hari jawabanmu berbeda, usianya juga berubah.",
     "faq4Q": "Q: Apakah jawaban saya disimpan di server?",
     "faq4A": "A: Tidak pernah. Seluruh pemrosesan dilakukan secara lokal dan privat di perambanmu.",
     "reviewDate": "Terakhir diperbarui: Desember 2026",
@@ -184,9 +174,8 @@
   },
   "v2": {
     "back": "Pertanyaan sebelumnya",
-    "seen": "Yang sudah dilihat jiwamu",
+    "seen": "Yang mungkin dilihat jiwa seusia ini",
     "ago": "sekitar {n} tahun lalu",
-    "good": "Mudah bagimu",
     "try": "Coba minggu ini",
     "pair": "Bandingkan dengan teman",
     "pairLead": "Jiwa apa yang dimiliki temanmu? Pilihanmu hanya ada di halaman ini.",
@@ -236,6 +225,166 @@
       "zodiac": {
         "name": "Kecocokan Zodiak",
         "line": "Periksa kecocokan zodiak Anda"
+      }
+    }
+  },
+  "read": {
+    "lean": [
+      "Petualangan",
+      "Pencapaian",
+      "Kedekatan",
+      "Perenungan"
+    ],
+    "note": [
+      "kelihatannya seru, jadi berangkat",
+      "membangun dan mencapai sesuatu",
+      "orang lain dan isi hati",
+      "mundur selangkah dan mengamati"
+    ],
+    "points": [
+      "1 poin",
+      "2 poin",
+      "3 poin",
+      "4 poin"
+    ],
+    "counts": "Ke mana 12 jawabanmu pergi",
+    "sum": "Total {sum} poin. Rentang jiwa ini {from} sampai {to}.",
+    "gapTitle": "Jawaban termuda dan tertuamu",
+    "young": "Jawaban termuda",
+    "old": "Jawaban tertua",
+    "why": "Jawaban di balik hasil ini",
+    "all": "Baca semua 12 jawaban",
+    "solo": {
+      "a": "Petualangan lari paling depan, yang lain masih mengatur napas jauh di belakang. Ini jawaban-jawaban yang begitu pintu terbuka langsung keluar.",
+      "b": "Pencapaian memegang bendera di depan. Kalau dipanggil, jawaban-jawaban ini akan bilang, “Sebentar, selesaikan ini dulu.”",
+      "c": "Kedekatan duduk di barisan depan. Berkali-kali kamu memilih dengan siapa dan bagaimana rasanya, bukan apa yang dikerjakan.",
+      "d": "Perenungan menguasai ambang jendela tertinggi. Saat yang lain berlarian, jawaban-jawaban ini cuma menggoyangkan ekor."
+    },
+    "pair": {
+      "ab": "Kamu melompat karena kelihatannya seru, dan begitu masuk, kamu ingin menang. Campuran ini memasang papan skor di tempat bermain.",
+      "ac": "Kamu lari keluar dulu, lalu balik lagi untuk bertanya siapa yang ikut. Petualangan memimpin, tapi jawabanmu kurang berminat pergi sendirian.",
+      "ad": "Kamu berlarian, lalu tiba-tiba lama menatap ke luar jendela. Awalnya cepat, dengan jeda-jeda sunyi di antaranya.",
+      "ba": "Kamu menetapkan tujuan, lalu lewat jalan kecil. Puncaknya tetap didaki, tapi lewat tangga yang paling seru.",
+      "bc": "Yang ingin kamu capai ada di depan, dengan satu kursi kosong untuk teman di sebelah. Kamu mungkin sudah tahu siapa yang pertama kamu telepon kalau ada kabar baik.",
+      "bd": "Pekerjaan beres, sambil dalam hati bertanya, “Semua ini untuk apa, ya?” Kaki sibuk dan ekor santai di kucing yang sama.",
+      "ca": "Kamu mengurus orang-orangmu dulu, lalu mengajak mereka main. Di campuran ini, obrolan dalam terjadi sambil jalan kaki.",
+      "cb": "Di sini rasa peduli datang bersama daftar tugas. Jawaban-jawaban ini tidak berhenti di rasa khawatir, tapi langsung membereskan sesuatu.",
+      "cd": "Kamu mendengarkan lama, lalu memikirkannya lagi sendirian di rumah. Obrolannya selesai, tapi di kepalamu belum.",
+      "da": "Kamu duduk tenang di jendela sampai seekor kupu-kupu lewat. Ketenangan memimpin, tapi rasa penasaran punya sakelar sendiri.",
+      "db": "Kamu mengamati dari jauh dan bergerak hanya saat perlu. Kebanyakan jawabannya tenang, dengan sasaran yang jelas di sana-sini.",
+      "dc": "Kamu mundur selangkah tanpa memunggungi orang. Waktu sendiri dulu, lalu duduk di sebelah orang yang dekat."
+    },
+    "tie": {
+      "ab": "Petualangan dan Pencapaian seri. Satu kaki mengajak main, satu lagi mengajak menyelesaikan, dan keduanya ingin duluan.",
+      "ac": "Petualangan dan Kedekatan seri. Ingin pergi dan ingin tetap dekat sama beratnya, jadi jawabannya mirip “ayo ikut aku”.",
+      "ad": "Petualangan dan Perenungan seri. Satu sisi lari di atap, sisi lain berbaring di atap yang sama sambil menghitung bintang.",
+      "bc": "Pencapaian dan Kedekatan seri. Kamu ingin sampai duluan, tapi terus menoleh mencari temanmu.",
+      "bd": "Pencapaian dan Perenungan seri. Di tengah panjatan, si kucing bingung mau naik lagi atau menikmati pemandangan.",
+      "cd": "Kedekatan dan Perenungan seri. Ada hari untuk duduk di pangkuan, ada hari untuk masuk lemari."
+    },
+    "mixed": {
+      "a": "Pencapaian, Kedekatan, dan Perenungan hampir sama banyak, Petualangan paling sedikit. Karena sibuk peduli, bekerja, dan berpikir, rencana dadakan pindah ke baris belakang.",
+      "b": "Petualangan, Kedekatan, dan Perenungan hampir sama banyak, Pencapaian paling sedikit. Papan skor ditinggal di rumah, waktunya main, bertemu orang, dan melamun.",
+      "c": "Petualangan, Pencapaian, dan Perenungan hampir sama banyak, Kedekatan paling sedikit. Seperti kucing yang sibuk sendiri dan istirahat pun sendiri.",
+      "d": "Petualangan, Pencapaian, dan Kedekatan hampir sama banyak, Perenungan paling sedikit. Terlalu banyak urusan, permainan, dan janji sampai jendela tidak sempat dilirik."
+    },
+    "even": "Keempat sisi mendapat tepat tiga jawaban. Empat kucing berbagi satu bantal dan tidak ada yang protes.",
+    "gap": {
+      "ab": "1 poin dan 2 poin, bersebelahan. Jawaban tertuamu pun masih melompat-lompat, jadi si kucing berhenti mengukur dan ikut main.",
+      "ac": "Berjarak dua langkah. Yang satu lari ke luar, yang satu menengok ke dalam. Kecepatanmu sangat tergantung pertanyaannya.",
+      "ad": "1 poin dan 4 poin, jarak terjauh yang ada. Anak kucing dan pertapa gunung tidur di bawah satu selimut.",
+      "bc": "2 poin dan 3 poin, bersebelahan. Yang satu melihat hasil, yang satu melihat perasaan, dan keduanya duduk tenang di tengah.",
+      "bd": "2 poin dan 4 poin, berjarak dua langkah. Yang satu berangkat untuk menang, yang satu bertanya apa itu menang.",
+      "cd": "3 poin dan 4 poin, bersebelahan. Bahkan jawaban termudamu sudah duduk di dekat perapian.",
+      "same": "Semua 12 jawaban ada di anak tangga yang sama. Si kucing datang untuk memisahkan yang muda dan yang tua, lalu kehilangan pekerjaan."
+    },
+    "try": {
+      "ab": "Pilih satu hal yang sudah kamu mulai dan selesaikan minggu ini. Tentukan dulu camilan untuk merayakannya.",
+      "ac": "Pilih satu tempat yang belum pernah kamu datangi, dan kali ini ajak seseorang.",
+      "ad": "Setelah melakukan sesuatu yang seru, duduk sepuluh menit tanpa berbuat apa-apa. Begitulah cara kucing menutup acara.",
+      "ba": "Sekali saja, ambil jalan yang tidak ada di rencana. Hasilnya tidak perlu dicatat.",
+      "bc": "Ingat satu hal yang baru kamu selesaikan, lalu ucapkan terima kasih kepada orang yang membantu.",
+      "bd": "Satu malam saja, tutup daftar tugas dan lihat ke luar jendela sepuluh menit. Tidak perlu dicentang.",
+      "ca": "Ajak orang dekat ke tempat yang baru untuk kalian berdua. Satu warung kopi sudah cukup.",
+      "cb": "Ambil 30 menit dari waktu untuk mengurus orang lain dan selesaikan satu urusanmu yang tertunda.",
+      "cd": "Setelah mengobrol panjang, jangan langsung pulang. Jalan dulu satu putaran sendirian.",
+      "da": "Ada ajakan yang biasanya kamu jawab “lain kali”? Kali ini jawab “ayo”.",
+      "db": "Pilih satu ide yang cuma ada di kepala dan beri tanggal. Yang sangat kecil pun boleh.",
+      "dc": "Ceritakan kepada teman satu hal yang selama ini kamu pikirkan sendiri. Tidak perlu ada kesimpulan.",
+      "even": "Empat hari, satu hal per hari: main, menyelesaikan sesuatu, menyapa seseorang, diam sejenak. Perhatikan hari mana yang paling ringan."
+    },
+    "answers": {
+      "q1": {
+        "a": "Kakimu sudah berangkat sebelum peta dibuka. Tersesat pun dihitung sebagai satu cerita perjalanan lagi.",
+        "b": "Kamu memutar kursi dari pemandangan ke arah orang. Di tempat asing pun jawaban ini mencari kursi seperti pelanggan tetap.",
+        "c": "Pasar setempat lebih membuatmu penasaran daripada tempat foto terkenal. Kalau aku pemandunya, kita mulai dari kios ikan.",
+        "d": "Jalan baru yang terasa kenal? Telingaku langsung tegak. Yang menarikmu di sini bukan kebaruannya, tapi rasa akrab yang aneh."
+      },
+      "q2": {
+        "a": "Badan bergerak sebelum pikiran datang. Menegakkan bulu dulu, itu juga keahlianku.",
+        "b": "Kamu ingin menang, tapi tidak mau curang. Kalau ada wasit, jawaban ini merasa aman.",
+        "c": "Kamu tidak memihak, tapi menaruh kata-kata semua orang di meja. Lebih lama, tapi kamu mencari pintu yang bisa dilewati bersama.",
+        "d": "Kamu mengamati dari jendela dan tidak ikut campur. Hanya saja, kadang ada hal yang tidak selesai sendiri."
+      },
+      "q3": {
+        "a": "Kamu menulis kesenangan di puncak daftar. Camilan yang belum pernah dicoba pasti dibuka duluan.",
+        "b": "Kamu memilih asyiknya menumpuk sedikit demi sedikit. Rumah kucing pun belum selesai kalau belum sampai puncak.",
+        "c": "Kamu memilih orang yang tetap di sisimu, bukan baris di CV. Dan kamu ingin ikut tumbuh di sebelah mereka.",
+        "d": "Kamu memilih tenang di dalam, bukan tepuk tangan di luar. Lalu alam semesta sekalian: tenang, tapi tidak tanggung-tanggung."
+      },
+      "q4": {
+        "a": "Anak itu langsung tertawa. Pertanyaan sulit kamu ubah jadi permainan.",
+        "b": "Kamu memberi tugas kepada keberadaan. Jawaban ini lebih percaya makna yang dibuat sendiri daripada yang diberikan.",
+        "c": "Dengan dua kata, kamu memberi anak itu PR dan hadiah. Saat memikirkannya, kamu membayangkan lebih dari satu orang.",
+        "d": "Kamu mengembalikan tanda tanya. Bagi jawaban ini, tidak tahu pun tidak apa-apa."
+      },
+      "q5": {
+        "a": "Yang belum keluar lebih membuatmu penasaran daripada yang sudah lewat. Kalau ada kotak baru datang, kamu yang membukanya duluan.",
+        "b": "Kamu tidak pergi ke zaman mana pun, kamu tinggal di hari ini. Jawaban ini mulai dari yang sudah ada di tangan.",
+        "c": "Kamu melewatkan mesin dan memilih zaman lukisan dan patung. Jawaban ini ingin tahu apa yang dirasakan orang waktu itu.",
+        "d": "Kamu percaya pada yang bertahan sangat lama. Kebetulan, Mesir kuno juga memperlakukan kucing dengan baik."
+      },
+      "q6": {
+        "a": "Kamu melewati pertanyaan ini begitu saja. Untuk sekarang, hari di depanmu terlihat lebih besar.",
+        "b": "Kamu membaca “ada akhirnya” seperti tenggat waktu. Jadi daftar hari ini bertambah satu.",
+        "c": "Kamu melihatnya sebagai pergantian musim, bukan tembok. Jawaban ini tidak terburu-buru dan tidak bersembunyi.",
+        "d": "Kamu memasukkan hal yang besar dan jauh ke dalam kata rumah. Jawaban ini menemukan sudut yang dikenal di tempat asing."
+      },
+      "q7": {
+        "a": "Kakimu sudah mengetuk irama. Kamu bukan mendengarkan musik, tapi menungganginya.",
+        "b": "Kamu memilih lagu yang bisa dinyanyikan semua orang. Refrein bersama lebih enak daripada mahakarya yang cuma kamu tahu.",
+        "c": "Kamu memilih musik yang tidak habis sekali dengar. Kamu memutarnya lagi untuk mencari bunyi yang terlewat.",
+        "d": "Kamu memasukkan keheningan ke daftar putar. Bagi jawaban ini, jeda di antara bunyi juga musik."
+      },
+      "q8": {
+        "a": "Kamu ingat tawanya sebelum namanya. Ujian pertama: bisa main bareng atau tidak.",
+        "b": "Kamu membaca petunjuk luar dulu, seperti pakaian dan jabatan. Pilihan yang jujur, jadi si kucing mengangguk.",
+        "c": "Kamu mengukur kehangatan orangnya, bukan cuma kata-katanya. Di sini tulus yang kikuk menang atas sopan yang licin.",
+        "d": "Kamu melihat mata sebelum mendengar kata. Kepada kucing, berkediplah pelan, dan itu sudah salam."
+      },
+      "q9": {
+        "a": "Makin kosong rencana akhir pekan, makin seru. Satu “keluar, yuk?” dan sepatumu sudah terpasang.",
+        "b": "Hari libur pun lebih puas kalau ada yang dicentang. Masukkan tidur siang ke jadwal, kucing pasti setuju.",
+        "c": "Kamu memilih obrolan panjang, bukan daftar tamu panjang. Beberapa wajah dekat, dan tidak ada yang melihat jam.",
+        "d": "Akhir pekan ini kamu menemui bintang, bukan orang. Bagi jawaban ini, waktu sendiri berarti istirahat."
+      },
+      "q10": {
+        "a": "Tulisan “dilarang masuk” malah membuatmu penasaran. Aku juga selalu menggaruk pintu yang tertutup.",
+        "b": "Kamu melihat aturan sebagai tangga, bukan pagar. Kalau urutannya jelas, sampainya lebih cepat.",
+        "c": "Kamu memakai penggaris sendiri, bukan buku aturan orang. Berbuat baik karena disuruh bukan gaya jawaban ini.",
+        "d": "Kamu mundur selangkah dan melihat bahwa aturan juga ditulis orang. Suara di dalam lebih kamu percaya daripada pengumuman di dinding."
+      },
+      "q11": {
+        "a": "Mimpi ya mimpi, pagi ya pagi. Sarapan dulu, artinya belakangan.",
+        "b": "Yang kamu lihat saat tidur pun mau dipakai untuk rencana. Kucing berharap kamu tidak ikut kerja di dalam mimpi.",
+        "c": "Kamu membaca mimpi sebagai catatan dari dirimu sendiri. Mungkin langsung kamu tulis atau ceritakan sebelum sarapan.",
+        "d": "Kamu membaca mimpi sebagai cerita dari kehidupan lain. Benar atau tidak, kucing pun tidak tahu, tapi imajinasimu dapat ruang luas."
+      },
+      "q12": {
+        "a": "Kamu memakai momen sekarang, bukan menyimpannya. Aku juga belum pernah menyisakan camilan untuk besok.",
+        "b": "Kamu melihat waktu seperti melihat dompet. Teman yang terlambat mendapat tagihan diam-diam.",
+        "c": "Menurutmu, yang kamu lakukan hari ini suatu saat kembali. Jadi kebaikan kecil pun mungkin tidak kamu lewatkan.",
+        "d": "Kamu menurunkan jam dari dinding. Simpan saja jam janji dengan teman, mereka akan berterima kasih."
       }
     }
   }

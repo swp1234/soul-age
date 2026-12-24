@@ -4,12 +4,12 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title data-i18n="meta.title">How Old Is Your Soul? Free Soul Age Test | DopaBrain</title>
-    <meta name="description" data-i18n="meta.description" content="Discover your soul's true age with 12 deep spiritual questions! Are you an Infant Soul (~500 yrs), Old Soul (~35K yrs), or Transcendent (~100K+ yrs)? Free test, instant results.">
+    <meta name="description" data-i18n="meta.description" content="Answer 12 questions and a cat tells you a story about how old your soul is, then points at your youngest and your oldest answer. A free test, just for fun.">
     <meta name="dateModified" content="2026-12-25">
     <meta name="robots" content="max-image-preview:large">
 
     <meta property="og:title" content="How Old Is Your Soul? | DopaBrain">
-    <meta property="og:description" content="Discover your soul's true age with this mystical test!">
+    <meta property="og:description" content="Answer 12 questions and a cat tells you how old your soul is.">
     <meta property="og:image" content="https://dopabrain.com/portal/img/og/soul-age.png">
     <meta property="og:image:type" content="image/png">
     <meta property="og:image:width" content="1200">
@@ -18,7 +18,7 @@
     <meta property="og:type" content="website">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="How Old Is Your Soul?">
-    <meta name="twitter:description" content="Discover your soul's true age with this mystical test!">
+    <meta name="twitter:description" content="Answer 12 questions and a cat tells you how old your soul is.">
     <meta name="twitter:image" content="https://dopabrain.com/portal/img/og/soul-age.png">
 
     <link rel="canonical" href="https://dopabrain.com/soul-age/">
@@ -36,14 +36,14 @@
     </script>
     <link rel="manifest" href="manifest.json">
     <link rel="icon" href="icon-192.svg" type="image/svg+xml">
-    <link rel="stylesheet" href="css/style.css?v=20261225">
-    <script src="js/i18n.js?v=20261225" defer></script>
+    <link rel="stylesheet" href="css/style.css?v=20261225c">
+    <script src="js/i18n.js?v=20261225c" defer></script>
     <script type="application/ld+json">
         {
           "@context": "https://schema.org",
           "@type": "WebApplication",
           "name": "How Old Is Your Soul? - Soul Age Test",
-          "description": "Discover your soul's true age with 12 deep reflective questions exploring perspective, empathy, and wisdom.",
+          "description": "Answer 12 questions and a cat tells you a story about how old your soul is. A free test, just for fun.",
           "url": "https://dopabrain.com/soul-age/",
           "image": "https://dopabrain.com/portal/img/og/soul-age.png",
           "dateModified": "2026-12-25",
@@ -165,7 +165,7 @@
                 <button id="startBtn" class="sa-btn" type="button" data-i18n="app.start">Start the test</button>
                 <p class="sa-meta"><span data-i18n="v2.meta.0">12 questions</span><span data-i18n="v2.meta.1">About 2 min</span><span data-i18n="v2.meta.2">5 cats</span></p>
                 <div id="faces" class="sa-faces" aria-hidden="true"></div>
-                <p class="sa-small" data-i18n="result.reflectionNote">Educational self-reflection based on archetypal soul perspectives. Not a clinical diagnosis.</p>
+                <p class="sa-small" data-i18n="result.reflectionNote">A story test, just for fun. It is not a psychological test or a diagnosis, and nobody can measure the age of a soul.</p>
             </div>
         </section>
 
@@ -184,7 +184,8 @@
                 <p class="sa-kicker" data-i18n="result.title">Your Soul Age</p>
                 <h2 id="tierName" tabindex="-1"></h2>
                 <p class="sa-age"><b id="soulAgeNumber"></b> <span data-i18n="result.years">years old</span></p>
-                <p id="tierDesc"></p>
+                <p id="core" class="sa-core" data-answer-reading></p>
+                <p id="tierDesc" class="sa-small"></p>
                 <div class="sa-actions">
                     <button id="shareBtn" class="sa-btn" type="button" data-i18n="v2.send">Send the test to friends</button>
                     <button id="downloadCardBtn" class="sa-btn soft" type="button" data-i18n="v2.save">Save as a picture</button>
@@ -192,14 +193,35 @@
                 <p id="feedback" class="sa-feedback" role="status"></p>
             </article>
 
-            <section class="sa-card">
-                <h2 data-i18n="v2.seen">What your soul has already seen</h2>
-                <ol id="seen" class="sa-seen"></ol>
+            <section class="sa-card" data-answer-reading>
+                <h2 data-i18n="read.counts">Where your 12 answers went</h2>
+                <ul id="counts" class="sa-counts"></ul>
+                <p id="sum" class="sa-small"></p>
             </section>
 
-            <section class="sa-card sa-two">
-                <div><h2 data-i18n="v2.good">Comes easily to you</h2><p id="good"></p></div>
-                <div><h2 data-i18n="v2.try">Try this week</h2><p id="tryThis"></p></div>
+            <section class="sa-card" data-answer-reading>
+                <h2 data-i18n="read.gapTitle">Your youngest and your oldest answer</h2>
+                <div id="gapAnswers" class="sa-two"></div>
+                <p id="gapText" class="sa-verdict"></p>
+            </section>
+
+            <section class="sa-card" data-answer-reading>
+                <h2 data-i18n="v2.try">Try this week</h2>
+                <p id="tryThis"></p>
+            </section>
+
+            <section class="sa-card" data-answer-reading>
+                <h2 data-i18n="read.why">The answers behind this result</h2>
+                <div id="why" class="sa-two"></div>
+                <details id="allAnswers" class="sa-all">
+                    <summary data-i18n="read.all">Read all 12 answers</summary>
+                    <div id="all"></div>
+                </details>
+            </section>
+
+            <section class="sa-card">
+                <h2 data-i18n="v2.seen">Scenes a soul this old would have seen</h2>
+                <ol id="seen" class="sa-seen"></ol>
             </section>
 
             <section class="sa-card">
@@ -211,7 +233,7 @@
 
             <nav class="sa-next" aria-labelledby="next-title">
                 <h2 id="next-title" data-i18n="v2.next">Try one of these next</h2>
-                <a class="sa-main" href="/daily-tarot/" data-related><img src="/portal/img/domains/fortune/daily-tarot.svg" alt="" width="240" height="180" loading="lazy"><span><strong data-i18n="v2.tests.tarot.name">Daily Tarot Reading</strong><span data-i18n="v2.tests.tarot.line">3-card spread &amp; AI analysis</span></span></a>
+                <a class="sa-main" href="/daily-tarot/" data-related><img src="/portal/img/domains/fortune/daily-tarot.svg" alt="" width="240" height="180" loading="lazy"><span><strong data-i18n="v2.tests.tarot.name">Daily Tarot Reading</strong><span data-i18n="v2.tests.tarot.line">Three cards for today</span></span></a>
                 <div class="sa-grid">
                     <a href="/zodiac-match/" data-related><img src="/portal/img/domains/fortune/zodiac-match.svg" alt="" width="240" height="180" loading="lazy"><strong data-i18n="v2.tests.zodiac.name">Zodiac Compatibility</strong></a>
                     <a href="/animal-personality/" data-related><img src="/portal/img/domains/persona/animal-personality.svg" alt="" width="240" height="180" loading="lazy"><strong data-i18n="v2.tests.animal.name">Animal Personality Test</strong></a>
@@ -249,28 +271,28 @@
         <summary data-i18n="about.toggle">About the Soul Age Test</summary>
         <div class="about-content">
           <h2 data-i18n="about.heading1">How the Soul Age Test Works</h2>
-          <p data-i18n="about.text1">The Soul Age Test presents 12 thought-provoking questions about your worldview, values, and instincts. Each question offers 4 responses representing different levels of soul maturity, from the adventurous Infant Soul to the enlightened Transcendent Soul. Your answers reveal which of the 5 soul age tiers best matches your spiritual personality.</p>
-          <h2 data-i18n="about.heading2">Understanding Soul Age Tiers</h2>
-          <p data-i18n="about.text2">The concept of soul age comes from spiritual philosophy suggesting that souls evolve through multiple lifetimes. Younger souls seek excitement and material success, while older souls gravitate toward wisdom, peace, and inner understanding. This test is for entertainment and self-reflection purposes.</p>
-          <p class="about-note" data-i18n="about.boundary">Educational Note: The soul age assessment is an introspective archetype framework inspired by transpersonal psychology and narrative philosophy. It is designed for self-discovery and entertainment, not clinical diagnosis.</p>
+          <p data-i18n="about.text1">There are 12 questions. Each answer is worth 1 to 4 points: 1 for the "let's go" answer, 4 for the one that steps back and watches. Your 12 answers are added up, and the total picks one of five souls.</p>
+          <h2 data-i18n="about.heading2">Where does the idea of soul age come from?</h2>
+          <p data-i18n="about.text2">The idea that souls grow older over many lives comes from spiritual books. It is a story, not an established fact. Here a cat borrows it to tell you something about the answers you picked.</p>
+          <p class="about-note" data-i18n="about.boundary">This test is for fun and a short look at your own choices. The score is only your answers added up. It does not measure personality or mental health.</p>
 
           <h2 class="faq-heading" data-i18n="about.faqTitle">Frequently Asked Questions</h2>
           <div class="faq-section">
             <div class="faq-item about-faq-item">
-              <strong class="about-faq-q" data-i18n="about.faq1Q">Q: What are the 5 soul age archetypes?</strong>
-              <p class="about-faq-a" data-i18n="about.faq1A">A: Infant (instinct & survival), Baby (rules & belonging), Young (ambition & achievement), Mature (empathy & introspection), and Old/Transcendent (universal wisdom & peace).</p>
+              <strong class="about-faq-q" data-i18n="about.faq1Q">Q: How many points does each soul cover?</strong>
+              <p class="about-faq-a" data-i18n="about.faq1A">A: Infant Soul (12–23), Young Soul (24–28), Mature Soul (29–32), Old Soul (33–36), Transcendent Soul (37–48)</p>
             </div>
             <div class="faq-item about-faq-item">
-              <strong class="about-faq-q" data-i18n="about.faq2Q">Q: How do the 12 questions measure soul maturity?</strong>
-              <p class="about-faq-a" data-i18n="about.faq2A">A: Each question presents scenarios exploring how you process conflict, solitude, ambition, and empathy, scoring your instinctive alignment across the 5 developmental stages.</p>
+              <strong class="about-faq-q" data-i18n="about.faq2Q">Q: How is the result worked out?</strong>
+              <p class="about-faq-a" data-i18n="about.faq2A">A: We add the 1 to 4 points of every answer. The total runs from 12 to 48 and decides the soul and its age. The text depends on how many answers of each kind you picked and on the exact answers you chose.</p>
             </div>
             <div class="faq-item about-faq-item">
               <strong class="about-faq-q" data-i18n="about.faq3Q">Q: Is soul age linked to biological age or IQ?</strong>
-              <p class="about-faq-a" data-i18n="about.faq3A">A: No. Soul age reflects existential worldview and emotional detachment rather than chronological years lived or cognitive intelligence.</p>
+              <p class="about-faq-a" data-i18n="about.faq3A">A: No. It is a storybook age made from the points of your answers. Answer differently on another day and the age changes too.</p>
             </div>
             <div class="faq-item about-faq-item">
-              <strong class="about-faq-q" data-i18n="about.faq4Q">Q: Are my test choices or archetype results saved?</strong>
-              <p class="about-faq-a" data-i18n="about.faq4A">A: Never. Calculations take place entirely within your local browser session. No personal data or archetype profiles are ever stored on remote servers.</p>
+              <strong class="about-faq-q" data-i18n="about.faq4Q">Q: Are my answers or my result saved?</strong>
+              <p class="about-faq-a" data-i18n="about.faq4A">A: No. The points are added up in your browser. Your answers and your result are not sent to a server.</p>
             </div>
           </div>
 
@@ -290,6 +312,6 @@
     </dialog>
 
     <script src="js/cats.js?v=20261225" defer></script>
-    <script src="js/app.js?v=20261225b" defer></script>
+    <script src="js/app.js?v=20261225c" defer></script>
 </body>
 </html>

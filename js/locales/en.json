@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "How Old Is Your Soul? Free Soul Age Test | DopaBrain",
-    "description": "Discover your soul's true age with 12 deep spiritual questions! Are you an Infant Soul (~500 yrs), Old Soul (~35K yrs), or Transcendent (~100K+ yrs)? Free test, instant results."
+    "description": "Answer 12 questions and a cat tells you a story about how old your soul is, then points at your youngest and your oldest answer. A free test, just for fun."
   },
   "a11y": {
     "skip": "Skip to content"
@@ -104,48 +104,38 @@
       "name": "Infant Soul",
       "emoji": "👶",
       "age": "~500 years",
-      "desc": "Your soul is fresh and new! You experience life with pure excitement and wonder. Everything is an adventure, and you dive into the world with fearless curiosity.",
-      "good": "You start without fear and enjoy small things.",
-      "try": "Finish one thing before you start the next."
+      "desc": "This soul lives on page one of the cat's storybook. Nobody lands here without at least one 1-point answer, so somewhere in there you ran straight for the fun."
     },
     "young": {
       "name": "Young Soul",
       "emoji": "⚡",
       "age": "~3,000 years",
-      "desc": "Your soul is ambitious and driven. You're here to prove yourself and make your mark on the world. Success, achievement, and recognition fuel your fire.",
-      "good": "You set a goal and keep moving toward it.",
-      "try": "Leave one evening without a plan or a goal."
+      "desc": "In the cat's storybook, this soul has just set out on the road. The page opens when your answers average 2 points or a little over."
     },
     "mature": {
       "name": "Mature Soul",
       "emoji": "🌿",
       "age": "~10,000 years",
-      "desc": "Your soul has lived many lives. You seek deep connections, understand complex emotions, and value personal growth over material success.",
-      "good": "You listen and notice what others leave unsaid.",
-      "try": "Say what you need before you help someone else."
+      "desc": "This soul lives in the very middle of the cat's storybook. Your total sits halfway along the scale, where young answers and old answers pull on each other."
     },
     "old": {
       "name": "Old Soul",
       "emoji": "🦉",
       "age": "~35,000 years",
-      "desc": "Your soul carries ancient wisdom. You see the bigger picture, value peace over ambition, and often feel like you don't quite belong in this modern world.",
-      "good": "You stay calm when others hurry.",
-      "try": "Say yes to one thing you have never done."
+      "desc": "Late in the cat's storybook, this soul has claimed the spot by the fire. You sit here when your answers average close to 3 points."
     },
     "transcendent": {
       "name": "Transcendent Soul",
       "emoji": "✨",
       "age": "~100,000+ years",
-      "desc": "Your soul is nearing the end of its earthly journey. You exist between worlds, seeing through illusions, and radiating a calm that others can feel.",
-      "good": "You let go of things that keep others awake.",
-      "try": "Share one worry with a friend instead of solving it alone."
+      "desc": "The soul on the last page of the cat's storybook. Nobody gets here without at least one 4-point answer. Sitting on the moon is, of course, made up."
     }
   },
   "result": {
     "title": "Your Soul Age",
     "years": "years old",
     "retake": "Retake Test",
-    "reflectionNote": "Educational self-reflection based on archetypal soul perspectives. Not a clinical diagnosis."
+    "reflectionNote": "A story test, just for fun. It is not a psychological test or a diagnosis, and nobody can measure the age of a soul."
   },
   "share": {
     "copied": "Copied!"
@@ -153,19 +143,19 @@
   "about": {
     "toggle": "About the Soul Age Test",
     "heading1": "How the Soul Age Test Works",
-    "text1": "The Soul Age Test presents 12 thought-provoking questions about your worldview, values, and instincts. Each question offers 4 responses representing different levels of soul maturity, from the adventurous Infant Soul to the enlightened Transcendent Soul. Your answers reveal which of the 5 soul age tiers best matches your spiritual personality.",
-    "heading2": "Understanding Soul Age Tiers",
-    "text2": "The concept of soul age comes from spiritual philosophy suggesting that souls evolve through multiple lifetimes. Younger souls seek excitement and material success, while older souls gravitate toward wisdom, peace, and inner understanding. This test is for entertainment and self-reflection purposes.",
-    "boundary": "Educational Note: The soul age assessment is an introspective archetype framework inspired by transpersonal psychology and narrative philosophy. It is designed for self-discovery and entertainment, not clinical diagnosis.",
+    "text1": "There are 12 questions. Each answer is worth 1 to 4 points: 1 for the \"let's go\" answer, 4 for the one that steps back and watches. Your 12 answers are added up, and the total picks one of five souls.",
+    "heading2": "Where does the idea of soul age come from?",
+    "text2": "The idea that souls grow older over many lives comes from spiritual books. It is a story, not an established fact. Here a cat borrows it to tell you something about the answers you picked.",
+    "boundary": "This test is for fun and a short look at your own choices. The score is only your answers added up. It does not measure personality or mental health.",
     "faqTitle": "Frequently Asked Questions",
-    "faq1Q": "Q: What are the 5 soul age archetypes?",
-    "faq1A": "A: Infant Soul, Young Soul, Mature Soul, Old Soul, Transcendent Soul.",
-    "faq2Q": "Q: How do the 12 questions measure soul maturity?",
-    "faq2A": "A: Each question presents scenarios exploring how you process conflict, solitude, ambition, and empathy, scoring your instinctive alignment across the 5 developmental stages.",
+    "faq1Q": "Q: How many points does each soul cover?",
+    "faq1A": "A: Infant Soul (12–23), Young Soul (24–28), Mature Soul (29–32), Old Soul (33–36), Transcendent Soul (37–48)",
+    "faq2Q": "Q: How is the result worked out?",
+    "faq2A": "A: We add the 1 to 4 points of every answer. The total runs from 12 to 48 and decides the soul and its age. The text depends on how many answers of each kind you picked and on the exact answers you chose.",
     "faq3Q": "Q: Is soul age linked to biological age or IQ?",
-    "faq3A": "A: No. Soul age reflects existential worldview and emotional detachment rather than chronological years lived or cognitive intelligence.",
-    "faq4Q": "Q: Are my test choices or archetype results saved?",
-    "faq4A": "A: Never. Calculations take place entirely within your local browser session. No personal data or archetype profiles are ever stored on remote servers.",
+    "faq3A": "A: No. It is a storybook age made from the points of your answers. Answer differently on another day and the age changes too.",
+    "faq4Q": "Q: Are my answers or my result saved?",
+    "faq4A": "A: No. The points are added up in your browser. Your answers and your result are not sent to a server.",
     "reviewDate": "Last updated: December 2026",
     "reviewTeam": "DopaBrain editorial"
   },
@@ -184,9 +174,8 @@
   },
   "v2": {
     "back": "Previous question",
-    "seen": "What your soul has already seen",
+    "seen": "Scenes a soul this old would have seen",
     "ago": "about {n} years ago",
-    "good": "Comes easily to you",
     "try": "Try this week",
     "pair": "Compare with a friend",
     "pairLead": "Which soul does your friend have? Your choice stays on this page.",
@@ -236,6 +225,166 @@
       "zodiac": {
         "name": "Zodiac Compatibility",
         "line": "Check your zodiac match"
+      }
+    }
+  },
+  "read": {
+    "lean": [
+      "Adventure",
+      "Achievement",
+      "Connection",
+      "Stillness"
+    ],
+    "note": [
+      "looks fun, so off you go",
+      "building things and getting there",
+      "people, feelings and what lies underneath",
+      "one step back, watching"
+    ],
+    "points": [
+      "1 point",
+      "2 points",
+      "3 points",
+      "4 points"
+    ],
+    "counts": "Where your 12 answers went",
+    "sum": "Total: {sum} points. This soul covers {from} to {to}.",
+    "gapTitle": "Your youngest and your oldest answer",
+    "young": "Youngest answer",
+    "old": "Oldest answer",
+    "why": "The answers behind this result",
+    "all": "Read all 12 answers",
+    "solo": {
+      "a": "Adventure is running at the front and everything else is catching its breath a long way back. These are open-the-door-and-go answers.",
+      "b": "Achievement is carrying the flag. When the other sides call, these answers shout back \"let me just finish this\".",
+      "c": "Connection has the front seat. Again and again you picked who it is with and how it feels over what gets done.",
+      "d": "Stillness has taken the highest windowsill. While the others race around, these answers only flick a tail."
+    },
+    "pair": {
+      "ab": "You jump in because it looks fun, and once you are in, you want to win. This mix hangs a scoreboard over playtime.",
+      "ac": "First you dash out of the door, then you come back to ask who is joining. Adventure leads, but these answers have little interest in leaving alone.",
+      "ad": "You race around and then suddenly stare out of the window for ages. Fast starts, with quiet gaps in between.",
+      "ba": "You set a goal and then take the side road to it. You will reach the top, but by the most entertaining stairs.",
+      "bc": "What you want to build comes first, with a seat saved for someone beside you. You probably know who you would call first with good news.",
+      "bd": "You get things done while wondering what it is all about. Busy paws and a very relaxed tail on the same cat.",
+      "ca": "You look after your people first, then you take them out to play. With this mix, the deep talks happen while walking.",
+      "cb": "Here, caring comes with a to-do list. These answers don't stop at worrying, they fix something.",
+      "cd": "You listen for a long time, go home and think it over again. In these answers the talk ends, but not in your head.",
+      "da": "You sit quietly at the window until one butterfly sets you off. Calm leads, but curiosity has its own switch.",
+      "db": "You watch from a distance and move only when it counts. Mostly quiet answers, with a clear target here and there.",
+      "dc": "You take a step back without turning your back on people. First some time alone, then a seat next to someone close."
+    },
+    "tie": {
+      "ab": "Adventure and Achievement tied exactly. One paw says play, the other says finish, and both want to go first.",
+      "ac": "Adventure and Connection tied. Wanting to leave and wanting to stay close weigh the same, so the answer comes out as \"come with me\".",
+      "ad": "Adventure and Stillness tied. One side runs across the roof, the other lies on the same roof counting stars.",
+      "bc": "Achievement and Connection tied. You want to get there first, but you keep looking back for your friend.",
+      "bd": "Achievement and Stillness tied. Halfway up the cat tree, you can't decide whether to climb on or enjoy the view.",
+      "cd": "Connection and Stillness tied. Some days are for sitting on a lap, others for sitting inside the wardrobe."
+    },
+    "mixed": {
+      "a": "Achievement, Connection and Stillness are mixed almost evenly, with Adventure lowest. Between caring, building and thinking, surprise plans went to the back row.",
+      "b": "Adventure, Connection and Stillness are mixed almost evenly, with Achievement lowest. You left the scoreboard at home to play, meet people and daydream.",
+      "c": "Adventure, Achievement and Stillness are mixed almost evenly, with Connection lowest. Like a cat who is busy alone and rests alone, too.",
+      "d": "Adventure, Achievement and Connection are mixed almost evenly, with Stillness lowest. So much to do, play and meet that the window gets ignored."
+    },
+    "even": "All four sides got exactly three answers. Four cats are sharing one cushion, and nobody is complaining.",
+    "gap": {
+      "ab": "1 point and 2 points, right next to each other. Even your oldest answer is still bouncing, so the cat stopped measuring and joined in.",
+      "ac": "Two steps apart. One answer bolts out of the door, the other looks for what is underneath. Your speed depends a lot on the question.",
+      "ad": "1 point and 4 points, as far apart as they get. A kitten and a mountain hermit are sharing one blanket.",
+      "bc": "2 points and 3 points, right next to each other. One looks at the result, the other at the feeling, and they sit side by side in the middle.",
+      "bd": "2 points and 4 points, two steps apart. One is off to win, the other is asking what winning is.",
+      "cd": "3 points and 4 points, right next to each other. Even your youngest answer already has a seat by the fire.",
+      "same": "All 12 answers sit on the same step. The cat came to sort young answers from old ones and has nothing left to do."
+    },
+    "try": {
+      "ab": "Pick one thing you have started and finish it this week. Choose the treat for afterwards in advance.",
+      "ac": "Pick one place you have never been, and this time ask somebody to come along.",
+      "ad": "After something exciting, sit for ten minutes and do nothing. That is how cats finish things.",
+      "ba": "Take one detour that is not in the plan. Don't write down what you got out of it.",
+      "bc": "Think of something you got done lately and say thank you to the person who helped.",
+      "bd": "For one evening, close the to-do list and look out of the window for ten minutes. No need to tick it off.",
+      "ca": "Take someone close to a place that is new to both of you. One café is enough.",
+      "cb": "Take 30 minutes from looking after others and finish one thing of your own that has been waiting.",
+      "cd": "After a long talk with someone, don't go straight home. Walk once around the block by yourself first.",
+      "da": "Take one invitation you would answer with \"maybe next time\" and say yes to it.",
+      "db": "Pick one idea that only lives in your head and give it a date. A very small one will do.",
+      "dc": "Tell a friend one thing you have been thinking about alone. It doesn't need a conclusion.",
+      "even": "Four days, one thing a day: play, finish something, check in on someone, sit still. Notice which day felt easiest."
+    },
+    "answers": {
+      "q1": {
+        "a": "Your feet left before you opened the map. Getting lost would just count as one more travel story.",
+        "b": "You turned your chair from the view to the people. Even somewhere strange, this answer looks for a regular's seat.",
+        "c": "You are more curious about the local market than the famous photo spot. I would start the tour at the fish stall.",
+        "d": "A new street that feels familiar? My ears went up. This answer goes for the odd sense of closeness, not the novelty."
+      },
+      "q2": {
+        "a": "Your body moves before the thought arrives. Puffing up first is my speciality too.",
+        "b": "You want to win, but not by cheating. Give this answer a referee and it feels at home.",
+        "c": "Instead of taking a side, you put everyone's words on the table. Slower, but you are looking for a door you can all leave by.",
+        "d": "You watch from the windowsill and don't jump in. Now and then, though, a thing does not sort itself out."
+      },
+      "q3": {
+        "a": "You wrote fun at the top of the list. The treat you have never tasted gets opened first.",
+        "b": "You picked the joy of stacking things up. A cat tree is not done until you have reached the top.",
+        "c": "You chose the people who stay over the lines on a CV. And you would like to grow a little next to them.",
+        "d": "You picked quiet on the inside over applause from the outside. And then the whole universe on top. Quiet, but not modest."
+      },
+      "q4": {
+        "a": "The child laughs right away. You turned a hard question into a game.",
+        "b": "You gave existence a job to do. This answer trusts a meaning you make over a meaning you are given.",
+        "c": "Two words, one homework and one present. When you thought about why, you pictured more than one person.",
+        "d": "You handed back a question mark. For this answer, not knowing is fine."
+      },
+      "q5": {
+        "a": "You are more curious about what isn't out yet than about what has been. When a new box arrives, you open it first.",
+        "b": "You didn't travel anywhere, you stayed in today. This answer starts with what is already in your hands.",
+        "c": "You passed on the machines and chose the time of paintings and statues. This answer wonders what people felt back then.",
+        "d": "You trust what has lasted a very long time. As it happens, ancient Egypt also treated cats well."
+      },
+      "q6": {
+        "a": "You walked right past this question. For now, the day in front of you looks bigger.",
+        "b": "You read \"it ends\" like a deadline. So one more thing goes on today's list.",
+        "c": "You saw it as a change of season, not a wall. This answer neither hurries nor hides.",
+        "d": "You moved a huge, distant thing into the word home. This answer finds a familiar corner in what is strange."
+      },
+      "q7": {
+        "a": "Your foot is tapping already. You don't listen to music so much as ride on it.",
+        "b": "You picked songs everyone can sing. A chorus you share beats a masterpiece only you know.",
+        "c": "You picked music that one listen can't finish. You play it again to find the sound you missed.",
+        "d": "You put silence on the playlist. For this answer, the space between sounds counts as music."
+      },
+      "q8": {
+        "a": "You remember the laugh before the name. The first test is whether you two could play together.",
+        "b": "You read the outside clues first, like clothes and job titles. An honest pick, so the cat nodded.",
+        "c": "You take the temperature of the person, not just the words. Clumsy and real beats polished and polite here.",
+        "d": "You look at the eyes before you listen to the words. With a cat, blink slowly and you have said hello."
+      },
+      "q9": {
+        "a": "The emptier the weekend plan, the better. One \"are you coming out?\" and your shoes are already on.",
+        "b": "Even a day off feels better with something ticked off. Put a nap on the schedule and the cat will approve.",
+        "c": "You chose long talks over a long guest list. A few close faces, and nobody checking the time.",
+        "d": "You skipped the people and went to meet the stars. This answer counts time alone as rest."
+      },
+      "q10": {
+        "a": "A \"no entry\" sign only makes you curious. I scratch at closed doors myself.",
+        "b": "You see rules as a ladder, not a fence. With the steps in order, you get there faster.",
+        "c": "You used your own yardstick, not somebody else's rulebook. Being good because you were told to is not your style here.",
+        "d": "You stepped back and noticed that people wrote the rules. This answer trusts the voice inside over the notice on the wall."
+      },
+      "q11": {
+        "a": "A dream is a dream and morning is morning. Breakfast comes before the meaning.",
+        "b": "You would put even your sleep to work for the plan. The cat hopes you don't commute in your dreams.",
+        "c": "You read the dream as a note from yourself. You would write it down or tell someone before breakfast.",
+        "d": "You read the dream as a story from another life. Not even a cat can say if it's true, but you gave your imagination a lot of room."
+      },
+      "q12": {
+        "a": "You spend the moment now instead of saving it. I have never left a treat for tomorrow either.",
+        "b": "You check your time the way others check a wallet. Late friends get a silent invoice.",
+        "c": "You think what you do today comes back one day. So small kindnesses probably don't slip past you.",
+        "d": "You took the clock off the wall. Keep the one for meeting friends and they will thank you."
       }
     }
   }

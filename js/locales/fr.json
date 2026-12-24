@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Quel âge a votre âme ? Test gratuit | DopaBrain",
-    "description": "Découvrez le véritable âge de votre âme avec 12 questions spirituelles profondes ! Test gratuit, résultats instantanés."
+    "description": "Répondez à 12 questions et un chat vous raconte, comme dans un conte, l’âge de votre âme. Il vous montre aussi votre réponse la plus jeune et la plus vieille. Test gratuit, juste pour s’amuser."
   },
   "a11y": {
     "skip": "Aller au contenu"
@@ -104,48 +104,38 @@
       "name": "Âme Enfant",
       "emoji": "👶",
       "age": "~500 ans",
-      "desc": "Votre âme est fraîche et nouvelle ! Vous vivez la vie avec une pure excitation et émerveillement. Tout est une aventure, et vous plongez dans le monde avec une curiosité intrépide.",
-      "good": "Vous commencez sans peur et vous aimez les petites choses.",
-      "try": "Finissez une chose avant de commencer la suivante."
+      "desc": "Cette âme habite la première page du livre du chat. Sans au moins une réponse à 1 point, on n’arrive pas ici : quelque part, vous avez donc couru droit vers ce qui était drôle."
     },
     "young": {
       "name": "Âme Jeune",
       "emoji": "⚡",
       "age": "~3 000 ans",
-      "desc": "Votre âme est ambitieuse et déterminée. Vous êtes ici pour prouver votre valeur et laisser votre marque dans le monde. Le succès, les accomplissements et la reconnaissance alimentent votre feu.",
-      "good": "Vous fixez un but et vous avancez.",
-      "try": "Gardez une soirée sans plan ni but."
+      "desc": "Dans le livre du chat, cette âme vient de prendre la route. La page s’ouvre quand vos réponses font en moyenne 2 points ou un peu plus."
     },
     "mature": {
       "name": "Âme Mature",
       "emoji": "🌿",
       "age": "~10 000 ans",
-      "desc": "Votre âme a vécu de nombreuses vies. Vous recherchez des connexions profondes, comprenez des émotions complexes et valorisez la croissance personnelle plus que le succès matériel.",
-      "good": "Vous écoutez et vous remarquez les non-dits.",
-      "try": "Dites ce dont vous avez besoin avant d’aider quelqu’un."
+      "desc": "Cette âme habite en plein milieu du livre du chat. Votre total tombe au centre de l’échelle, là où réponses jeunes et réponses vieilles tirent chacune de leur côté."
     },
     "old": {
       "name": "Âme Ancienne",
       "emoji": "🦉",
       "age": "~35 000 ans",
-      "desc": "Votre âme porte une sagesse ancestrale. Vous voyez la vue d'ensemble, valorisez la paix plus que l'ambition et sentez souvent que vous n'appartenez pas tout à fait à ce monde moderne.",
-      "good": "Vous restez calme quand les autres se pressent.",
-      "try": "Dites oui à une chose jamais faite."
+      "desc": "Vers la fin du livre du chat, cette âme a pris la place près du feu. On s’y installe quand la moyenne des réponses approche 3 points."
     },
     "transcendent": {
       "name": "Âme Transcendante",
       "emoji": "✨",
       "age": "~100 000+ ans",
-      "desc": "Votre âme approche de la fin de son voyage terrestre. Vous existez entre les mondes, voyez à travers les illusions et irradiez un calme que les autres peuvent ressentir.",
-      "good": "Vous lâchez ce qui empêche les autres de dormir.",
-      "try": "Partagez un souci avec un ami au lieu de le régler dans votre coin."
+      "desc": "L’âme de la dernière page du livre du chat. Sans au moins une réponse à 4 points, on n’arrive pas ici. Quant à s’asseoir sur la lune, c’est bien sûr inventé."
     }
   },
   "result": {
     "title": "L'âge de votre âme",
     "years": "ans",
     "retake": "Refaire le test",
-    "reflectionNote": "Auto-réflexion éducative basée sur des perspectives archétypales. Pas un diagnostic clinique."
+    "reflectionNote": "Un test en forme de conte, juste pour s’amuser. Ce n’est ni un test psychologique ni un diagnostic, et l’âge d’une âme ne se mesure pas vraiment."
   },
   "share": {
     "copied": "Copié !"
@@ -156,17 +146,17 @@
   "about": {
     "toggle": "À propos du Test d’Âge de l’Âme",
     "heading1": "Comment fonctionne le test",
-    "text1": "Le test présente 12 questions sur votre vision du monde, vos valeurs et vos instincts. Chaque question propose 4 réponses.",
-    "heading2": "Comprendre les niveaux d’âge de l’âme",
-    "text2": "Le concept d’âge de l’âme provient de la philosophie spirituelle. Ce test est destiné au divertissement et à l’introspection.",
-    "boundary": "Note éducative : Le test de l'âge de l'âme est un outil d'introspection inspiré de la psychologie transpersonnelle et ne constitue pas un diagnostic médical.",
+    "text1": "Le test compte 12 questions. Chaque réponse vaut de 1 à 4 points : 1 pour celle qui fonce essayer, 4 pour celle qui recule d’un pas et regarde. On additionne les 12 réponses, et le total désigne l’une des cinq âmes.",
+    "heading2": "D’où vient l’idée d’un âge de l’âme ?",
+    "text2": "L’idée que l’âme mûrit au fil de plusieurs vies vient de livres spirituels. C’est une histoire, pas un fait établi. Ici, un chat l’emprunte pour vous parler des réponses que vous avez choisies.",
+    "boundary": "Ce test sert à s’amuser et à regarder un instant ses propres choix. Le score est simplement la somme de vos réponses. Il ne mesure ni la personnalité ni la santé mentale.",
     "faqTitle": "Foire Aux Questions (FAQ)",
-    "faq1Q": "Q: Quels sont les 5 archétypes de l'âge de l'âme ?",
-    "faq1A": "A: Âme Enfant, Âme Jeune, Âme Mature, Âme Ancienne, Âme Transcendante.",
-    "faq2Q": "Q: Comment les 12 questions évaluent-elles la maturité intérieure ?",
-    "faq2A": "A: Chaque situation teste vos réactions face à la solitude, au conflit et à l'empathie, révélant vos moteurs existentiels profonds.",
+    "faq1Q": "Q: À combien de points correspond chaque âme ?",
+    "faq1A": "A: Âme Enfant (12–23), Âme Jeune (24–28), Âme Mature (29–32), Âme Ancienne (33–36), Âme Transcendante (37–48)",
+    "faq2Q": "Q: Comment le résultat est-il calculé ?",
+    "faq2A": "A: Nous additionnons les points de chaque réponse, de 1 à 4. Le total va de 12 à 48 et décide de l’âme et de son âge. Le texte dépend du nombre de réponses de chaque sorte et des réponses exactes que vous avez choisies.",
     "faq3Q": "Q: L'âge de l'âme dépend-il de l'âge réel ou du QI ?",
-    "faq3A": "A: Non, aucunement. Il reflète une sensibilité existentielle distincte de l'âge biologique ou des aptitudes cognitives.",
+    "faq3A": "A: Non. C’est un âge de conte, fait avec les points de vos réponses. Répondez autrement un autre jour, et l’âge changera aussi.",
     "faq4Q": "Q: Mes réponses sont-elles enregistrées ?",
     "faq4A": "A: Non, jamais. Toutes les données sont traitées exclusivement en local dans votre navigateur.",
     "reviewDate": "Dernière mise à jour : décembre 2026",
@@ -184,9 +174,8 @@
   },
   "v2": {
     "back": "Question précédente",
-    "seen": "Ce que votre âme a déjà vu",
+    "seen": "Ce qu’une âme de cet âge aurait vu",
     "ago": "il y a environ {n} ans",
-    "good": "Ce qui vous vient facilement",
     "try": "À essayer cette semaine",
     "pair": "Comparez avec un ami",
     "pairLead": "Quelle âme a votre ami ? Votre choix reste sur cette page.",
@@ -236,6 +225,166 @@
       "zodiac": {
         "name": "Compatibilité Astrologique",
         "line": "Vérifiez votre compatibilité zodiacale"
+      }
+    }
+  },
+  "read": {
+    "lean": [
+      "Aventure",
+      "Réussite",
+      "Lien",
+      "Contemplation"
+    ],
+    "note": [
+      "ça a l’air drôle, alors on y va",
+      "construire et arriver au bout",
+      "les gens et ce qu’ils ressentent",
+      "un pas en arrière pour regarder"
+    ],
+    "points": [
+      "1 point",
+      "2 points",
+      "3 points",
+      "4 points"
+    ],
+    "counts": "Où sont allées vos 12 réponses",
+    "sum": "Total : {sum} points. Cette âme va de {from} à {to}.",
+    "gapTitle": "Votre réponse la plus jeune et la plus vieille",
+    "young": "La plus jeune",
+    "old": "La plus vieille",
+    "why": "Les réponses derrière ce résultat",
+    "all": "Lire les 12 réponses",
+    "solo": {
+      "a": "L’Aventure court devant, le reste reprend son souffle loin derrière. Ce sont des réponses qui sortent dès que la porte s’ouvre.",
+      "b": "La Réussite porte le drapeau. Si on l’appelle, ces réponses disent : « J’arrive, je finis juste ça. »",
+      "c": "Le Lien est assis au premier rang. Encore et encore, vous avez choisi avec qui et ce qu’on ressent, plutôt que ce qu’on fait.",
+      "d": "La Contemplation a pris le rebord de fenêtre le plus haut. Pendant que tout le monde court, ces réponses bougent à peine la queue."
+    },
+    "pair": {
+      "ab": "Vous sautez parce que ça a l’air drôle et, une fois dedans, vous voulez gagner. Ce mélange accroche un tableau de score même à la récréation.",
+      "ac": "Vous filez d’abord dehors, puis vous revenez demander qui vient. L’Aventure mène, mais ces réponses ont peu envie de partir seules.",
+      "ad": "Vous courez partout, puis vous fixez soudain la fenêtre un long moment. Des départs rapides, avec des creux silencieux entre deux.",
+      "ba": "Vous fixez un but, puis vous prenez le chemin de traverse. Vous irez au sommet, mais par l’escalier le plus amusant.",
+      "bc": "D’abord ce que vous voulez accomplir, avec une place gardée à côté pour quelqu’un. Vous savez sans doute déjà qui appeler en premier pour une bonne nouvelle.",
+      "bd": "Vous faites ce qu’il y a à faire en vous demandant à quoi rime tout ça. Des pattes occupées et une queue tranquille sur le même chat.",
+      "ca": "Vous prenez d’abord soin des vôtres, puis vous les emmenez dehors. Avec ce mélange, les grandes conversations se font en marchant.",
+      "cb": "Ici, l’affection vient avec une liste de tâches. Ces réponses ne s’arrêtent pas à l’inquiétude, elles règlent quelque chose.",
+      "cd": "Vous écoutez longtemps, puis vous y repensez au calme chez vous. La conversation est finie, mais pas dans votre tête.",
+      "da": "Vous restez au calme à la fenêtre jusqu’au premier papillon. La tranquillité mène, mais la curiosité a son propre interrupteur.",
+      "db": "Vous regardez de loin et ne bougez que lorsque ça compte. Surtout des réponses calmes, avec ici et là une cible très nette.",
+      "dc": "Vous reculez d’un pas sans tourner le dos aux gens. D’abord un moment à vous, puis une place près d’un proche."
+    },
+    "tie": {
+      "ab": "Aventure et Réussite sont à égalité. Une patte veut jouer, l’autre veut finir, et chacune veut passer devant.",
+      "ac": "Aventure et Lien sont à égalité. Partir et rester près des autres pèsent autant, alors la réponse ressemble à « viens avec moi ».",
+      "ad": "Aventure et Contemplation sont à égalité. Un côté court sur le toit, l’autre est allongé sur le même toit et compte les étoiles.",
+      "bc": "Réussite et Lien sont à égalité. Vous voulez arriver avant tout le monde, mais vous vous retournez sans cesse pour voir si l’ami suit.",
+      "bd": "Réussite et Contemplation sont à égalité. À mi-hauteur de l’arbre, le chat hésite entre grimper encore et profiter de la vue.",
+      "cd": "Lien et Contemplation sont à égalité. Il y a des jours à passer sur des genoux et des jours à passer dans l’armoire."
+    },
+    "mixed": {
+      "a": "Réussite, Lien et Contemplation sont presque à égalité, et l’Aventure arrive en dernier. Entre prendre soin, construire et réfléchir, les plans surprises sont partis au dernier rang.",
+      "b": "Aventure, Lien et Contemplation sont presque à égalité, et la Réussite arrive en dernier. Le tableau de score est resté à la maison : place au jeu, aux rencontres et à la rêverie.",
+      "c": "Aventure, Réussite et Contemplation sont presque à égalité, et le Lien arrive en dernier. Comme un chat qui s’occupe seul et se repose seul aussi.",
+      "d": "Aventure, Réussite et Lien sont presque à égalité, et la Contemplation arrive en dernier. Tant de choses à faire, à jouer et de gens à voir que personne ne regarde par la fenêtre."
+    },
+    "even": "Les quatre côtés ont reçu exactement trois réponses chacun. Quatre chats se partagent un coussin et personne ne râle.",
+    "gap": {
+      "ab": "1 point et 2 points, côte à côte. Même votre réponse la plus vieille bondit encore, alors le chat a cessé de mesurer pour jouer.",
+      "ac": "Deux marches les séparent. L’une file dehors, l’autre regarde en profondeur. Votre vitesse dépend beaucoup de la question.",
+      "ad": "1 point et 4 points, impossible d’être plus loin. Un chaton et un ermite des montagnes partagent la même couverture.",
+      "bc": "2 points et 3 points, côte à côte. L’une regarde le résultat, l’autre le ressenti, et toutes deux sont assises au milieu, bien tranquilles.",
+      "bd": "2 points et 4 points, deux marches d’écart. L’une part gagner, l’autre demande ce que gagner veut dire.",
+      "cd": "3 points et 4 points, côte à côte. Même votre réponse la plus jeune a déjà sa place près du feu.",
+      "same": "Les 12 réponses sont sur la même marche. Le chat venait séparer les jeunes des vieilles et n’a plus rien à faire."
+    },
+    "try": {
+      "ab": "Choisissez une chose commencée et finissez-la cette semaine. Décidez à l’avance de la gourmandise qui suivra.",
+      "ac": "Choisissez un endroit que vous ne connaissez pas et, cette fois, invitez quelqu’un.",
+      "ad": "Après un moment excitant, restez assis dix minutes sans rien faire. C’est ainsi que les chats terminent les choses.",
+      "ba": "Prenez une fois un chemin qui n’est pas dans le plan. Inutile de noter ce que ça a rapporté.",
+      "bc": "Pensez à une chose réussie récemment et dites merci à la personne qui a donné un coup de main.",
+      "bd": "Un soir, fermez la liste de tâches et regardez dix minutes par la fenêtre. Pas besoin de cocher.",
+      "ca": "Allez avec un proche dans un lieu nouveau pour vous deux. Un café suffit.",
+      "cb": "Prenez 30 minutes sur le temps donné aux autres et finissez une chose à vous qui attendait.",
+      "cd": "Après une longue conversation, ne rentrez pas tout de suite. Faites d’abord un tour en solitaire.",
+      "da": "À une invitation que vous alliez remettre à « une autre fois », répondez oui.",
+      "db": "Choisissez une idée qui ne vit que dans votre tête et donnez-lui une date. Une toute petite suffit.",
+      "dc": "Racontez à un ami une chose à laquelle vous pensez en silence. Pas besoin de conclusion.",
+      "even": "Quatre jours, une chose par jour : jouer, finir quelque chose, prendre des nouvelles de quelqu’un, rester au calme. Voyez quel jour a été le plus facile."
+    },
+    "answers": {
+      "q1": {
+        "a": "Vos pieds sont partis avant que la carte soit ouverte. Se perdre compterait comme une histoire de voyage en plus.",
+        "b": "Vous avez tourné la chaise du paysage vers les gens. Même en terrain inconnu, cette réponse cherche une place d’habitué.",
+        "c": "Le marché du quartier vous intrigue plus que le célèbre coin à photos. Moi, je commencerais la visite par le poissonnier.",
+        "d": "Une rue nouvelle qui vous semble connue ? Mes oreilles se dressent. Ici, ce n’est pas la nouveauté qui attire, mais cette drôle de familiarité."
+      },
+      "q2": {
+        "a": "Le corps part avant la pensée. Se hérisser d’abord, c’est aussi ma spécialité.",
+        "b": "Vous voulez gagner, mais sans tricher. Avec un arbitre, cette réponse est à son aise.",
+        "c": "Au lieu de choisir un camp, vous avez posé sur la table les mots de chacun. C’est plus long, mais vous cherchez une porte par où tout le monde sort.",
+        "d": "Vous regardez depuis la fenêtre sans vous en mêler. Il arrive pourtant qu’une chose ne s’arrange pas toute seule."
+      },
+      "q3": {
+        "a": "Vous avez écrit « s’amuser » tout en haut de la liste. La friandise jamais goûtée s’ouvre en premier.",
+        "b": "Vous avez choisi le plaisir d’empiler les étages. Un arbre à chat n’est fini qu’une fois en haut.",
+        "c": "Vous avez choisi les gens qui restent, pas les lignes du CV. Et vous aimeriez grandir un peu à côté d’eux.",
+        "d": "Vous avez choisi le calme au-dedans, pas les applaudissements au-dehors. Et l’univers entier avec : discret, mais pas modeste."
+      },
+      "q4": {
+        "a": "L’enfant rit tout de suite. Vous avez changé une question difficile en jeu.",
+        "b": "Vous avez donné un travail à l’existence. Cette réponse croit au sens qu’on fabrique plus qu’au sens tout fait.",
+        "c": "En deux mots, l’enfant a reçu un devoir et un cadeau. En cherchant pourquoi, vous avez imaginé plus d’une personne.",
+        "d": "Vous avez rendu un point d’interrogation. Pour cette réponse, ne pas savoir convient très bien."
+      },
+      "q5": {
+        "a": "Ce qui n’existe pas encore vous intrigue plus que ce qui a été. Quand un carton neuf arrive, vous l’ouvrez en premier.",
+        "b": "Vous n’avez voyagé nulle part, vous avez préféré aujourd’hui. Cette réponse commence par ce qu’on a déjà en main.",
+        "c": "Vous avez laissé les machines pour le temps des tableaux et des statues. Cette réponse se demande ce que les gens ressentaient alors.",
+        "d": "Vous faites confiance à ce qui a tenu très longtemps. Au passage, l’Égypte ancienne traitait bien les chats aussi."
+      },
+      "q6": {
+        "a": "Vous êtes passé devant cette question sans vous arrêter. Pour l’instant, la journée devant vous paraît plus grande.",
+        "b": "Vous avez lu « il y a une fin » comme une date limite. Alors la liste du jour compte une ligne de plus.",
+        "c": "Vous n’avez pas vu un mur, mais un changement de saison. Cette réponse ne court pas et ne se cache pas.",
+        "d": "Vous avez rangé une chose immense et lointaine dans le mot maison. Cette réponse trouve un coin familier dans l’inconnu."
+      },
+      "q7": {
+        "a": "Votre pied bat déjà la mesure. Vous n’écoutez pas la musique, vous montez dessus.",
+        "b": "Vous avez choisi des chansons que tout le monde peut chanter. Un refrain partagé vaut mieux qu’un chef-d’œuvre connu de vous seul.",
+        "c": "Vous avez choisi une musique qu’une seule écoute n’épuise pas. Vous la remettez pour trouver le son qui vous avait échappé.",
+        "d": "Vous avez mis le silence dans la playlist. Pour cette réponse, l’espace entre les sons est aussi de la musique."
+      },
+      "q8": {
+        "a": "Vous retenez le rire avant le prénom. Premier examen : pourrait-on jouer ensemble ?",
+        "b": "Vous lisez d’abord les indices du dehors, comme la tenue ou le métier. Un choix franc, et le chat a hoché la tête.",
+        "c": "Vous prenez la température de la personne, pas seulement de ses mots. Ici, le maladroit sincère bat le poli bien lisse.",
+        "d": "Vous regardez les yeux avant d’entendre les mots. Face à un chat, clignez lentement : c’est déjà bonjour."
+      },
+      "q9": {
+        "a": "Plus le week-end est vide, mieux c’est. Un « tu sors ? » et vos chaussures sont déjà mises.",
+        "b": "Même un jour de repos est meilleur avec une case cochée. Inscrivez une sieste au programme et le chat votera pour.",
+        "c": "Vous avez choisi de longues conversations, pas une longue liste d’invités. Quelques visages proches, et personne ne regarde l’heure.",
+        "d": "Au lieu de voir du monde, vous avez rendez-vous avec les étoiles. Cette réponse compte le temps seul comme du repos."
+      },
+      "q10": {
+        "a": "Un panneau « entrée interdite » ne fait qu’attiser votre curiosité. Moi aussi, je gratte aux portes fermées.",
+        "b": "Pour vous, les règles sont une échelle, pas une clôture. Avec des barreaux dans l’ordre, on arrive plus vite.",
+        "c": "Vous avez sorti votre propre règle graduée, pas le règlement des autres. Bien agir sur commande n’est pas le genre de cette réponse.",
+        "d": "Vous avez reculé d’un pas et vu que des gens ont écrit les règles. La voix du dedans vous convainc plus que l’affiche au mur."
+      },
+      "q11": {
+        "a": "Un rêve est un rêve, et le matin est le matin. D’abord le petit-déjeuner, le sens après.",
+        "b": "Même ce que vous voyez en dormant doit servir le plan. Le chat espère que vous n’allez pas au bureau en rêve.",
+        "c": "Vous avez lu le rêve comme un mot de vous à vous. Vous le noterez sans doute, ou le raconterez avant le petit-déjeuner.",
+        "d": "Vous avez lu le rêve comme un conte d’une autre vie. Est-ce vrai ? Même le chat l’ignore, mais votre imagination a eu toute la place."
+      },
+      "q12": {
+        "a": "Vous dépensez l’instant au lieu de le garder. Moi non plus, je n’ai jamais laissé de friandise pour demain.",
+        "b": "Vous regardez le temps comme on regarde son portefeuille. Les amis en retard reçoivent une facture silencieuse.",
+        "c": "Pour vous, ce qu’on fait aujourd’hui revient un jour. Les petites gentillesses ne doivent donc pas vous échapper souvent.",
+        "d": "Vous avez décroché l’horloge du mur. Gardez juste l’heure des rendez-vous, vos amis vous remercieront."
       }
     }
   }

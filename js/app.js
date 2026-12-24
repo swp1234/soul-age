@@ -12,6 +12,13 @@
         { key: 'old', from: 33, to: 36, min: 15000, max: 35000 },
         { key: 'transcendent', from: 37, to: 48, min: 50000, max: 100000 }
     ];
+    // Order of the choices on screen, mixed so that the points cannot be read off.
+    // Each of the four choices is in each place three times.
+    const ORDERS = [
+        [2, 0, 3, 1], [1, 3, 0, 2], [3, 1, 2, 0], [0, 2, 1, 3],
+        [1, 3, 2, 0], [3, 0, 1, 2], [0, 2, 3, 1], [2, 1, 0, 3],
+        [3, 2, 0, 1], [1, 0, 2, 3], [2, 3, 1, 0], [0, 1, 3, 2]
+    ];
     // Years ago for v2.events, newest first.
     const YEARS = [57, 200, 570, 2700, 4500, 5200, 11500, 21000, 36000, 73000];
     const sent = new Set();
@@ -19,14 +26,10 @@
     let current = 0;
     let locked = false;
     let friend = -1;
-    let orders = newOrders();
 
     const t = key => i18n.t(key);
     const number = value => value.toLocaleString(i18n.currentLang);
     const touch = () => matchMedia('(pointer: coarse)').matches;
-    function newOrders() {
-        return Array.from({ length: TOTAL }, () => LETTERS.map((_, i) => [Math.random(), i]).sort((a, b) => a[0] - b[0]).map(pair => pair[1]));
-    }
     // Every event is sent at most once per page load.
     function track(name, extra = {}) {
         if (sent.has(name) || typeof gtag !== 'function') return;
@@ -43,7 +46,6 @@
     function start() {
         answers = [];
         friend = -1;
-        orders = newOrders();
         track('test_start');
         track('quiz_start');
         openQuestion(0, true);
@@ -61,7 +63,7 @@
         $('progressText').textContent = `${current + 1} / ${TOTAL}`;
         $('progressFill').style.width = `${(current + 1) / TOTAL * 100}%`;
         $('questionText').textContent = t(`${key}.text`);
-        $('optionsContainer').replaceChildren(...orders[current].map(option => {
+        $('optionsContainer').replaceChildren(...ORDERS[current].map(option => {
             const button = document.createElement('button');
             button.type = 'button';
             button.className = 'option-btn';
@@ -92,8 +94,77 @@
         const tier = TIERS[tierIndex()];
         return Math.round(tier.min + (tier.max - tier.min) * (score() - tier.from) / (tier.to - tier.from));
     }
+    // What the answers say. The same answers always give the same reading.
+    function reading() {
+        const total = score();
+        const counts = LETTERS.map((_, option) => answers.filter(value => value === option).length);
+        // Most chosen first. When two are level, the one picked later in the test goes first.
+        const rank = [0, 1, 2, 3].sort((a, b) => counts[b] - counts[a] || answers.lastIndexOf(b) - answers.lastIndexOf(a) || a - b);
+        const [first, second] = rank;
+        const [top, next, third, least] = rank.map(option => counts[option]);
+        const both = [first, second].sort().map(option => LETTERS[option]).join('');
+        const core = top === least ? 'even'
+            : third >= top - 1 ? `mixed.${LETTERS[rank[3]]}`
+            : top === next ? `tie.${both}`
+            : top - next >= 4 ? `solo.${LETTERS[first]}`
+            : `pair.${LETTERS[first]}${LETTERS[second]}`;
+        const lows = [0, 1, 2, 3].filter(option => counts[option] === least);
+        const plan = top === least ? 'even' : `${LETTERS[first]}${LETTERS[lows[total % lows.length]]}`;
+        // One of the lowest and one of the highest answers.
+        const where = option => answers.flatMap((value, i) => value === option ? [i] : []);
+        const low = Math.min(...answers);
+        const high = Math.max(...answers);
+        const old = where(high)[total % counts[high]];
+        const young = where(low)[(total + counts[0]) % counts[low]];
+        const gap = low === high ? 'same' : LETTERS[low] + LETTERS[high];
+        // Two more answers of the leanings the headline is about.
+        const why = [];
+        (core.startsWith('solo') ? [first, first] : [first, second]).forEach(option => {
+            const left = where(option).filter(i => i !== old && i !== young && !why.includes(i));
+            if (left.length) why.push(left[total % left.length]);
+        });
+        return { total, counts, core, plan, old, young, gap, why };
+    }
+    function line(tag, className, text) {
+        const element = document.createElement(tag);
+        if (className) element.className = className;
+        element.textContent = text;
+        return element;
+    }
+    function answerBlock(i, label = t(`read.lean.${answers[i]}`)) {
+        const letter = LETTERS[answers[i]];
+        const box = document.createElement('div');
+        const points = t(`read.points.${answers[i]}`);
+        box.className = 'sa-answer';
+        box.append(
+            line('small', '', `${label} · ${points}`),
+            line('p', 'sa-ask', t(`questions.q${i + 1}.text`)),
+            line('p', 'sa-pick-text', t(`questions.q${i + 1}.${letter}`)),
+            line('p', '', t(`read.answers.q${i + 1}.${letter}`))
+        );
+        return box;
+    }
+    function renderReading(tier) {
+        const read = reading();
+        $('core').textContent = t(`read.${read.core}`);
+        $('counts').replaceChildren(...read.counts.map((count, option) => {
+            const row = document.createElement('li');
+            const bar = document.createElement('i');
+            bar.setAttribute('aria-hidden', 'true');
+            bar.style.setProperty('--n', `${count / TOTAL * 100}%`);
+            row.append(line('strong', '', t(`read.lean.${option}`)), line('b', '', `${count} / ${TOTAL}`), bar, line('small', '', t(`read.note.${option}`)));
+            return row;
+        }));
+        $('sum').textContent = t('read.sum').replace('{sum}', read.total).replace('{from}', tier.from).replace('{to}', tier.to);
+        $('gapAnswers').replaceChildren(...(read.gap === 'same' ? [answerBlock(read.old)] : [answerBlock(read.young, t('read.young')), answerBlock(read.old, t('read.old'))]));
+        $('gapText').textContent = t(`read.gap.${read.gap}`);
+        $('tryThis').textContent = t(`read.try.${read.plan}`);
+        $('why').replaceChildren(...read.why.map(i => answerBlock(i)));
+        $('all').replaceChildren(...answers.map((_, i) => answerBlock(i)));
+    }
     function openResult() {
         locked = false;
+        $('allAnswers').open = false;
         renderResult();
         show('resultScreen');
         $('tierName').focus({ preventScroll: true });
@@ -116,8 +187,7 @@
         $('soulAgeNumber').textContent = number(years);
         $('tierName').textContent = t(`tiers.${tier}.name`);
         $('tierDesc').textContent = t(`tiers.${tier}.desc`);
-        $('good').textContent = t(`tiers.${tier}.good`);
-        $('tryThis').textContent = t(`tiers.${tier}.try`);
+        renderReading(TIERS[tierIndex()]);
         $('feedback').textContent = '';
         $('seen').replaceChildren(...YEARS.map((ago, i) => [ago, events[i]]).filter(([ago]) => ago <= years).map(([ago, text]) => item(ago, text)), item(years, t(`tiers.${tier}.name`), true));
         renderPair();
@@ -205,10 +275,16 @@
         x.fillText(line, 540, 916, 880);
         x.font = '800 56px Georgia, serif';
         x.fillText(t(`tiers.${tier}.name`), 540, 1000, 880);
-        x.font = '400 38px system-ui, sans-serif';
+        // The headline of the reading, in the largest size that fits above the address.
         x.fillStyle = '#E4DCC4';
-        let y = 1076;
-        wrap(x, t(`tiers.${tier}.good`), 860).slice(0, 3).forEach(row => { x.fillText(row, 540, y); y += 54; });
+        let rows;
+        size = 38;
+        do {
+            x.font = `400 ${size}px system-ui, sans-serif`;
+            rows = wrap(x, t(`read.${reading().core}`), 880);
+            size -= 2;
+        } while (rows.length * size * 1.42 > 170 && size > 22);
+        rows.forEach((row, i) => x.fillText(row, 540, 1062 + i * Math.round((size + 2) * 1.42)));
         x.fillStyle = '#D9A941';
         x.font = '700 34px system-ui, sans-serif';
         x.fillText('dopabrain.com/soul-age', 540, 1262);

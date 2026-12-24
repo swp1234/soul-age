@@ -29,6 +29,7 @@ h1, h2, h3 { font-family: var(--x-head); font-weight: var(--x-head-weight); text
 .sa-intro :is(h1, p) { margin: 0; }
 .sa-lead { font-size: 1.12rem; text-wrap: balance; }
 .sa-btn { min-height: 52px; padding: 12px 16px; border: 1px solid var(--t-line-strong); border-radius: 2px; background: var(--t-accent); color: var(--t-on-accent); font-weight: 800; line-height: 1.3; cursor: pointer; }
+:lang(ko) .sa-btn { word-break: keep-all; }
 .sa-btn.soft { background: var(--t-raised); color: var(--t-ink); }
 .sa-btn.wide, #startBtn { width: 100%; }
 #startBtn { max-width: 460px; min-height: 60px; font-size: 1.2rem; }
@@ -58,7 +59,26 @@ h1, h2, h3 { font-family: var(--x-head); font-weight: var(--x-head-weight); text
 .sa-card #tierName { margin: 0; font-size: clamp(1.8rem, 8vw, 2.6rem); line-height: 1.25; }
 .sa-card .sa-age { margin: 2px 0 12px; font-size: 1.15rem; }
 .sa-age b { color: var(--t-accent-ink); font-family: var(--x-head); font-size: clamp(2.4rem, 12vw, 3.6rem); line-height: 1.15; font-variant-numeric: tabular-nums; }
+.sa-core { text-align: start; font-size: 1.12rem; font-weight: 700; }
 #tierDesc { text-align: start; }
+
+/* Reading of the answers */
+.sa-counts { display: grid; gap: 14px; margin: 12px 0 14px; padding: 0; list-style: none; }
+.sa-counts li { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 2px 12px; }
+.sa-counts small { grid-column: 1 / -1; color: var(--t-muted); font-size: .9rem; }
+.sa-counts i { grid-column: 1 / -1; height: 8px; background: var(--t-track); }
+.sa-counts i::before { content: ""; display: block; width: var(--n); height: 100%; background: var(--t-accent-ink); }
+.sa-counts b { font-variant-numeric: tabular-nums; }
+.sa-counts + .sa-small { margin: 0; }
+.sa-answer { min-width: 0; }
+.sa-card .sa-answer p { margin: 0; }
+.sa-answer small { display: block; color: var(--t-accent-ink); font-size: .9rem; font-weight: 700; }
+.sa-answer .sa-ask { color: var(--t-muted); font-size: .94rem; }
+.sa-card .sa-answer .sa-pick-text { margin: 4px 0 8px; padding-left: 12px; border-left: 3px solid var(--t-accent-ink); font-weight: 700; overflow-wrap: anywhere; }
+.sa-card .sa-verdict { margin: 16px 0 0; padding-top: 14px; border-top: 1px solid var(--t-line-strong); }
+.sa-all { margin-top: 16px; border-top: 1px solid var(--t-line-strong); }
+.sa-all summary { min-height: 48px; padding: 12px 0; font-weight: 800; cursor: pointer; }
+.sa-all .sa-answer { padding: 14px 0; border-top: 1px solid var(--t-line); }
 .sa-actions { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
 .sa-card .sa-feedback { margin: 12px 0 0; }
 .sa-feedback:empty { display: none; }
