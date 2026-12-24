@@ -6,11 +6,11 @@
     const URL_NEUTRAL = 'https://dopabrain.com/soul-age/';
     const LETTERS = ['a', 'b', 'c', 'd']; // worth 1 to 4 points
     const TIERS = [
-        { key: 'infant', from: 12, to: 18, min: 100, max: 500 },
-        { key: 'young', from: 19, to: 26, min: 1000, max: 3000 },
-        { key: 'mature', from: 27, to: 34, min: 5000, max: 10000 },
-        { key: 'old', from: 35, to: 42, min: 15000, max: 35000 },
-        { key: 'transcendent', from: 43, to: 48, min: 50000, max: 100000 }
+        { key: 'infant', from: 12, to: 23, min: 100, max: 500 },
+        { key: 'young', from: 24, to: 28, min: 1000, max: 3000 },
+        { key: 'mature', from: 29, to: 32, min: 5000, max: 10000 },
+        { key: 'old', from: 33, to: 36, min: 15000, max: 35000 },
+        { key: 'transcendent', from: 37, to: 48, min: 50000, max: 100000 }
     ];
     // Years ago for v2.events, newest first.
     const YEARS = [57, 200, 570, 2700, 4500, 5200, 11500, 21000, 36000, 73000];
