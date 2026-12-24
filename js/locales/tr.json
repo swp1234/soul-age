@@ -221,10 +221,6 @@
     "lang": "Dili değiştir",
     "noCopy": "Bağlantı kopyalanamadı. Adresi tarayıcıdan kopyalayın.",
     "tests": {
-      "past": {
-        "name": "Geçmiş Yaşam Testi",
-        "line": "Geçmiş yaşamınızda neydiniz?"
-      },
       "tarot": {
         "name": "Günlük Tarot Okuması",
         "line": "3 kartlı spread ve AI analizi"
@@ -236,6 +232,10 @@
       "future": {
         "name": "10 Yıl Sonra",
         "line": "Gelecek öz-arketipi keşfedin"
+      },
+      "zodiac": {
+        "name": "Burç Uyumu",
+        "line": "Burç uyumunuzu kontrol edin"
       }
     }
   }

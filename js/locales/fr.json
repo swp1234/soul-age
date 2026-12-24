@@ -221,10 +221,6 @@
     "lang": "Changer de langue",
     "noCopy": "Le lien n’a pas été copié. Copiez l’adresse du navigateur.",
     "tests": {
-      "past": {
-        "name": "Test de Vie Antérieure",
-        "line": "Qu'étiez-vous dans une vie passée ?"
-      },
       "tarot": {
         "name": "Lecture de Tarot Quotidienne",
         "line": "Tirage 3 cartes & analyse IA"
@@ -236,6 +232,10 @@
       "future": {
         "name": "10 Ans Plus Tard",
         "line": "Découvrez votre futur moi"
+      },
+      "zodiac": {
+        "name": "Compatibilité Astrologique",
+        "line": "Vérifiez votre compatibilité zodiacale"
       }
     }
   }

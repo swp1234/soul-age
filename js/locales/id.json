@@ -221,10 +221,6 @@
     "lang": "Ganti bahasa",
     "noCopy": "Tautan tidak tersalin. Salin alamat dari peramban.",
     "tests": {
-      "past": {
-        "name": "Tes Kehidupan Lampau",
-        "line": "Apa pekerjaan masa lalumu?"
-      },
       "tarot": {
         "name": "Bacaan Tarot Harian",
         "line": "Spread 3 kartu & analisis AI"
@@ -236,6 +232,10 @@
       "future": {
         "name": "10 Tahun Kemudian",
         "line": "Temukan diri masa depan Anda"
+      },
+      "zodiac": {
+        "name": "Kecocokan Zodiak",
+        "line": "Periksa kecocokan zodiak Anda"
       }
     }
   }

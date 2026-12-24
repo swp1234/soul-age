@@ -221,10 +221,6 @@
     "lang": "Change language",
     "noCopy": "The link was not copied. Copy the address from your browser.",
     "tests": {
-      "past": {
-        "name": "Past Life Job Test",
-        "line": "What was your past life?"
-      },
       "tarot": {
         "name": "Daily Tarot Reading",
         "line": "3-card spread & AI analysis"
@@ -236,6 +232,10 @@
       "future": {
         "name": "10 Years From Now",
         "line": "Discover your future archetype"
+      },
+      "zodiac": {
+        "name": "Zodiac Compatibility",
+        "line": "Check your zodiac match"
       }
     }
   }

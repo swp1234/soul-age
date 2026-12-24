@@ -221,10 +221,6 @@
     "lang": "Sprache ändern",
     "noCopy": "Der Link wurde nicht kopiert. Kopiere die Adresse aus dem Browser.",
     "tests": {
-      "past": {
-        "name": "Früheres-Leben-Test",
-        "line": "Was warst du in einem früheren Leben?"
-      },
       "tarot": {
         "name": "Tägliche Tarot-Lesung",
         "line": "3-Karten-Spread & KI-Analyse"
@@ -236,6 +232,10 @@
       "future": {
         "name": "In 10 Jahren",
         "line": "Entdecke dein zukünftiges Selbst"
+      },
+      "zodiac": {
+        "name": "Sternzeichen-Kompatibilität",
+        "line": "Prüfe deine Sternzeichen-Kompatibilität"
       }
     }
   }
