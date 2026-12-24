@@ -29,6 +29,11 @@
 
     const t = key => i18n.t(key);
     const number = value => value.toLocaleString(i18n.currentLang);
+    // Russian texts can hold three forms for 21, 22 and 25, split by "|". Other languages have one.
+    const plural = (text, value) => {
+        const forms = text.split('|');
+        return forms[{ one: 0, few: 1 }[new Intl.PluralRules('ru').select(value)] ?? 2] || text;
+    };
     const touch = () => matchMedia('(pointer: coarse)').matches;
     // Every event is sent at most once per page load.
     function track(name, extra = {}) {
@@ -173,7 +178,7 @@
         const row = document.createElement('li');
         const when = document.createElement('small');
         const what = document.createElement('span');
-        when.textContent = t('v2.ago').replace('{n}', number(years));
+        when.textContent = plural(t('v2.ago'), years).replace('{n}', number(years));
         what.textContent = text;
         if (own) row.className = 'own';
         row.append(when, what);
@@ -185,6 +190,7 @@
         const events = t('v2.events');
         $('scene').innerHTML = SOUL_CATS.scene(tier);
         $('soulAgeNumber').textContent = number(years);
+        $('soulAgeWord').textContent = plural(t('result.years'), years);
         $('tierName').textContent = t(`tiers.${tier}.name`);
         $('tierDesc').textContent = t(`tiers.${tier}.desc`);
         renderReading(TIERS[tierIndex()]);
@@ -269,7 +275,7 @@
         x.font = '700 38px Georgia, serif';
         x.fillText(t('result.title'), 540, 800, 880);
         x.fillStyle = '#F7EFDC';
-        const line = `${number(age())} ${t('result.years')}`;
+        const line = `${number(age())} ${plural(t('result.years'), age())}`;
         let size = 116;
         do { x.font = `800 ${size}px Georgia, serif`; size -= 6; } while (x.measureText(line).width > 880 && size > 48);
         x.fillText(line, 540, 916, 880);
