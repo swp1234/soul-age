@@ -7,11 +7,8 @@
     "skip": "Aller au contenu"
   },
   "app": {
-    "title": "Quel âge a votre âme ? - Test d’Âge de l’Âme",
-    "subtitle": "Quel âge a votre âme ?",
-    "description": "Répondez à 12 questions profondes pour découvrir le véritable âge de votre âme. Êtes-vous une âme nouvelle ou un être transcendant ancien ?",
-    "start": "Découvrir l’âge de mon âme - Gratuit",
-    "badge": "12 Questions Profondes · Auto-Réflexion · 100% Privé"
+    "title": "Quel âge a votre âme ?",
+    "start": "Commencer le test"
   },
   "quiz": {
     "progress": "{current} / {total}"
@@ -107,72 +104,54 @@
       "name": "Âme Enfant",
       "emoji": "👶",
       "age": "~500 ans",
-      "desc": "Votre âme est fraîche et nouvelle ! Vous vivez la vie avec une pure excitation et émerveillement. Tout est une aventure, et vous plongez dans le monde avec une curiosité intrépide."
+      "desc": "Votre âme est fraîche et nouvelle ! Vous vivez la vie avec une pure excitation et émerveillement. Tout est une aventure, et vous plongez dans le monde avec une curiosité intrépide.",
+      "good": "Vous commencez sans peur et vous aimez les petites choses.",
+      "try": "Finissez une chose avant de commencer la suivante."
     },
     "young": {
       "name": "Âme Jeune",
       "emoji": "⚡",
       "age": "~3 000 ans",
-      "desc": "Votre âme est ambitieuse et déterminée. Vous êtes ici pour prouver votre valeur et laisser votre marque dans le monde. Le succès, les accomplissements et la reconnaissance alimentent votre feu."
+      "desc": "Votre âme est ambitieuse et déterminée. Vous êtes ici pour prouver votre valeur et laisser votre marque dans le monde. Le succès, les accomplissements et la reconnaissance alimentent votre feu.",
+      "good": "Vous fixez un but et vous avancez.",
+      "try": "Gardez une soirée sans plan ni but."
     },
     "mature": {
       "name": "Âme Mature",
       "emoji": "🌿",
       "age": "~10 000 ans",
-      "desc": "Votre âme a vécu de nombreuses vies. Vous recherchez des connexions profondes, comprenez des émotions complexes et valorisez la croissance personnelle plus que le succès matériel."
+      "desc": "Votre âme a vécu de nombreuses vies. Vous recherchez des connexions profondes, comprenez des émotions complexes et valorisez la croissance personnelle plus que le succès matériel.",
+      "good": "Vous écoutez et vous remarquez les non-dits.",
+      "try": "Dites ce dont vous avez besoin avant d’aider quelqu’un."
     },
     "old": {
       "name": "Âme Ancienne",
       "emoji": "🦉",
       "age": "~35 000 ans",
-      "desc": "Votre âme porte une sagesse ancestrale. Vous voyez la vue d'ensemble, valorisez la paix plus que l'ambition et sentez souvent que vous n'appartenez pas tout à fait à ce monde moderne."
+      "desc": "Votre âme porte une sagesse ancestrale. Vous voyez la vue d'ensemble, valorisez la paix plus que l'ambition et sentez souvent que vous n'appartenez pas tout à fait à ce monde moderne.",
+      "good": "Vous restez calme quand les autres se pressent.",
+      "try": "Dites oui à une chose jamais faite."
     },
     "transcendent": {
       "name": "Âme Transcendante",
       "emoji": "✨",
       "age": "~100 000+ ans",
-      "desc": "Votre âme approche de la fin de son voyage terrestre. Vous existez entre les mondes, voyez à travers les illusions et irradiez un calme que les autres peuvent ressentir."
+      "desc": "Votre âme approche de la fin de son voyage terrestre. Vous existez entre les mondes, voyez à travers les illusions et irradiez un calme que les autres peuvent ressentir.",
+      "good": "Vous lâchez ce qui empêche les autres de dormir.",
+      "try": "Partagez un souci avec un ami au lieu de le régler dans votre coin."
     }
   },
   "result": {
     "title": "L'âge de votre âme",
     "years": "ans",
-    "timeline": "Chronologie de l'âge de l'âme",
-    "you": "VOUS",
     "retake": "Refaire le test",
-    "moreTests": "Découvrir plus de tests",
     "reflectionNote": "Auto-réflexion éducative basée sur des perspectives archétypales. Pas un diagnostic clinique."
   },
-  "related": {
-    "mentalAge": "Âge Mental",
-    "emotionalAge": "Âge Émotionnel",
-    "auraReading": "Lecture d'Aura",
-    "pastLife": "Vie Antérieure",
-    "futureSelf": "Moi du Futur",
-    "hspTest": "Sensibilité HSP",
-    "dailyTarot": "Tarot du Jour",
-    "animalPersonality": "Personnalité Animale",
-    "loveLanguage": "Langage Amour",
-    "dreamFortune": "Rêves",
-    "EmotionRegulationPlannerName": "Planificateur de régulation émotionnelle",
-    "FutureSelfName": "10 Ans Plus Tard"
-  },
   "share": {
-    "title": "Partagez l'âge de votre âme",
-    "text": "Mon âme a {age} ans ! Je suis une «{tier}» 🔮 Découvrez l'âge de votre âme :",
-    "twitter": "Partager sur X",
-    "copyUrl": "Copier le lien",
-    "copied": "Copié !",
-    "downloadCard": "Enregistrer la Carte"
+    "copied": "Copié !"
   },
   "nav": {
     "back": "DopaBrain Accueil"
-  },
-  "engage": {
-    "result1": "Âme Enfant -- ~500 ans, Émerveillement Pur",
-    "result2": "Âme Jeune -- ~3 000 ans, Feu Ambitieux",
-    "result3": "Vieille Âme -- ~35 000 ans, Sagesse Ancestrale",
-    "result4": "Transcendante -- ~100 000+ ans, Au-delà des Mondes"
   },
   "about": {
     "toggle": "À propos du Test d’Âge de l’Âme",
@@ -183,7 +162,7 @@
     "boundary": "Note éducative : Le test de l'âge de l'âme est un outil d'introspection inspiré de la psychologie transpersonnelle et ne constitue pas un diagnostic médical.",
     "faqTitle": "Foire Aux Questions (FAQ)",
     "faq1Q": "Q: Quels sont les 5 archétypes de l'âge de l'âme ?",
-    "faq1A": "A: Âme Nourrisson (survie), Âme Enfant (structure), Âme Jeune (ambition), Âme Mûre (empathie) et Âme Ancienne/Transcendante (sagesse universelle).",
+    "faq1A": "A: Âme Enfant, Âme Jeune, Âme Mature, Âme Ancienne, Âme Transcendante.",
     "faq2Q": "Q: Comment les 12 questions évaluent-elles la maturité intérieure ?",
     "faq2A": "A: Chaque situation teste vos réactions face à la solitude, au conflit et à l'empathie, révélant vos moteurs existentiels profonds.",
     "faq3Q": "Q: L'âge de l'âme dépend-il de l'âge réel ou du QI ?",
@@ -203,10 +182,61 @@
     "cta": "Voir le livre",
     "disclosure": "Lien affilié : En tant que Partenaire Amazon, DopaBrain réalise un bénéfice sur les achats éligibles."
   },
-  "nextStep": {
-    "label": "Prochaine étape recommandée",
-    "title": "Archétype du Moi Futur (10 ans)",
-    "desc": "Reliez votre âge de l’âme à vos priorités long terme en 8 questions.",
-    "cta": "Explorer mon Moi Futur →"
+  "v2": {
+    "back": "Question précédente",
+    "seen": "Ce que votre âme a déjà vu",
+    "ago": "il y a environ {n} ans",
+    "good": "Ce qui vous vient facilement",
+    "try": "À essayer cette semaine",
+    "pair": "Comparez avec un ami",
+    "pairLead": "Quelle âme a votre ami ? Votre choix reste sur cette page.",
+    "same": "Vous voyez le monde au même rythme. Vous vous comprenez vite, alors posez parfois une question de plus.",
+    "near": "Vos âges sont proches. L’un lance les choses, l’autre leur donne de la profondeur.",
+    "far": "Des siècles vous séparent. L’un apporte un regard neuf, l’autre du calme. Racontez-vous ce qui vous semble étrange.",
+    "send": "Envoyer le test à des amis",
+    "save": "Enregistrer en image",
+    "hold": "Appuyez longuement sur l’image pour l’enregistrer.",
+    "close": "Fermer",
+    "next": "Essayez ensuite",
+    "share": "Test de l’âge de l’âme : 12 questions, puis un chat vous dit l’âge de votre âme.",
+    "events": [
+      "Des gens marchent sur la Lune",
+      "Le premier train à vapeur pour voyageurs ouvre",
+      "En Europe, on imprime des livres avec des caractères en métal",
+      "La construction de la Grande Muraille de Chine commence",
+      "Les pyramides de Gizeh sont construites",
+      "Les gens commencent à écrire",
+      "Les premiers agriculteurs sèment du grain",
+      "La dernière période glaciaire est à son plus froid",
+      "On peint des lions dans la grotte Chauvet",
+      "Quelqu’un trace des lignes sur une pierre à Blombos"
+    ],
+    "lead": "Répondez à 12 questions et un chat vous dit l’âge de votre âme.",
+    "meta": [
+      "12 questions",
+      "Environ 2 min",
+      "5 chats"
+    ],
+    "theme": "Clair ou sombre",
+    "lang": "Changer de langue",
+    "noCopy": "Le lien n’a pas été copié. Copiez l’adresse du navigateur.",
+    "tests": {
+      "past": {
+        "name": "Test de Vie Antérieure",
+        "line": "Qu'étiez-vous dans une vie passée ?"
+      },
+      "tarot": {
+        "name": "Lecture de Tarot Quotidienne",
+        "line": "Tirage 3 cartes & analyse IA"
+      },
+      "animal": {
+        "name": "Test de Personnalité Animale",
+        "line": "Trouvez votre animal intérieur"
+      },
+      "future": {
+        "name": "10 Ans Plus Tard",
+        "line": "Découvrez votre futur moi"
+      }
+    }
   }
 }

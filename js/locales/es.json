@@ -7,11 +7,8 @@
     "skip": "Saltar al contenido"
   },
   "app": {
-    "title": "¿Cuántos años tiene tu alma? - Test de Edad del Alma",
-    "subtitle": "¿Qué edad tiene tu alma?",
-    "description": "Responde 12 preguntas profundas para descubrir la verdadera edad de tu alma. ¿Eres un alma nueva o un ser trascendente antiguo?",
-    "start": "Descubrir mi edad del alma - Gratis",
-    "badge": "12 Preguntas Profundas · Auto-Reflexión · 100% Privado"
+    "title": "¿Cuántos años tiene tu alma?",
+    "start": "Empezar el test"
   },
   "quiz": {
     "progress": "{current} / {total}"
@@ -107,83 +104,65 @@
       "name": "Alma Infantil",
       "emoji": "👶",
       "age": "~500 años",
-      "desc": "¡Tu alma es fresca y nueva! Experimentas la vida con pura emoción y asombro. Todo es una aventura y te lanzas al mundo con una curiosidad intrepída."
+      "desc": "¡Tu alma es fresca y nueva! Experimentas la vida con pura emoción y asombro. Todo es una aventura y te lanzas al mundo con una curiosidad intrépida.",
+      "good": "Empiezas sin miedo y disfrutas de lo pequeño.",
+      "try": "Termina una cosa antes de empezar la siguiente."
     },
     "young": {
       "name": "Alma Joven",
       "emoji": "⚡",
       "age": "~3,000 años",
-      "desc": "Tu alma es ambiciosa y decidida. Estás aquí para demostrar tu valor y dejar tu marca en el mundo. El éxito, los logros y el reconocimiento alimentan tu fuego."
+      "desc": "Tu alma es ambiciosa y decidida. Estás aquí para demostrar tu valor y dejar tu marca en el mundo. El éxito, los logros y el reconocimiento alimentan tu fuego.",
+      "good": "Te pones una meta y sigues avanzando.",
+      "try": "Deja una tarde sin plan ni meta."
     },
     "mature": {
       "name": "Alma Madura",
       "emoji": "🌿",
       "age": "~10,000 años",
-      "desc": "Tu alma ha vivido muchas vidas. Buscas conexiones profundas, comprendes emociones complejas y valoras el crecimiento personal sobre el éxito material."
+      "desc": "Tu alma ha vivido muchas vidas. Buscas conexiones profundas, comprendes emociones complejas y valoras el crecimiento personal sobre el éxito material.",
+      "good": "Escuchas y notas lo que otros no dicen.",
+      "try": "Di lo que necesitas antes de ayudar a otra persona."
     },
     "old": {
       "name": "Alma Vieja",
       "emoji": "🦉",
       "age": "~35,000 años",
-      "desc": "Tu alma lleva sabiduría antigua. Ves el panorama general, valoras la paz sobre la ambición y a menudo sientes que no perteneces del todo a este mundo moderno."
+      "desc": "Tu alma lleva sabiduría antigua. Ves el panorama general, valoras la paz sobre la ambición y a menudo sientes que no perteneces del todo a este mundo moderno.",
+      "good": "Mantienes la calma cuando otros corren.",
+      "try": "Di que sí a algo que nunca has hecho."
     },
     "transcendent": {
       "name": "Alma Trascendente",
       "emoji": "✨",
       "age": "~100,000+ años",
-      "desc": "Tu alma está cerca del final de su viaje terrenal. Existes entre mundos, ves a través de las ilusiones y irradias una calma que otros pueden sentir."
+      "desc": "Tu alma está cerca del final de su viaje terrenal. Existes entre mundos, ves a través de las ilusiones e irradias una calma que otros pueden sentir.",
+      "good": "Sueltas lo que a otros no les deja dormir.",
+      "try": "Comparte una preocupación con un amigo en vez de resolverla a solas."
     }
   },
   "result": {
     "title": "La Edad de tu Alma",
     "years": "años",
-    "timeline": "Línea de Tiempo del Alma",
-    "you": "TÚ",
     "retake": "Repetir Test",
-    "moreTests": "Explora Más Tests",
     "reflectionNote": "Auto-reflexión educativa basada en perspectivas arquetípicas. No es un diagnóstico clínico."
   },
-  "related": {
-    "mentalAge": "Edad Mental",
-    "emotionalAge": "Edad Emocional",
-    "auraReading": "Lectura de Aura",
-    "pastLife": "Vida Pasada",
-    "futureSelf": "Yo del Futuro",
-    "hspTest": "Sensibilidad HSP",
-    "dailyTarot": "Tarot Diario",
-    "animalPersonality": "Personalidad Animal",
-    "loveLanguage": "Lenguaje del Amor",
-    "dreamFortune": "Sueños",
-    "EmotionRegulationPlannerName": "Planificador de regulación emocional",
-    "FutureSelfName": "10 Años en el Futuro"
-  },
   "share": {
-    "title": "Comparte la Edad de tu Alma",
-    "text": "¡Mi alma tiene {age} años! Soy un \"{tier}\" 🔮 Descubre la edad de tu alma:",
-    "twitter": "Compartir en X",
-    "copyUrl": "Copiar Enlace",
-    "copied": "¡Copiado!",
-    "downloadCard": "Guardar Tarjeta"
+    "copied": "¡Copiado!"
   },
   "nav": {
     "back": "DopaBrain Inicio"
-  },
-  "engage": {
-    "result1": "Alma Infantil -- ~500 años, Asombro Puro",
-    "result2": "Alma Joven -- ~3,000 años, Fuego Ambicioso",
-    "result3": "Alma Vieja -- ~35,000 años, Sabiduría Ancestral",
-    "result4": "Trascendental -- ~100,000+ años, Más Allá"
   },
   "about": {
     "toggle": "Sobre el Test de Edad del Alma",
     "heading1": "Cómo funciona el test",
     "text1": "El test presenta 12 preguntas sobre tu visión del mundo, valores e instintos. Cada pregunta ofrece 4 respuestas que representan diferentes niveles de madurez del alma.",
     "heading2": "Comprendiendo los niveles",
-    "text2": "El concepto de edad del alma proviene de la filosofía espiritual. Este test es para entretenimiento y autorreflexion.",
+    "text2": "El concepto de edad del alma proviene de la filosofía espiritual. Este test es para entretenimiento y autorreflexión.",
     "boundary": "Nota Educativa: La prueba de la edad del alma es un marco de autorreflexión inspirado en la psicología transpersonal y no constituye un diagnóstico clínico.",
     "faqTitle": "Preguntas Frecuentes (FAQ)",
     "faq1Q": "Q: ¿Cuáles son las 5 etapas del alma?",
-    "faq1A": "A: Alma Infantil (instinto y supervivencia), Alma Bebé (orden y pertenencia), Alma Joven (ambición y logro), Alma Madura (empatía e introspección) y Alma Vieja/Trascendente (sabiduría universal y paz).",
+    "faq1A": "A: Alma Infantil, Alma Joven, Alma Madura, Alma Vieja, Alma Trascendente.",
     "faq2Q": "Q: ¿Cómo miden las 12 preguntas la madurez espiritual?",
     "faq2A": "A: Analizan cómo procesas el conflicto, la soledad y la empatía, identificando la motivación esencial que guía tus elecciones de vida.",
     "faq3Q": "Q: ¿Está vinculada la edad del alma a la edad biológica o al CI?",
@@ -203,10 +182,61 @@
     "cta": "Ver Libro",
     "disclosure": "Divulgación de afiliados: Como Afiliado de Amazon, DopaBrain puede ganar ingresos por compras elegibles."
   },
-  "nextStep": {
-    "label": "Siguiente paso recomendado",
-    "title": "Arquetipo de tu Yo Futuro",
-    "desc": "Conecta tu edad del alma con tus prioridades y energía a largo plazo en 8 preguntas.",
-    "cta": "Explorar Yo Futuro →"
+  "v2": {
+    "back": "Pregunta anterior",
+    "seen": "Lo que tu alma ya ha visto",
+    "ago": "hace unos {n} años",
+    "good": "Se te da bien",
+    "try": "Prueba esta semana",
+    "pair": "Compara con un amigo",
+    "pairLead": "¿Qué alma tiene tu amigo? Tu elección se queda en esta página.",
+    "same": "Veis el mundo al mismo ritmo. Os entendéis rápido, así que haced una pregunta más de vez en cuando.",
+    "near": "Tenéis edades cercanas. Uno empieza las cosas y el otro les da profundidad.",
+    "far": "Os separan siglos. Uno trae ojos nuevos y el otro, calma. Contaos qué os parece raro.",
+    "send": "Enviar el test a amigos",
+    "save": "Guardar como imagen",
+    "hold": "Mantén pulsada la imagen para guardarla.",
+    "close": "Cerrar",
+    "next": "Prueba uno de estos",
+    "share": "Test de edad del alma: 12 preguntas y un gato te dice cuántos años tiene tu alma.",
+    "events": [
+      "La gente camina sobre la Luna",
+      "Abre el primer tren de vapor para pasajeros",
+      "En Europa se imprimen libros con tipos de metal",
+      "Empiezan las obras de la Gran Muralla china",
+      "Se construyen las pirámides de Guiza",
+      "La gente empieza a escribir",
+      "Los primeros agricultores siembran grano",
+      "La última glaciación llega a su punto más frío",
+      "Alguien pinta leones en la cueva de Chauvet",
+      "Alguien traza líneas en una piedra de la cueva de Blombos"
+    ],
+    "lead": "Responde 12 preguntas y un gato te dice cuántos años tiene tu alma.",
+    "meta": [
+      "12 preguntas",
+      "Unos 2 min",
+      "5 gatos"
+    ],
+    "theme": "Cambiar entre claro y oscuro",
+    "lang": "Cambiar idioma",
+    "noCopy": "No se copió el enlace. Copia la dirección del navegador.",
+    "tests": {
+      "past": {
+        "name": "Test de Vida Pasada",
+        "line": "¿Qué fuiste en tu vida pasada?"
+      },
+      "tarot": {
+        "name": "Lectura Diaria de Tarot",
+        "line": "Tirada de 3 cartas & análisis IA"
+      },
+      "animal": {
+        "name": "Test de Personalidad Animal",
+        "line": "Encuentra tu animal interior"
+      },
+      "future": {
+        "name": "10 Años en el Futuro",
+        "line": "Descubre tu yo futuro"
+      }
+    }
   }
 }

@@ -1,8 +1,9 @@
-const CACHE_NAME = 'soul-age-v9-fortune-theme';
+const CACHE_NAME = 'soul-age-v10-cats';
 const urlsToCache = [
   './',
   './index.html',
   './css/style.css',
+  './js/cats.js',
   './js/app.js',
   './js/i18n.js',
   './manifest.json',

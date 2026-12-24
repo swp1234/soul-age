@@ -7,11 +7,8 @@
     "skip": "İçeriğe geç"
   },
   "app": {
-    "title": "Ruhunuz Kaç Yaşında? - Ruh Yaşı Testi",
-    "subtitle": "Ruhunuz kaç yaşında?",
-    "description": "12 derin soruyu cevaplayarak ruhunuzun gerçek yaşını keşfedin. Yeni bir ruh musunuz yoksa kadim aşkın bir varlık mı?",
-    "start": "Ruh Yaşımı Keşfet - Ücretsiz",
-    "badge": "12 Derin Soru · Öz-Düşünüm · %100 Gizli"
+    "title": "Ruhunuz Kaç Yaşında?",
+    "start": "Teste başla"
   },
   "quiz": {
     "progress": "{current} / {total}"
@@ -84,7 +81,7 @@
       "text": "Kurallar ve otorite hakkında ne düşünüyorsunuz?",
       "a": "Kurallar sıkıcı, istediğimi yaparım",
       "b": "Kurallar düzen ve başarı yaratır",
-      "c": "Kendi ahlaki pusulamdan takıp ederim",
+      "c": "Kendi ahlaki pusulamı takip ederim",
       "d": "Kurallar insan yapımı; gerçek içseldir"
     },
     "q11": {
@@ -107,72 +104,54 @@
       "name": "Bebek Ruh",
       "emoji": "👶",
       "age": "~500 yıl",
-      "desc": "Ruhunuz taze ve yeni! Hayatı saf heyecan ve merakla deneyimliyorsunuz. Her şey bir macera ve korkusuz merakla dünyaya dalıyorsunuz."
+      "desc": "Ruhunuz taze ve yeni! Hayatı saf heyecan ve merakla deneyimliyorsunuz. Her şey bir macera ve korkusuz merakla dünyaya dalıyorsunuz.",
+      "good": "Korkmadan başlar, küçük şeylerin tadını çıkarırsınız.",
+      "try": "Yenisine başlamadan bir işi bitirin."
     },
     "young": {
       "name": "Genç Ruh",
       "emoji": "⚡",
       "age": "~3.000 yıl",
-      "desc": "Ruhunuz hırslı ve kararlı. Kendinizi kanıtlamak ve dünyada iz bırakmak için buradasınız. Başarı, kazanım ve tanınma ateşinizi körükler."
+      "desc": "Ruhunuz hırslı ve kararlı. Kendinizi kanıtlamak ve dünyada iz bırakmak için buradasınız. Başarı, kazanım ve tanınma ateşinizi körükler.",
+      "good": "Bir hedef koyar, ona doğru ilerlersiniz.",
+      "try": "Bir akşamı plansız ve hedefsiz bırakın."
     },
     "mature": {
       "name": "Olgun Ruh",
       "emoji": "🌿",
       "age": "~10.000 yıl",
-      "desc": "Ruhunuz pek çok yaşam geçirmiş. Derin bağlantılar arıyorsunuz, karmaşık duyguları anlıyorsunuz ve maddi başarıdan çok kişisel gelişime değer veriyorsunuz."
+      "desc": "Ruhunuz pek çok yaşam geçirmiş. Derin bağlantılar arıyorsunuz, karmaşık duyguları anlıyorsunuz ve maddi başarıdan çok kişisel gelişime değer veriyorsunuz.",
+      "good": "Dinler ve söylenmeyeni fark edersiniz.",
+      "try": "Birine yardım etmeden önce neye ihtiyacınız olduğunu söyleyin."
     },
     "old": {
       "name": "Yaşlı Ruh",
       "emoji": "🦉",
       "age": "~35.000 yıl",
-      "desc": "Ruhunuz kadim bilgelik taşıyor. Büyük resmi görüyorsunuz, hırstan çok huzura değer veriyorsunuz ve bu modern dünyaya tam olarak ait hissetmiyorsunuz."
+      "desc": "Ruhunuz kadim bilgelik taşıyor. Büyük resmi görüyorsunuz, hırstan çok huzura değer veriyorsunuz ve bu modern dünyaya tam olarak ait hissetmiyorsunuz.",
+      "good": "Başkaları acele ederken sakin kalırsınız.",
+      "try": "Hiç yapmadığınız bir şeye evet deyin."
     },
     "transcendent": {
       "name": "Aşkın Ruh",
       "emoji": "✨",
       "age": "~100.000+ yıl",
-      "desc": "Ruhunuz dünyadaki yolculuğunun sonuna yaklaşıyor. Dünyalar arasında var oluyorsunuz, yanılsamaların ötesini görüyorsunuz ve başkalarının hissedebileceği bir huzur yayıyorsunuz."
+      "desc": "Ruhunuz dünyadaki yolculuğunun sonuna yaklaşıyor. Dünyalar arasında var oluyorsunuz, yanılsamaların ötesini görüyorsunuz ve başkalarının hissedebileceği bir huzur yayıyorsunuz.",
+      "good": "Başkalarını uykusuz bırakan şeyleri bırakabilirsiniz.",
+      "try": "Bir derdinizi tek başınıza çözmek yerine bir arkadaşınızla paylaşın."
     }
   },
   "result": {
     "title": "Ruh Yaşınız",
     "years": "yaşında",
-    "timeline": "Ruh Yaşı Zaman Çizelgesi",
-    "you": "SİZ",
     "retake": "Tekrar Yap",
-    "moreTests": "Daha Fazla Test",
     "reflectionNote": "Arketipik ruh perspektiflerine dayalı eğitici öz-düşünüm. Klinik bir teşhis değildir."
   },
-  "related": {
-    "mentalAge": "Zihinsel Yaş",
-    "emotionalAge": "Duygusal Yaş",
-    "auraReading": "Aura Okuma",
-    "pastLife": "Geçmiş Yaşam",
-    "futureSelf": "Gelecekteki Ben",
-    "hspTest": "HSP Hassasiyet",
-    "dailyTarot": "Günlük Tarot",
-    "animalPersonality": "Hayvan Kişiliği",
-    "loveLanguage": "Sevgi Dili",
-    "dreamFortune": "Rüya Tabiri",
-    "EmotionRegulationPlannerName": "Duygu Düzenleme Planlayıcısı",
-    "FutureSelfName": "10 Yıl Sonra"
-  },
   "share": {
-    "title": "Ruh Yaşınızı Paylaşın",
-    "text": "Ruhum {age} yaşında! Ben \"{tier}\" 🔮 Ruhunun yaşını keşfet:",
-    "twitter": "X'te Paylaş",
-    "copyUrl": "Linki Kopyala",
-    "copied": "Kopyalandı!",
-    "downloadCard": "Sonuç Kartını Kaydet"
+    "copied": "Kopyalandı!"
   },
   "nav": {
     "back": "DopaBrain Ana Sayfa"
-  },
-  "engage": {
-    "result1": "Bebek Ruh -- ~500 yıl, Saf Merak",
-    "result2": "Genç Ruh -- ~3.000 yıl, Hırslı Ateş",
-    "result3": "Yaşlı Ruh -- ~35.000 yıl, Kadim Bilgelik",
-    "result4": "Aşkın -- ~100.000+ yıl, Dünyaların Ötesinde"
   },
   "about": {
     "toggle": "Ruh Yaşı Testi Hakkında",
@@ -183,7 +162,7 @@
     "boundary": "Eğitici Not: Ruh yaşı testi öz farkındalık amaçlı bir arketip değerlendirmesidir, klinik tanı yerine geçmez.",
     "faqTitle": "Sıkça Sorulan Sorular (SSS)",
     "faq1Q": "Q: 5 ruh yaşı arketipi nelerdir?",
-    "faq1A": "A: Bebek Ruh (içgüdü), Çocuk Ruh (düzen), Genç Ruh (başarı), Olgun Ruh (empati) ve Yaşlı/Aşkın Ruh (evrensel bilgelik).",
+    "faq1A": "A: Bebek Ruh, Genç Ruh, Olgun Ruh, Yaşlı Ruh, Aşkın Ruh.",
     "faq2Q": "Q: 12 soru ruh olgunluğunu nasıl ölçer?",
     "faq2A": "A: Yalnızlık, çatışma ve hırs karşısındaki sezgisel seçimlerinizi analiz ederek içsel motivasyonunuzu ortaya çıkarır.",
     "faq3Q": "Q: Ruh yaşı biyolojik yaş veya IQ ile ilişkili midir?",
@@ -203,10 +182,61 @@
     "cta": "Kitabı İncele",
     "disclosure": "Ortaklık bildirimi: Amazon İş Ortağı olarak uygun satın alımlardan gelir elde edebiliriz."
   },
-  "nextStep": {
-    "label": "Önerilen Sonraki Adım",
-    "title": "10 Yıllık Gelecekteki Ben",
-    "desc": "Ruh yaşı içgörünü 8 soruda uzun vadeli önceliklerinle birleştir.",
-    "cta": "Gelecekteki Ben’i Keşfet →"
+  "v2": {
+    "back": "Önceki soru",
+    "seen": "Ruhunuzun çoktan gördükleri",
+    "ago": "yaklaşık {n} yıl önce",
+    "good": "Size kolay gelen",
+    "try": "Bu hafta deneyin",
+    "pair": "Bir arkadaşınızla karşılaştırın",
+    "pairLead": "Arkadaşınızın ruhu hangisi? Seçiminiz yalnızca bu sayfada kalır.",
+    "same": "Dünyaya aynı hızla bakıyorsunuz. Çabuk anlaşıyorsunuz, o yüzden ara sıra bir soru daha sorun.",
+    "near": "Yaşlarınız yakın. Biri başlatır, diğeri derinlik katar.",
+    "far": "Aranızda çağlar var. Biri taze bir bakış, diğeri sakinlik getirir. Size garip gelenleri birbirinize anlatın.",
+    "send": "Testi arkadaşlarınıza gönderin",
+    "save": "Resim olarak kaydet",
+    "hold": "Kaydetmek için resme basılı tutun.",
+    "close": "Kapat",
+    "next": "Sırada bunlardan biri olsun",
+    "share": "Ruh yaşı testi: 12 soru, sonra bir kedi ruhunuzun yaşını söyler.",
+    "events": [
+      "İnsanlar Ay’da yürür",
+      "İlk yolcu taşıyan buharlı tren hattı açılır",
+      "Avrupa’da metal harflerle kitap basılır",
+      "Çin Seddi’nin yapımı başlar",
+      "Gize piramitleri yapılır",
+      "İnsanlar yazmaya başlar",
+      "İlk çiftçiler tohum eker",
+      "Son buzul çağı en soğuk dönemine ulaşır",
+      "Chauvet Mağarası’nın duvarlarına aslanlar çizilir",
+      "Biri Blombos Mağarası’nda bir taşa çizgiler çizer"
+    ],
+    "lead": "12 soruyu yanıtlayın, bir kedi ruhunuzun yaşını söylesin.",
+    "meta": [
+      "12 soru",
+      "Yaklaşık 2 dk",
+      "5 kedi"
+    ],
+    "theme": "Açık veya koyu yap",
+    "lang": "Dili değiştir",
+    "noCopy": "Bağlantı kopyalanamadı. Adresi tarayıcıdan kopyalayın.",
+    "tests": {
+      "past": {
+        "name": "Geçmiş Yaşam Testi",
+        "line": "Geçmiş yaşamınızda neydiniz?"
+      },
+      "tarot": {
+        "name": "Günlük Tarot Okuması",
+        "line": "3 kartlı spread ve AI analizi"
+      },
+      "animal": {
+        "name": "Hayvan Kişilik Testi",
+        "line": "İç hayvanınızı bulun"
+      },
+      "future": {
+        "name": "10 Yıl Sonra",
+        "line": "Gelecek öz-arketipi keşfedin"
+      }
+    }
   }
 }

@@ -7,11 +7,8 @@
     "skip": "Langsung ke konten"
   },
   "app": {
-    "title": "Berapa Umur Jiwamu? - Tes Usia Jiwa",
-    "subtitle": "Berapa usia jiwamu?",
-    "description": "Jawab 12 pertanyaan mendalam untuk menemukan usia sejati jiwamu. Apakah kamu jiwa baru atau makhluk transenden kuno?",
-    "start": "Temukan Usia Jiwaku - Gratis",
-    "badge": "12 Pertanyaan Mendalam · Refleksi Diri · 100% Privat"
+    "title": "Berapa Umur Jiwamu?",
+    "start": "Mulai tes"
   },
   "quiz": {
     "progress": "{current} / {total}"
@@ -107,89 +104,71 @@
       "name": "Jiwa Bayi",
       "emoji": "👶",
       "age": "~500 tahun",
-      "desc": "Jiwamu segar dan baru! Kamu mengalami hidup dengan kegembiraan dan keajaiban murni. Semua adalah petualangan, dan kamu terjun ke dunia dengan rasa ingin tahu yang tak kenal takut."
+      "desc": "Jiwamu segar dan baru! Kamu mengalami hidup dengan kegembiraan dan keajaiban murni. Semua adalah petualangan, dan kamu terjun ke dunia dengan rasa ingin tahu yang tak kenal takut.",
+      "good": "Kamu berani memulai dan menikmati hal kecil.",
+      "try": "Selesaikan satu hal sebelum memulai yang berikutnya."
     },
     "young": {
       "name": "Jiwa Muda",
       "emoji": "⚡",
       "age": "~3.000 tahun",
-      "desc": "Jiwamu ambisius dan bersemangat. Kamu di sini untuk membuktikan diri dan meninggalkan jejakmu di dunia. Kesuksesan, pencapaian, dan pengakuan membakar semangatmu."
+      "desc": "Jiwamu ambisius dan bersemangat. Kamu di sini untuk membuktikan diri dan meninggalkan jejakmu di dunia. Kesuksesan, pencapaian, dan pengakuan membakar semangatmu.",
+      "good": "Kamu menetapkan tujuan dan terus maju.",
+      "try": "Sisakan satu malam tanpa rencana atau tujuan."
     },
     "mature": {
       "name": "Jiwa Dewasa",
       "emoji": "🌿",
       "age": "~10.000 tahun",
-      "desc": "Jiwamu telah menjalani banyak kehidupan. Kamu mencari koneksi mendalam, memahami emosi kompleks, dan menghargai pertumbuhan pribadi di atas kesuksesan materi."
+      "desc": "Jiwamu telah menjalani banyak kehidupan. Kamu mencari koneksi mendalam, memahami emosi kompleks, dan menghargai pertumbuhan pribadi di atas kesuksesan materi.",
+      "good": "Kamu mendengar dan menangkap yang tidak diucapkan.",
+      "try": "Katakan kebutuhanmu sebelum membantu orang lain."
     },
     "old": {
       "name": "Jiwa Tua",
       "emoji": "🦉",
       "age": "~35.000 tahun",
-      "desc": "Jiwamu membawa kebijaksanaan kuno. Kamu melihat gambaran besar, menghargai kedamaian di atas ambisi, dan sering merasa tidak sepenuhnya memiliki dunia modern ini."
+      "desc": "Jiwamu membawa kebijaksanaan kuno. Kamu melihat gambaran besar, menghargai kedamaian di atas ambisi, dan sering merasa tidak sepenuhnya memiliki dunia modern ini.",
+      "good": "Kamu tetap tenang saat orang lain terburu-buru.",
+      "try": "Katakan ya untuk satu hal yang belum pernah kamu lakukan."
     },
     "transcendent": {
       "name": "Jiwa Transenden",
       "emoji": "✨",
       "age": "~100.000+ tahun",
-      "desc": "Jiwamu mendekati akhir perjalanan duniawinya. Kamu berada di antara dunia, melihat menembus ilusi, dan memancarkan ketenangan yang bisa dirasakan orang lain."
+      "desc": "Jiwamu mendekati akhir perjalanan duniawinya. Kamu berada di antara dunia, melihat menembus ilusi, dan memancarkan ketenangan yang bisa dirasakan orang lain.",
+      "good": "Kamu bisa melepas hal yang membuat orang lain sulit tidur.",
+      "try": "Ceritakan satu kekhawatiran kepada teman, jangan diselesaikan sendiri."
     }
   },
   "result": {
     "title": "Usia Jiwamu",
     "years": "tahun",
-    "timeline": "Garis Waktu Usia Jiwa",
-    "you": "KAMU",
     "retake": "Ulangi Tes",
-    "moreTests": "Coba Tes Lainnya",
     "reflectionNote": "Refleksi diri edukatif berdasarkan perspektif arketipe jiwa. Bukan diagnosis klinis."
   },
-  "related": {
-    "mentalAge": "Usia Mental",
-    "emotionalAge": "Usia Emosional",
-    "auraReading": "Pembacaan Aura",
-    "pastLife": "Kehidupan Sebelumnya",
-    "futureSelf": "Diri Masa Depan",
-    "hspTest": "Sensitivitas HSP",
-    "dailyTarot": "Tarot Harian",
-    "animalPersonality": "Kepribadian Hewan",
-    "loveLanguage": "Bahasa Cinta",
-    "dreamFortune": "Tafsir Mimpi",
-    "EmotionRegulationPlannerName": "Perencana Regulasi Emosi",
-    "FutureSelfName": "10 Tahun Kemudian"
-  },
   "share": {
-    "title": "Bagikan Usia Jiwamu",
-    "text": "Jiwaku berusia {age} tahun! Aku \"{tier}\" 🔮 Temukan usia jiwamu:",
-    "twitter": "Bagikan di X",
-    "copyUrl": "Salin Link",
-    "copied": "Tersalin!",
-    "downloadCard": "Simpan Kartu Hasil"
+    "copied": "Tersalin!"
   },
   "nav": {
     "back": "DopaBrain Beranda"
   },
-  "engage": {
-    "result1": "Jiwa Bayi -- ~500 tahun, Keajaiban Murni",
-    "result2": "Jiwa Muda -- ~3.000 tahun, Api Ambisi",
-    "result3": "Jiwa Tua -- ~35.000 tahun, Kebijaksanaan Kuno",
-    "result4": "Transenden -- ~100.000+ tahun, Melampaui Dunia"
-  },
   "about": {
     "toggle": "Tentang Tes Usia Jiwa",
     "heading1": "Cara Kerja Tes Usia Jiwa",
-    "text1": "Tes ini menyajikan 12 pertanyaan tentang pandangan dunia, nilai, dan insting Anda. Setiap pertanyaan menawarkan 4 jawaban.",
+    "text1": "Tes ini menyajikan 12 pertanyaan tentang pandangan dunia, nilai, dan instingmu. Setiap pertanyaan menawarkan 4 jawaban.",
     "heading2": "Memahami Tingkat Usia Jiwa",
     "text2": "Konsep usia jiwa berasal dari filosofi spiritual. Tes ini untuk hiburan dan refleksi diri.",
     "boundary": "Catatan Edukatif: Uji usia jiwa adalah sarana introspeksi diri berbasis psikologi transpersonal dan bukan diagnosis medis klinis.",
     "faqTitle": "Pertanyaan Umum (FAQ)",
     "faq1Q": "Q: Apa saja 5 tingkatan usia jiwa?",
-    "faq1A": "A: Jiwa Bayi (naluri & bertahan), Jiwa Anak (aturan & kepatuhan), Jiwa Muda (ambisi & sukses), Jiwa Dewasa (empati & refleksi), dan Jiwa Tua/Transenden (kebijaksanaan universal).",
+    "faq1A": "A: Jiwa Bayi, Jiwa Muda, Jiwa Dewasa, Jiwa Tua, Jiwa Transenden.",
     "faq2Q": "Q: Bagaimana 12 pertanyaan mengukur kematangan jiwa?",
-    "faq2A": "A: Menilai reaksi spontan Anda terhadap kesendirian, konflik, dan empati untuk memetakan dorongan spiritual terdalam.",
+    "faq2A": "A: Menilai reaksi spontanmu terhadap kesendirian, konflik, dan empati untuk memetakan dorongan spiritual terdalam.",
     "faq3Q": "Q: Apakah usia jiwa berkaitan dengan usia fisik atau IQ?",
     "faq3A": "A: Sama sekali tidak. Usia jiwa menunjukkan kedewasaan pandangan hidup, bukan tahun kelahiran atau skor kognitif.",
     "faq4Q": "Q: Apakah jawaban saya disimpan di server?",
-    "faq4A": "A: Tidak pernah. Seluruh pemrosesan dilakukan secara lokal dan privat di peramban Anda.",
+    "faq4A": "A: Tidak pernah. Seluruh pemrosesan dilakukan secara lokal dan privat di perambanmu.",
     "reviewDate": "Terakhir diperbarui: Desember 2026",
     "reviewTeam": "Redaksi DopaBrain"
   },
@@ -203,10 +182,61 @@
     "cta": "Lihat Buku",
     "disclosure": "Pengungkapan afiliasi: Sebagai Amazon Associate, DopaBrain dapat memperoleh komisi dari pembelian yang memenuhi syarat."
   },
-  "nextStep": {
-    "label": "Langkah Berikutnya",
-    "title": "Arketipe Diri Masa Depan",
-    "desc": "Hubungkan usia jiwamu dengan prioritas jangka panjang dalam 8 pertanyaan.",
-    "cta": "Jelajahi Diri Masa Depan →"
+  "v2": {
+    "back": "Pertanyaan sebelumnya",
+    "seen": "Yang sudah dilihat jiwamu",
+    "ago": "sekitar {n} tahun lalu",
+    "good": "Mudah bagimu",
+    "try": "Coba minggu ini",
+    "pair": "Bandingkan dengan teman",
+    "pairLead": "Jiwa apa yang dimiliki temanmu? Pilihanmu hanya ada di halaman ini.",
+    "same": "Kalian melihat dunia dengan irama yang sama. Kalian cepat saling paham, jadi sesekali ajukan satu pertanyaan lagi.",
+    "near": "Usia jiwa kalian berdekatan. Yang satu memulai, yang lain memberi kedalaman.",
+    "far": "Usia jiwa kalian terpaut jauh. Yang satu membawa pandangan segar, yang lain membawa ketenangan. Ceritakan hal yang terasa aneh bagi kalian.",
+    "send": "Kirim tes ke teman",
+    "save": "Simpan sebagai gambar",
+    "hold": "Tekan lama gambar untuk menyimpannya.",
+    "close": "Tutup",
+    "next": "Coba salah satu ini",
+    "share": "Tes usia jiwa: jawab 12 pertanyaan, lalu seekor kucing memberi tahu usia jiwamu.",
+    "events": [
+      "Manusia berjalan di Bulan",
+      "Kereta uap penumpang pertama dibuka",
+      "Buku dicetak dengan huruf logam di Eropa",
+      "Pembangunan Tembok Besar Tiongkok dimulai",
+      "Piramida Giza dibangun",
+      "Manusia mulai menulis",
+      "Petani pertama menabur benih",
+      "Zaman es terakhir mencapai titik terdingin",
+      "Orang melukis singa di dinding Gua Chauvet",
+      "Seseorang menggambar garis di batu Gua Blombos"
+    ],
+    "lead": "Jawab 12 pertanyaan, lalu seekor kucing memberi tahu usia jiwamu.",
+    "meta": [
+      "12 pertanyaan",
+      "Sekitar 2 menit",
+      "5 kucing"
+    ],
+    "theme": "Ganti terang atau gelap",
+    "lang": "Ganti bahasa",
+    "noCopy": "Tautan tidak tersalin. Salin alamat dari peramban.",
+    "tests": {
+      "past": {
+        "name": "Tes Kehidupan Lampau",
+        "line": "Apa pekerjaan masa lalumu?"
+      },
+      "tarot": {
+        "name": "Bacaan Tarot Harian",
+        "line": "Spread 3 kartu & analisis AI"
+      },
+      "animal": {
+        "name": "Tes Kepribadian Hewan",
+        "line": "Temukan hewan batin Anda"
+      },
+      "future": {
+        "name": "10 Tahun Kemudian",
+        "line": "Temukan diri masa depan Anda"
+      }
+    }
   }
 }

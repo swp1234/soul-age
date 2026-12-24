@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title data-i18n="meta.title">How Old Is Your Soul? Free Soul Age Test | DopaBrain</title>
     <meta name="description" data-i18n="meta.description" content="Discover your soul's true age with 12 deep spiritual questions! Are you an Infant Soul (~500 yrs), Old Soul (~35K yrs), or Transcendent (~100K+ yrs)? Free test, instant results.">
-    <meta name="dateModified" content="2026-11-15">
+    <meta name="dateModified" content="2026-12-25">
     <meta name="robots" content="max-image-preview:large">
 
     <meta property="og:title" content="How Old Is Your Soul? | DopaBrain">
@@ -36,8 +36,8 @@
     </script>
     <link rel="manifest" href="manifest.json">
     <link rel="icon" href="icon-192.svg" type="image/svg+xml">
-    <link rel="stylesheet" href="css/style.css">
-    <script src="js/i18n.js" defer></script>
+    <link rel="stylesheet" href="css/style.css?v=20261225">
+    <script src="js/i18n.js?v=20261225" defer></script>
     <script type="application/ld+json">
         {
           "@context": "https://schema.org",
@@ -46,7 +46,7 @@
           "description": "Discover your soul's true age with 12 deep reflective questions exploring perspective, empathy, and wisdom.",
           "url": "https://dopabrain.com/soul-age/",
           "image": "https://dopabrain.com/portal/img/og/soul-age.png",
-          "dateModified": "2026-10-29",
+          "dateModified": "2026-12-25",
           "applicationCategory": "EntertainmentApplication",
           "operatingSystem": "All",
           "browserRequirements": "Requires JavaScript. Modern browser (Chrome, Safari, Firefox, Edge).",
@@ -132,123 +132,98 @@
 </head>
 <body>
     <a href="#main-content" class="skip-link" data-i18n="a11y.skip">Skip to content</a>
-
     <div id="app-loader"><div class="loader-icon">&#128302;</div></div>
 
-    <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
-        <span class="theme-icon" id="themeIcon">&#9728;&#65039;</span>
-    </button>
-
-    <div class="lang-selector">
-        <button class="lang-btn" id="langBtn" aria-label="Language">&#127760; <span id="currentLang">English</span></button>
-        <div class="lang-dropdown" id="langDropdown" role="menu">
-            <button class="lang-option" data-lang="ko" role="menuitem">&#127472;&#127479; &#54620;&#44397;&#50612;</button>
-            <button class="lang-option" data-lang="en" role="menuitem">&#127482;&#127480; English</button>
-            <button class="lang-option" data-lang="zh" role="menuitem">&#127464;&#127475; &#20013;&#25991;</button>
-            <button class="lang-option" data-lang="hi" role="menuitem">&#127470;&#127475; &#2361;&#2367;&#2344;&#2381;&#2342;&#2368;</button>
-            <button class="lang-option" data-lang="ru" role="menuitem">&#127479;&#127482; &#1056;&#1091;&#1089;&#1089;&#1082;&#1080;&#1081;</button>
-            <button class="lang-option" data-lang="ja" role="menuitem">&#127471;&#127477; &#26085;&#26412;&#35486;</button>
-            <button class="lang-option" data-lang="es" role="menuitem">&#127466;&#127480; Espa&#241;ol</button>
-            <button class="lang-option" data-lang="pt" role="menuitem">&#127463;&#127479; Portugu&#234;s</button>
-            <button class="lang-option" data-lang="id" role="menuitem">&#127470;&#127465; Indonesia</button>
-            <button class="lang-option" data-lang="tr" role="menuitem">&#127481;&#127479; T&#252;rk&#231;e</button>
-            <button class="lang-option" data-lang="de" role="menuitem">&#127465;&#127466; Deutsch</button>
-            <button class="lang-option" data-lang="fr" role="menuitem">&#127467;&#127479; Fran&#231;ais</button>
+    <header class="sa-top">
+        <a class="sa-brand" href="/portal/">DopaBrain</a>
+        <button class="sa-round" id="themeToggle" type="button" data-i18n-aria-label="v2.theme" aria-label="Switch light or dark">&#9728;&#65039;</button>
+        <div class="sa-lang">
+            <button class="sa-round" id="langBtn" type="button" data-i18n-aria-label="v2.lang" aria-label="Change language" aria-haspopup="true" aria-expanded="false" aria-controls="langDropdown">&#127760;</button>
+            <div class="sa-menu" id="langDropdown" role="menu" hidden>
+                <button class="lang-option" type="button" role="menuitem" data-lang="ko">&#127472;&#127479; &#54620;&#44397;&#50612;</button>
+                <button class="lang-option" type="button" role="menuitem" data-lang="en">&#127482;&#127480; English</button>
+                <button class="lang-option" type="button" role="menuitem" data-lang="zh">&#127464;&#127475; &#20013;&#25991;</button>
+                <button class="lang-option" type="button" role="menuitem" data-lang="hi">&#127470;&#127475; &#2361;&#2367;&#2344;&#2381;&#2342;&#2368;</button>
+                <button class="lang-option" type="button" role="menuitem" data-lang="ru">&#127479;&#127482; &#1056;&#1091;&#1089;&#1089;&#1082;&#1080;&#1081;</button>
+                <button class="lang-option" type="button" role="menuitem" data-lang="ja">&#127471;&#127477; &#26085;&#26412;&#35486;</button>
+                <button class="lang-option" type="button" role="menuitem" data-lang="es">&#127466;&#127480; Espa&#241;ol</button>
+                <button class="lang-option" type="button" role="menuitem" data-lang="pt">&#127463;&#127479; Portugu&#234;s</button>
+                <button class="lang-option" type="button" role="menuitem" data-lang="id">&#127470;&#127465; Indonesia</button>
+                <button class="lang-option" type="button" role="menuitem" data-lang="tr">&#127481;&#127479; T&#252;rk&#231;e</button>
+                <button class="lang-option" type="button" role="menuitem" data-lang="de">&#127465;&#127466; Deutsch</button>
+                <button class="lang-option" type="button" role="menuitem" data-lang="fr">&#127467;&#127479; Fran&#231;ais</button>
+            </div>
         </div>
-    </div>
+    </header>
 
-    <main id="main-content">
-        <header>
-            <h1 class="app-title" data-i18n="app.title">How Old Is Your Soul? - Soul Age Test</h1>
-            <p class="app-subtitle" data-i18n="app.subtitle">How old is your soul?</p>
-        </header>
+    <main id="main-content" tabindex="-1">
+        <section id="startScreen" class="sa-screen active">
+            <div class="sa-intro dx-intro">
+                <div class="dx-stage" aria-hidden="true"><img class="dx-char" src="/portal/img/domains/fortune/soul-age.svg" alt="" width="240" height="180"></div>
+                <h1 data-i18n="app.title">How Old Is Your Soul?</h1>
+                <p class="sa-lead" data-i18n="v2.lead">Answer 12 questions and a cat tells you how old your soul is.</p>
+                <button id="startBtn" class="sa-btn" type="button" data-i18n="app.start">Start the test</button>
+                <p class="sa-meta"><span data-i18n="v2.meta.0">12 questions</span><span data-i18n="v2.meta.1">About 2 min</span><span data-i18n="v2.meta.2">5 cats</span></p>
+                <div id="faces" class="sa-faces" aria-hidden="true"></div>
+                <p class="sa-small" data-i18n="result.reflectionNote">Educational self-reflection based on archetypal soul perspectives. Not a clinical diagnosis.</p>
+            </div>
+        </section>
 
-        <div class="container">
-            <!-- Start Screen -->
-            <section id="startScreen" class="card" aria-label="Start">
-                <div class="start-content">
-                    <div class="dx-stage" aria-hidden="true"><img class="dx-char" src="/portal/img/domains/fortune/soul-age.svg" alt="" width="240" height="180"></div>
-                    <p class="start-desc" data-i18n="app.description">Answer 12 deep questions to discover your soul's true age. Are you a fresh new soul or an ancient transcendent being?</p>
+        <section id="quizScreen" class="sa-screen">
+            <div class="sa-row"><button id="backBtn" class="sa-back" type="button"><span aria-hidden="true">←</span> <span data-i18n="v2.back">Previous question</span></button><span id="progressText" class="sa-count">1 / 12</span></div>
+            <div class="sa-track"><div id="progressFill"></div></div>
+            <div class="sa-card">
+                <h2 id="questionText" tabindex="-1"></h2>
+                <div id="optionsContainer" class="sa-options"></div>
+            </div>
+        </section>
 
-                    <!-- Result Preview Carousel -->
-                    <div class="result-carousel" aria-live="polite">
-                        <div class="carousel-track">
-                            <div class="carousel-item" data-i18n="engage.result1">Infant Soul -- ~500 years, Pure Wonder</div>
-                            <div class="carousel-item" data-i18n="engage.result2">Young Soul -- ~3,000 years, Ambitious Fire</div>
-                            <div class="carousel-item" data-i18n="engage.result3">Old Soul -- ~35,000 years, Ancient Wisdom</div>
-                            <div class="carousel-item" data-i18n="engage.result4">Transcendent -- ~100K+ years, Beyond Worlds</div>
-                        </div>
-                    </div>
-
-                    <!-- Social Proof Badge -->
-                    <div class="methodology-badge" data-i18n="app.badge">12 Deep Questions · Self-Reflection · 100% Private</div>
-
-                    <button class="btn btn-start btn-pulse" id="startBtn" data-i18n="app.start">Discover My Soul Age - Free</button>
+        <section id="resultScreen" class="sa-screen">
+            <article class="sa-card sa-top-card">
+                <div id="scene" class="sa-scene" aria-hidden="true"></div>
+                <p class="sa-kicker" data-i18n="result.title">Your Soul Age</p>
+                <h2 id="tierName" tabindex="-1"></h2>
+                <p class="sa-age"><b id="soulAgeNumber"></b> <span data-i18n="result.years">years old</span></p>
+                <p id="tierDesc"></p>
+                <div class="sa-actions">
+                    <button id="shareBtn" class="sa-btn" type="button" data-i18n="v2.send">Send the test to friends</button>
+                    <button id="downloadCardBtn" class="sa-btn soft" type="button" data-i18n="v2.save">Save as a picture</button>
                 </div>
+                <p id="feedback" class="sa-feedback" role="status"></p>
+            </article>
+
+            <section class="sa-card">
+                <h2 data-i18n="v2.seen">What your soul has already seen</h2>
+                <ol id="seen" class="sa-seen"></ol>
             </section>
 
-            <!-- Quiz Screen -->
-            <section id="quizScreen" style="display:none;" aria-label="Quiz">
-                <div class="progress-bar">
-                    <div class="progress-fill" id="progressFill"></div>
-                    <span class="progress-text" id="progressText">1 / 12</span>
-                </div>
-                <div class="card question-card" id="questionCard">
-                    <div class="scenario-emoji" id="scenarioEmoji">&#128302;</div>
-                    <h2 class="question-text" id="questionText"></h2>
-                    <div class="options" id="optionsContainer"></div>
-                </div>
+            <section class="sa-card sa-two">
+                <div><h2 data-i18n="v2.good">Comes easily to you</h2><p id="good"></p></div>
+                <div><h2 data-i18n="v2.try">Try this week</h2><p id="tryThis"></p></div>
             </section>
 
-            <!-- Result Screen -->
-            <section id="resultScreen" style="display:none;" aria-label="Result">
-                <div class="card result-card">
-                    <div class="result-tier-badge" id="tierBadge"></div>
-                    <div class="soul-age-display">
-                        <div class="soul-age-number" id="soulAgeNumber">0</div>
-                        <div class="soul-age-unit" data-i18n="result.years">years old</div>
-                    </div>
-                    <div class="soul-meter-container">
-                        <div class="soul-meter" id="soulMeter">
-                            <div class="soul-meter-fill" id="soulMeterFill"></div>
-                            <div class="soul-meter-glow" id="soulMeterGlow"></div>
-                        </div>
-                    </div>
-                    <h2 class="result-tier-name" id="tierName"></h2>
-                    <p class="result-tier-desc" id="tierDesc"></p>
+            <section class="sa-card">
+                <h2 id="pair-title" data-i18n="v2.pair">Compare with a friend</h2>
+                <p data-i18n="v2.pairLead">Which soul does your friend have? Your choice stays on this page.</p>
+                <div id="pairPick" class="sa-pick" role="group" aria-labelledby="pair-title"></div>
+                <div id="pairResult" class="sa-pair" role="status"></div>
+            </section>
 
-                    <div class="soul-timeline" id="soulTimeline">
-                        <h3 data-i18n="result.timeline">Soul Age Timeline</h3>
-                        <div class="timeline-track" id="timelineTrack"></div>
-                    </div>
+            <nav class="sa-next" aria-labelledby="next-title">
+                <h2 id="next-title" data-i18n="v2.next">Try one of these next</h2>
+                <a class="sa-main" href="/past-life/" data-related><img src="/portal/img/domains/fortune/past-life.svg" alt="" width="240" height="180" loading="lazy"><span><strong data-i18n="v2.tests.past.name">Past Life Job Test</strong><span data-i18n="v2.tests.past.line">What was your past life?</span></span></a>
+                <div class="sa-grid">
+                    <a href="/daily-tarot/" data-related><img src="/portal/img/domains/fortune/daily-tarot.svg" alt="" width="240" height="180" loading="lazy"><strong data-i18n="v2.tests.tarot.name">Daily Tarot Reading</strong></a>
+                    <a href="/animal-personality/" data-related><img src="/portal/img/domains/persona/animal-personality.svg" alt="" width="240" height="180" loading="lazy"><strong data-i18n="v2.tests.animal.name">Animal Personality Test</strong></a>
+                    <a href="/future-self/" data-related><img src="/portal/img/domains/persona/future-self.svg" alt="" width="240" height="180" loading="lazy"><strong data-i18n="v2.tests.future.name">10 Years From Now</strong></a>
+                </div>
+            </nav>
+            <button id="retakeBtn" class="sa-btn soft wide" type="button" data-i18n="result.retake">Retake Test</button>
 
-                    <div class="share-section">
-                        <h3 data-i18n="share.title">Share Your Soul Age</h3>
-                        <div class="share-buttons">
-                            <button class="btn btn-share btn-download" id="downloadCardBtn" data-i18n="share.downloadCard">Save Story Card</button>
-                            <button class="btn btn-share btn-twitter" id="shareTwitter" data-i18n="share.twitter">Share on X</button>
-                            <button class="btn btn-share btn-copy" id="shareCopy" data-i18n="share.copyUrl">Copy Link</button>
-                        </div>
-                    </div>
-
-                    <p class="reflection-note" id="reflectionNote" data-i18n="result.reflectionNote">Educational self-reflection based on archetypal soul perspectives. Not a clinical diagnosis.</p>
-
-                    <div class="next-step-card" id="nextStepCard">
-                        <p class="next-step-label" data-i18n="nextStep.label">Recommended Next Step</p>
-                        <div class="next-step-main">
-                            <span class="next-step-emoji" aria-hidden="true">🔮</span>
-                            <div class="next-step-content">
-                                <h4 class="next-step-title" data-i18n="nextStep.title">10-Year Future Self Archetype</h4>
-                                <p class="next-step-desc" data-i18n="nextStep.desc">Bridge your soul perspective with your long-term priorities and energy direction in 8 questions.</p>
-                            </div>
-                        </div>
-                        <a href="/future-self/?lang=en&amp;start=1&amp;source=soul_age_result" class="next-step-cta" id="nextStepCta" data-i18n="nextStep.cta">Explore Future Self →</a>
-                    </div>
-
-                    <div class="curated-resources-card" id="curated-resources-card">
-                        <h3 data-i18n="curated.title">Curated Reading for Deeper Reflection</h3>
-                        <p class="curated-subtitle" data-i18n="curated.subtitle">Classic works exploring consciousness, mindfulness, and life purpose.</p>
-                        <div class="curated-list">
+            <section class="curated-resources-card" id="curated-resources-card">
+                <h3 data-i18n="curated.title">Curated Reading for Deeper Reflection</h3>
+                <p class="curated-subtitle" data-i18n="curated.subtitle">Classic works exploring consciousness, mindfulness, and life purpose.</p>
+                <div class="curated-list">
                             <a href="https://www.amazon.com/dp/1572245379?tag=dopabrain-20" target="_blank" rel="noopener noreferrer sponsored" class="curated-item" data-curated-key="untetheredSoul">
                                 <div class="curated-item-meta">
                                     <span class="curated-item-title" data-i18n="curated.book1Title">The Untethered Soul — Michael A. Singer</span>
@@ -265,37 +240,10 @@
                             </a>
                         </div>
                         <p class="curated-disclosure" data-i18n="curated.disclosure">Affiliate disclosure: As an Amazon Associate, DopaBrain may earn from qualifying purchases.</p>
-                    </div>
-
-                    <div class="related-tests">
-                        <h3 data-i18n="result.moreTests">Explore More Tests</h3>
-                        <div class="related-grid">
-                            <a href="/animal-personality/" class="related-card" style="--card-color: #3498db">
-                                <span class="related-emoji">🦊</span>
-                                <span class="related-name" data-i18n="related.animalPersonality">Animal Personality</span>
-                            </a>
-                            <a href="/portal/tools/emotion-regulation-planner.html" class="related-card" style="--card-color: #e74c3c">
-                                <span class="related-emoji">🧘</span>
-                                <span class="related-name" data-i18n="related.EmotionRegulationPlannerName">Emotion Regulation Action Planner</span>
-                            </a>
-                            <a href="/love-language/" class="related-card" style="--card-color: #20b2aa">
-                                <span class="related-emoji">💌</span>
-                                <span class="related-name" data-i18n="related.loveLanguage">Love Language</span>
-                            </a>
-                            <a href="/future-self/" class="related-card" style="--card-color: #9b59b6">
-                                <span class="related-emoji">🔮</span>
-                                <span class="related-name" data-i18n="related.FutureSelfName">10 Years From Now</span>
-                            </a>
-                        </div>
-                    </div>
-
-                    <button class="btn btn-retake" id="retakeBtn" data-i18n="result.retake">Retake Test</button>
-                </div>
             </section>
-        </div>
+        </section>
     </main>
 
-    <!-- About Section -->
     <section class="about-section collapsible-section" id="about-section">
       <details open>
         <summary data-i18n="about.toggle">About the Soul Age Test</summary>
@@ -333,21 +281,15 @@
       </details>
     </section>
 
-    <footer>
-        <a href="/portal/" data-i18n="nav.back">DopaBrain Home</a>
-    </footer>
+    <footer class="sa-foot"><a href="/portal/" data-i18n="nav.back">DopaBrain Home</a></footer>
 
+    <dialog id="cardDialog" class="sa-dialog" aria-labelledby="cardHold">
+        <img id="cardImage" alt="">
+        <p id="cardHold" data-i18n="v2.hold">Press and hold the picture to save it.</p>
+        <button id="cardClose" class="sa-btn soft wide" type="button" data-i18n="v2.close">Close</button>
+    </dialog>
 
-    <script src="js/app.js"></script>
-    
-<div style="max-width:760px;margin:20px auto;padding:0 16px;box-sizing:border-box;position:relative;z-index:2;"></div>
-<script src="/portal/js/cross-promo.js" defer></script>
-<script>
-if ('serviceWorker' in navigator) {
-  navigator.serviceWorker.register('sw.js').catch(() => {});
-}
-</script>
-    <script src="/portal/js/blog-monetization.js" defer></script>
-    <script src="/portal/js/viral-challenge-bar.js" defer></script>
+    <script src="js/cats.js?v=20261225" defer></script>
+    <script src="js/app.js?v=20261225" defer></script>
 </body>
 </html>

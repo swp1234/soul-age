@@ -7,11 +7,8 @@
     "skip": "Zum Inhalt springen"
   },
   "app": {
-    "title": "Wie alt ist deine Seele? - Seelenalter-Test",
-    "subtitle": "Wie alt ist deine Seele?",
-    "description": "Beantworte 12 tiefgründige Fragen, um das wahre Alter deiner Seele zu entdecken. Bist du eine neue Seele oder ein uraltes transzendentes Wesen?",
-    "start": "Mein Seelenalter entdecken - Kostenlos",
-    "badge": "12 Tiefgründige Fragen · Selbstreflexion · 100% Privat"
+    "title": "Wie alt ist deine Seele?",
+    "start": "Test starten"
   },
   "quiz": {
     "progress": "{current} / {total}"
@@ -53,7 +50,7 @@
       "d": "Antike Zivilisationen — zeitlose Weisheit"
     },
     "q6": {
-      "text": "Wie fühlst du dich über den Tod?",
+      "text": "Wie denkst du über den Tod?",
       "a": "Ich denke nicht darüber nach",
       "b": "Es motiviert mich, mehr zu erreichen",
       "c": "Es ist ein natürlicher Übergang",
@@ -107,89 +104,71 @@
       "name": "Säuglingsseele",
       "emoji": "👶",
       "age": "~500 Jahre",
-      "desc": "Deine Seele ist frisch und neu! Du erlebst das Leben mit reiner Aufregung und Staunen. Alles ist ein Abenteuer, und du tauchst furchtlos neugierig in die Welt ein."
+      "desc": "Deine Seele ist frisch und neu! Du erlebst das Leben mit reiner Aufregung und Staunen. Alles ist ein Abenteuer, und du tauchst furchtlos neugierig in die Welt ein.",
+      "good": "Du fängst ohne Angst an und freust dich an Kleinem.",
+      "try": "Beende eine Sache, bevor du die nächste beginnst."
     },
     "young": {
       "name": "Junge Seele",
       "emoji": "⚡",
       "age": "~3.000 Jahre",
-      "desc": "Deine Seele ist ehrgeizig und zielstrebig. Du bist hier, um dich zu beweisen und deine Spuren in der Welt zu hinterlassen. Erfolg, Leistung und Anerkennung treiben dich an."
+      "desc": "Deine Seele ist ehrgeizig und zielstrebig. Du bist hier, um dich zu beweisen und deine Spuren in der Welt zu hinterlassen. Erfolg, Leistung und Anerkennung treiben dich an.",
+      "good": "Du setzt dir ein Ziel und bleibst dran.",
+      "try": "Lass einen Abend ohne Plan und Ziel."
     },
     "mature": {
       "name": "Reife Seele",
       "emoji": "🌿",
       "age": "~10.000 Jahre",
-      "desc": "Deine Seele hat viele Leben gelebt. Du suchst tiefe Verbindungen, verstehst komplexe Emotionen und schätzt persönliches Wachstum mehr als materiellen Erfolg."
+      "desc": "Deine Seele hat viele Leben gelebt. Du suchst tiefe Verbindungen, verstehst komplexe Emotionen und schätzt persönliches Wachstum mehr als materiellen Erfolg.",
+      "good": "Du hörst zu und bemerkst, was ungesagt bleibt.",
+      "try": "Sag, was du brauchst, bevor du jemandem hilfst."
     },
     "old": {
       "name": "Alte Seele",
       "emoji": "🦉",
       "age": "~35.000 Jahre",
-      "desc": "Deine Seele trägt uralte Weisheit. Du siehst das große Ganze, schätzt Frieden mehr als Ehrgeiz und fühlst oft, dass du nicht ganz in diese moderne Welt gehörst."
+      "desc": "Deine Seele trägt uralte Weisheit. Du siehst das große Ganze, schätzt Frieden mehr als Ehrgeiz und fühlst oft, dass du nicht ganz in diese moderne Welt gehörst.",
+      "good": "Du bleibst ruhig, wenn andere hetzen.",
+      "try": "Sag Ja zu etwas, das du noch nie getan hast."
     },
     "transcendent": {
       "name": "Transzendente Seele",
       "emoji": "✨",
       "age": "~100.000+ Jahre",
-      "desc": "Deine Seele nähert sich dem Ende ihrer irdischen Reise. Du existierst zwischen Welten, siehst durch Illusionen hindurch und strahlst eine Ruhe aus, die andere spüren können."
+      "desc": "Deine Seele nähert sich dem Ende ihrer irdischen Reise. Du existierst zwischen Welten, siehst durch Illusionen hindurch und strahlst eine Ruhe aus, die andere spüren können.",
+      "good": "Du lässt los, was anderen den Schlaf raubt.",
+      "try": "Teile eine Sorge mit jemandem, statt sie allein zu lösen."
     }
   },
   "result": {
     "title": "Dein Seelenalter",
     "years": "Jahre alt",
-    "timeline": "Seelenalter-Zeitleiste",
-    "you": "DU",
     "retake": "Erneut testen",
-    "moreTests": "Mehr Tests entdecken",
     "reflectionNote": "Pädagogische Selbstreflexion basierend auf archetypischen Seelenperspektiven. Keine klinische Diagnose."
   },
-  "related": {
-    "mentalAge": "Mentales Alter",
-    "emotionalAge": "Emotionales Alter",
-    "auraReading": "Aura-Lesung",
-    "pastLife": "Früheres Leben",
-    "futureSelf": "Zukunfts-Ich",
-    "hspTest": "HSP Hochsensibilität",
-    "dailyTarot": "Tages-Tarot",
-    "animalPersonality": "Tier-Persönlichkeit",
-    "loveLanguage": "Liebessprache",
-    "dreamFortune": "Traumdeutung",
-    "EmotionRegulationPlannerName": "Planer zur Emotionsregulation",
-    "FutureSelfName": "In 10 Jahren"
-  },
   "share": {
-    "title": "Teile dein Seelenalter",
-    "text": "Meine Seele ist {age} Jahre alt! Ich bin eine \"{tier}\" 🔮 Entdecke dein Seelenalter:",
-    "twitter": "Auf X teilen",
-    "copyUrl": "Link kopieren",
-    "copied": "Kopiert!",
-    "downloadCard": "Ergebniskarte Speichern"
+    "copied": "Kopiert!"
   },
   "nav": {
     "back": "DopaBrain Startseite"
   },
-  "engage": {
-    "result1": "Säuglingsseele -- ~500 Jahre, Reines Staunen",
-    "result2": "Junge Seele -- ~3.000 Jahre, Ehrgeiziges Feuer",
-    "result3": "Alte Seele -- ~35.000 Jahre, Uralte Weisheit",
-    "result4": "Transzendent -- ~100.000+ Jahre, Jenseits der Welten"
-  },
   "about": {
     "toggle": "Über den Seelenalter-Test",
     "heading1": "Wie der Test funktioniert",
-    "text1": "Der Test präsentiert 12 nachdenkliche Fragen über Ihre Weltsicht, Werte und Instinkte. Jede Frage bietet 4 Antworten verschiedener Reifegrade.",
+    "text1": "Der Test präsentiert 12 nachdenkliche Fragen über deine Weltsicht, Werte und Instinkte. Jede Frage bietet 4 Antworten verschiedener Reifegrade.",
     "heading2": "Die Seelenalter-Stufen verstehen",
     "text2": "Das Konzept des Seelenalters stammt aus der spirituellen Philosophie. Dieser Test dient der Unterhaltung und Selbstreflexion.",
     "boundary": "Pädagogischer Hinweis: Der Seelenalter-Test ist ein Modell zur Selbstreflexion und ersetzt keine klinisch-psychologische Diagnostik.",
     "faqTitle": "Häufig gestellte Fragen (FAQ)",
     "faq1Q": "Q: Was sind die 5 Stufen des Seelenalters?",
-    "faq1A": "A: Säuglingsseele (Instinkt), Kindseele (Regeln), Junge Seele (Ehrgeiz), Reife Seele (Empathie) und Alte/Transzendente Seele (Weisheit & Gelassenheit).",
+    "faq1A": "A: Säuglingsseele, Junge Seele, Reife Seele, Alte Seele, Transzendente Seele.",
     "faq2Q": "Q: Wie erfassen die 12 Fragen die innere Reife?",
-    "faq2A": "A: Situationen rund um Alleinsein, Konflikte und Werte enthüllen Ihre unbewussten psychologischen Entwicklungsprioritäten.",
+    "faq2A": "A: Situationen rund um Alleinsein, Konflikte und Werte enthüllen deine unbewussten psychologischen Entwicklungsprioritäten.",
     "faq3Q": "Q: Hängt das Seelenalter mit dem biologischen Alter oder dem IQ zusammen?",
     "faq3A": "A: Nein. Das Seelenalter beschreibt eine existenzielle Geisteshaltung unabhängig von Geburtsjahr oder kognitiver Leistungsfähigkeit.",
     "faq4Q": "Q: Werden Antworten auf einem Server gespeichert?",
-    "faq4A": "A: Niemals. Die Auswertung läuft vollständig privat und lokal in Ihrem Webbrowser ab.",
+    "faq4A": "A: Niemals. Die Auswertung läuft vollständig privat und lokal in deinem Webbrowser ab.",
     "reviewDate": "Zuletzt aktualisiert: Dezember 2026",
     "reviewTeam": "DopaBrain Redaktion"
   },
@@ -203,10 +182,61 @@
     "cta": "Buch ansehen",
     "disclosure": "Affiliate-Hinweis: Als Amazon-Partner verdient DopaBrain an qualifizierten Verkäufen."
   },
-  "nextStep": {
-    "label": "Empfohlener nächster Schritt",
-    "title": "Zukunfts-Ich in 10 Jahren",
-    "desc": "Verbinde deine Seelenperspektive mit langfristigen Prioritäten in 8 Fragen.",
-    "cta": "Zukunfts-Ich testen →"
+  "v2": {
+    "back": "Vorherige Frage",
+    "seen": "Was deine Seele schon gesehen hat",
+    "ago": "vor etwa {n} Jahren",
+    "good": "Das fällt dir leicht",
+    "try": "Probier diese Woche",
+    "pair": "Mit Freunden vergleichen",
+    "pairLead": "Welche Seele hat die andere Person? Deine Auswahl bleibt auf dieser Seite.",
+    "same": "Ihr seht die Welt im gleichen Tempo. Ihr versteht euch schnell, also fragt ab und zu einmal mehr nach.",
+    "near": "Ihr seid ähnlich alt. Eine Person fängt an, die andere gibt den Dingen Tiefe.",
+    "far": "Zwischen euch liegen Zeitalter. Eine Person bringt frische Augen mit, die andere Ruhe. Erzählt euch, was ihr seltsam findet.",
+    "send": "Test an Freunde schicken",
+    "save": "Als Bild speichern",
+    "hold": "Zum Speichern das Bild gedrückt halten.",
+    "close": "Schließen",
+    "next": "Probier als Nächstes",
+    "share": "Seelenalter-Test: 12 Fragen, und eine Katze verrät dir, wie alt deine Seele ist.",
+    "events": [
+      "Menschen laufen auf dem Mond",
+      "Die erste Dampfbahn für Reisende öffnet",
+      "In Europa werden Bücher mit Metalllettern gedruckt",
+      "Der Bau der Chinesischen Mauer beginnt",
+      "Die Pyramiden von Gizeh entstehen",
+      "Menschen beginnen zu schreiben",
+      "Die ersten Bauern säen Korn",
+      "Die letzte Eiszeit ist am kältesten",
+      "Jemand malt Löwen in der Chauvet-Höhle",
+      "Jemand zieht Linien auf einen Stein in der Blombos-Höhle"
+    ],
+    "lead": "Beantworte 12 Fragen, und eine Katze verrät dir, wie alt deine Seele ist.",
+    "meta": [
+      "12 Fragen",
+      "Etwa 2 Min.",
+      "5 Katzen"
+    ],
+    "theme": "Hell oder dunkel",
+    "lang": "Sprache ändern",
+    "noCopy": "Der Link wurde nicht kopiert. Kopiere die Adresse aus dem Browser.",
+    "tests": {
+      "past": {
+        "name": "Früheres-Leben-Test",
+        "line": "Was warst du in einem früheren Leben?"
+      },
+      "tarot": {
+        "name": "Tägliche Tarot-Lesung",
+        "line": "3-Karten-Spread & KI-Analyse"
+      },
+      "animal": {
+        "name": "Tier-Persönlichkeitstest",
+        "line": "Finde dein inneres Tier"
+      },
+      "future": {
+        "name": "In 10 Jahren",
+        "line": "Entdecke dein zukünftiges Selbst"
+      }
+    }
   }
 }

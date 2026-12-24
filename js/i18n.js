@@ -55,7 +55,7 @@ class I18n {
                 nextUrl.search = lang === 'en' ? '' : `?lang=${lang}`;
             nextUrl.hash = currentUrl.hash;
             if (currentUrl.pathname !== nextUrl.pathname || currentUrl.search !== nextUrl.search || currentUrl.hash !== nextUrl.hash) {
-                window.history.replaceState({}, '', nextUrl.pathname + nextUrl.search + nextUrl.hash);
+                window.history.replaceState(window.history.state, '', nextUrl.pathname + nextUrl.search + nextUrl.hash);
             }
         }
     }
@@ -80,10 +80,12 @@ class I18n {
             const val = this.t(el.getAttribute('data-i18n-placeholder'));
             if (val !== el.getAttribute('data-i18n-placeholder')) el.placeholder = val;
         });
+        document.querySelectorAll('[data-i18n-aria-label]').forEach(el => el.setAttribute('aria-label', this.t(el.getAttribute('data-i18n-aria-label'))));
         const titleKey = this.t('meta.title');
         if (titleKey !== 'meta.title') document.title = titleKey;
         const meta = document.querySelector('meta[name="description"]');
         if (meta) { const d = this.t('meta.description'); if (d !== 'meta.description') meta.content = d; }
+        window.dispatchEvent(new CustomEvent('soul-age:language'));
     }
     getCurrentLanguage() { return this.currentLang; }
 }
