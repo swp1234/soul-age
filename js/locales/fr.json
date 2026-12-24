@@ -223,7 +223,7 @@
     "tests": {
       "tarot": {
         "name": "Lecture de Tarot Quotidienne",
-        "line": "Tirage 3 cartes & analyse IA"
+        "line": "Trois cartes pour aujourd’hui"
       },
       "animal": {
         "name": "Test de Personnalité Animale",

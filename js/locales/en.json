@@ -223,7 +223,7 @@
     "tests": {
       "tarot": {
         "name": "Daily Tarot Reading",
-        "line": "3-card spread & AI analysis"
+        "line": "Three cards for today"
       },
       "animal": {
         "name": "Animal Personality Test",

@@ -223,7 +223,7 @@
     "tests": {
       "tarot": {
         "name": "Bacaan Tarot Harian",
-        "line": "Spread 3 kartu & analisis AI"
+        "line": "Tiga kartu untuk hari ini"
       },
       "animal": {
         "name": "Tes Kepribadian Hewan",

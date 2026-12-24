@@ -223,7 +223,7 @@
     "tests": {
       "tarot": {
         "name": "Günlük Tarot Okuması",
-        "line": "3 kartlı spread ve AI analizi"
+        "line": "Bugün için üç kart"
       },
       "animal": {
         "name": "Hayvan Kişilik Testi",
