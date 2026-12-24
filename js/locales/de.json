@@ -18,7 +18,7 @@
       "text": "Was zieht dich an einem neuen Ort an?",
       "a": "Die Aufregung und das Abenteuer",
       "b": "Neue Leute kennenlernen und dazugehören",
-      "c": "Die lokale Kultur tiefgründig verstehen",
+      "c": "Die Kultur vor Ort wirklich verstehen",
       "d": "Ein seltsames Gefühl, schon einmal dort gewesen zu sein"
     },
     "q2": {
@@ -26,7 +26,7 @@
       "a": "Kampf oder Flucht — reiner Instinkt",
       "b": "Versuchen, nach den Regeln zu gewinnen",
       "c": "Einen Kompromiss suchen, der alle Seiten berücksichtigt",
-      "d": "Still beobachten, wissend, dass es sich von selbst löst"
+      "d": "Still beobachten, denn es löst sich von selbst"
     },
     "q3": {
       "text": "Was ist das Wichtigste im Leben?",
@@ -52,9 +52,9 @@
     "q6": {
       "text": "Wie denkst du über den Tod?",
       "a": "Ich denke nicht darüber nach",
-      "b": "Es motiviert mich, mehr zu erreichen",
-      "c": "Es ist ein natürlicher Übergang",
-      "d": "Es fühlt sich an wie nach Hause kommen"
+      "b": "Er motiviert mich, mehr zu erreichen",
+      "c": "Er ist ein natürlicher Übergang",
+      "d": "Er fühlt sich an wie Nachhausekommen"
     },
     "q7": {
       "text": "Welche Art von Musik bewegt dich?",
@@ -64,25 +64,25 @@
       "d": "Antike Instrumente, Naturklänge, Stille"
     },
     "q8": {
-      "text": "Wenn du jemand Neues triffst, bemerkst du zuerst...",
-      "a": "Wie lustig sie wirken",
-      "b": "Ihren sozialen Status oder ihr Aussehen",
-      "c": "Ihre emotionale Energie und Authentizität",
-      "d": "Ihre Augen — das Fenster zur Seele"
+      "text": "Wenn du jemand Neues triffst, fällt dir zuerst auf...",
+      "a": "Wie lustig die Person wirkt",
+      "b": "Status oder Aussehen",
+      "c": "Die emotionale Energie und Echtheit",
+      "d": "Die Augen, das Fenster zur Seele"
     },
     "q9": {
-      "text": "Dein ideales Wochenende sieht aus wie...",
+      "text": "Wie sieht dein ideales Wochenende aus?",
       "a": "Party, Abenteuer, spontane Pläne",
       "b": "Produktiv — Ziele, Sport, Networking",
-      "c": "Qualitätszeit mit engen Freunden, Reflexion",
-      "d": "Einsamkeit in der Natur, Meditation, Sterne beobachten"
+      "c": "Viel Zeit mit engen Freunden und zum Nachdenken",
+      "d": "Allein in der Natur, meditieren, Sterne beobachten"
     },
     "q10": {
       "text": "Wie stehst du zu Regeln und Autorität?",
-      "a": "Regeln sind langweilig, ich mache was ich will",
+      "a": "Regeln sind langweilig, ich mache, was ich will",
       "b": "Regeln schaffen Ordnung und Erfolg",
       "c": "Ich folge meinem eigenen moralischen Kompass",
-      "d": "Regeln sind menschliche Konstrukte; Wahrheit ist innerlich"
+      "d": "Regeln sind von Menschen gemacht; die Wahrheit liegt innen"
     },
     "q11": {
       "text": "Du hast einen lebhaften Traum. Du denkst...",

@@ -17,7 +17,7 @@
     "q1": {
       "text": "Yeni bir yere sizi ne çeker?",
       "a": "Heyecan ve macera",
-      "b": "Yeni insanlarla tanışmak ve uyum sağlamak",
+      "b": "Yeni insanlarla tanışmak ve kaynaşmak",
       "c": "Yerel kültürü derinlemesine anlamak",
       "d": "Daha önce orada bulunmuş gibi tuhaf bir his"
     },
@@ -38,9 +38,9 @@
     "q4": {
       "text": "Bir çocuk 'Neden varız?' diye soruyor",
       "a": "Eğlenmek için!",
-      "b": "Kendimizden bir şeyler yapmak için",
+      "b": "Kendi başımıza bir şeyler ortaya koymak için",
       "c": "Öğrenmek ve sevmek için",
-      "d": "Bu güzel gizem değil mi?"
+      "d": "Güzel bir gizem işte, öyle değil mi?"
     },
     "q5": {
       "text": "Hangi dönem sizi en çok cezbediyor?",
@@ -51,7 +51,7 @@
     },
     "q6": {
       "text": "Ölüm hakkında ne düşünüyorsunuz?",
-      "a": "Düşünmüyorum",
+      "a": "Üzerine hiç düşünmedim",
       "b": "Daha fazlasını başarmam için motive ediyor",
       "c": "Doğal bir geçiş",
       "d": "Eve dönmek gibi hissettiriyor"
@@ -61,41 +61,41 @@
       "a": "Coşkulu, enerji dolu şarkılar",
       "b": "Herkesin bildiği popüler hitler",
       "c": "Duygusal derinliği olan karmaşık besteler",
-      "d": "Kadim enstrümanlar, doğa sesleri, sessizlik"
+      "d": "Eski çalgılar, doğa sesleri, sessizlik"
     },
     "q8": {
       "text": "Yeni biriyle tanışırken ilk fark ettiğiniz...",
       "a": "Ne kadar eğlenceli göründükleri",
       "b": "Sosyal statüleri veya görünüşleri",
-      "c": "Duygusal enerjileri ve otantiklikleri",
+      "c": "Duygusal enerjileri ve samimiyetleri",
       "d": "Gözleri — ruhun penceresi"
     },
     "q9": {
-      "text": "İdeal hafta sonunuz nasıl görünüyor?",
+      "text": "İdeal hafta sonunuz nasıl geçer?",
       "a": "Parti, macera, anlık planlar",
-      "b": "Verimli — hedefler, spor, networking",
-      "c": "Yakın arkadaşlarla kaliteli zaman, düşünme",
-      "d": "Doğada yalnızlık, meditasyon, yıldız seyretme"
+      "b": "Verimli: hedefler, spor, yeni bağlantılar",
+      "c": "Yakın arkadaşlarla güzel vakit, biraz da kendini dinlemek",
+      "d": "Doğada yalnız kalmak, meditasyon, yıldızları izlemek"
     },
     "q10": {
       "text": "Kurallar ve otorite hakkında ne düşünüyorsunuz?",
       "a": "Kurallar sıkıcı, istediğimi yaparım",
       "b": "Kurallar düzen ve başarı yaratır",
       "c": "Kendi ahlaki pusulamı takip ederim",
-      "d": "Kurallar insan yapımı; gerçek içseldir"
+      "d": "Kurallar insan yapımı; hakikat insanın içinde"
     },
     "q11": {
-      "text": "Canlı bir rüya gördünüz. Düşünceniz...",
-      "a": "Garip! Devam edelim",
+      "text": "Çok canlı bir rüya gördünüz. Aklınızdan geçen...",
+      "a": "Garipti! Neyse, devam",
       "b": "Hedeflerim için ne anlama geldiğini merak ediyorum",
       "c": "İç dünyam hakkında bana bir şey gösteriyor",
       "d": "Ruhum diğer yaşamları hatırlıyor"
     },
     "q12": {
       "text": "Zamanla ilişkiniz nasıl?",
-      "a": "YOLO — anı yaşa",
-      "b": "Zaman paradır — akıllıca kullan",
-      "c": "Zaman döngüseldir — ne giderse döner",
+      "a": "YOLO, anın tadını çıkarmalı",
+      "b": "Vakit nakittir, akıllıca kullanmalı",
+      "c": "Zaman döner durur, ne ekilirse o biçilir",
       "d": "Zaman bir yanılsamadır — tüm anlar aynı anda vardır"
     }
   },
@@ -158,7 +158,7 @@
     "faq3Q": "Q: Ruh yaşı biyolojik yaş veya IQ ile ilişkili midir?",
     "faq3A": "A: Hayır. Bu, cevaplarınızın puanlarından çıkan bir masal yaşıdır. Başka bir gün farklı yanıtlarsanız yaş da değişir.",
     "faq4Q": "Q: Cevaplarım sunucuya kaydediliyor mu?",
-    "faq4A": "A: Kesinlikle hayır. Tüm hesaplamalar güvenle sadece tarayıcınızda gerçekleşir.",
+    "faq4A": "A: Hayır. Puanlar yalnızca kullandığınız tarayıcıda toplanır. Cevaplarınız ve sonucunuz sunucuya gönderilmez.",
     "reviewDate": "Son güncelleme: Aralık 2026",
     "reviewTeam": "DopaBrain editörlüğü"
   },
@@ -216,15 +216,15 @@
       },
       "animal": {
         "name": "Hayvan Kişilik Testi",
-        "line": "İç hayvanınızı bulun"
+        "line": "İçinizdeki hayvanı bulun"
       },
       "future": {
         "name": "10 Yıl Sonra",
-        "line": "Gelecek öz-arketipi keşfedin"
+        "line": "Gelecekteki hâlinizi keşfedin"
       },
       "zodiac": {
         "name": "Burç Uyumu",
-        "line": "Burç uyumunuzu kontrol edin"
+        "line": "Burç uyumunuza bakın"
       }
     }
   },
@@ -376,7 +376,7 @@
       },
       "q11": {
         "a": "Rüya rüyadır, sabah da sabah. Önce kahvaltı, anlamı sonra.",
-        "b": "Uykuda gördüğünüzü bile plana katmak istiyorsunuz. Kedi, rüyada da işe gitmiyorsunuzdur umarım diyor.",
+        "b": "Uykuda gördüğünüzü bile plana katmak istiyorsunuz. Kedi biraz endişeli: “Umarım rüyada da işe gitmiyorsunuzdur.”",
         "c": "Rüyayı kendinizden gelen bir not gibi okumuşsunuz. Kahvaltıdan önce yazar ya da birine anlatırsınız.",
         "d": "Rüyayı başka bir hayatın masalı gibi okumuşsunuz. Doğru mu, kedi de bilmez, ama hayal gücünüze geniş yer açmışsınız."
       },

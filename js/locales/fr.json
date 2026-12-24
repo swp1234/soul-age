@@ -17,16 +17,16 @@
     "q1": {
       "text": "Qu'est-ce qui vous attire dans un nouveau lieu ?",
       "a": "L'excitation et l'aventure",
-      "b": "Rencontrer de nouvelles personnes et s'intégrer",
+      "b": "Rencontrer du monde et trouver sa place",
       "c": "Comprendre la culture locale en profondeur",
-      "d": "Ressentir une étrange sensation d'y être déjà venu"
+      "d": "L'étrange sensation de déjà connaître l'endroit"
     },
     "q2": {
       "text": "Comment gérez-vous les conflits ?",
       "a": "Combattre ou fuir — pur instinct",
       "b": "Essayer de gagner en suivant les règles",
-      "c": "Chercher un compromis qui considère toutes les parties",
-      "d": "Observer en silence, sachant que ça se résoudra"
+      "c": "Chercher un compromis qui tienne compte de tout le monde",
+      "d": "Observer en silence, car ça finira par s’arranger"
     },
     "q3": {
       "text": "Qu'est-ce qui compte le plus dans la vie ?",
@@ -54,7 +54,7 @@
       "a": "Je n'y pense pas",
       "b": "Ça me motive à accomplir davantage",
       "c": "C'est une transition naturelle",
-      "d": "On dirait rentrer chez soi"
+      "d": "C’est un peu comme rentrer à la maison"
     },
     "q7": {
       "text": "Quel type de musique vous touche ?",
@@ -65,10 +65,10 @@
     },
     "q8": {
       "text": "En rencontrant quelqu'un de nouveau, vous remarquez d'abord...",
-      "a": "À quel point ils semblent amusants",
-      "b": "Leur statut social ou apparence",
-      "c": "Leur énergie émotionnelle et authenticité",
-      "d": "Leurs yeux — la fenêtre de l'âme"
+      "a": "Si on va bien s’amuser ensemble",
+      "b": "Son statut social ou son apparence",
+      "c": "Son énergie émotionnelle et son authenticité",
+      "d": "Ses yeux, la fenêtre de l'âme"
     },
     "q9": {
       "text": "Votre week-end idéal ressemble à...",
@@ -94,7 +94,7 @@
     "q12": {
       "text": "Quelle est votre relation avec le temps ?",
       "a": "YOLO — vivre l'instant",
-      "b": "Le temps c'est de l'argent — utilisez-le sagement",
+      "b": "Le temps, c'est de l'argent : autant bien l'utiliser",
       "c": "Le temps est cyclique — ce qui part revient",
       "d": "Le temps est une illusion — tous les moments existent simultanément"
     }
@@ -285,7 +285,7 @@
     "mixed": {
       "a": "Réussite, Lien et Contemplation sont presque à égalité, et l’Aventure arrive en dernier. Entre prendre soin, construire et réfléchir, les plans surprises sont partis au dernier rang.",
       "b": "Aventure, Lien et Contemplation sont presque à égalité, et la Réussite arrive en dernier. Le tableau de score est resté à la maison : place au jeu, aux rencontres et à la rêverie.",
-      "c": "Aventure, Réussite et Contemplation sont presque à égalité, et le Lien arrive en dernier. Comme un chat qui s’occupe seul et se repose seul aussi.",
+      "c": "Aventure, Réussite et Contemplation sont presque à égalité, et le Lien arrive en dernier. Comme un chat qui sait s’occuper et se reposer sans personne.",
       "d": "Aventure, Réussite et Lien sont presque à égalité, et la Contemplation arrive en dernier. Tant de choses à faire, à jouer et de gens à voir que personne ne regarde par la fenêtre."
     },
     "even": "Les quatre côtés ont reçu exactement trois réponses chacun. Quatre chats se partagent un coussin et personne ne râle.",
@@ -301,7 +301,7 @@
     "try": {
       "ab": "Choisissez une chose commencée et finissez-la cette semaine. Décidez à l’avance de la gourmandise qui suivra.",
       "ac": "Choisissez un endroit que vous ne connaissez pas et, cette fois, invitez quelqu’un.",
-      "ad": "Après un moment excitant, restez assis dix minutes sans rien faire. C’est ainsi que les chats terminent les choses.",
+      "ad": "Après un moment excitant, asseyez-vous dix minutes sans rien faire. C’est ainsi que les chats terminent les choses.",
       "ba": "Prenez une fois un chemin qui n’est pas dans le plan. Inutile de noter ce que ça a rapporté.",
       "bc": "Pensez à une chose réussie récemment et dites merci à la personne qui a donné un coup de main.",
       "bd": "Un soir, fermez la liste de tâches et regardez dix minutes par la fenêtre. Pas besoin de cocher.",
@@ -345,14 +345,14 @@
         "d": "Vous faites confiance à ce qui a tenu très longtemps. Au passage, l’Égypte ancienne traitait bien les chats aussi."
       },
       "q6": {
-        "a": "Vous êtes passé devant cette question sans vous arrêter. Pour l’instant, la journée devant vous paraît plus grande.",
+        "a": "Vous avez dépassé cette question sans vous arrêter. Pour l’instant, la journée devant vous paraît plus grande.",
         "b": "Vous avez lu « il y a une fin » comme une date limite. Alors la liste du jour compte une ligne de plus.",
         "c": "Vous n’avez pas vu un mur, mais un changement de saison. Cette réponse ne court pas et ne se cache pas.",
         "d": "Vous avez rangé une chose immense et lointaine dans le mot maison. Cette réponse trouve un coin familier dans l’inconnu."
       },
       "q7": {
         "a": "Votre pied bat déjà la mesure. Vous n’écoutez pas la musique, vous montez dessus.",
-        "b": "Vous avez choisi des chansons que tout le monde peut chanter. Un refrain partagé vaut mieux qu’un chef-d’œuvre connu de vous seul.",
+        "b": "Vous avez choisi des chansons que tout le monde peut chanter. Un refrain partagé vaut mieux qu’un chef-d’œuvre que personne d’autre ne connaît.",
         "c": "Vous avez choisi une musique qu’une seule écoute n’épuise pas. Vous la remettez pour trouver le son qui vous avait échappé.",
         "d": "Vous avez mis le silence dans la playlist. Pour cette réponse, l’espace entre les sons est aussi de la musique."
       },

@@ -17,16 +17,16 @@
     "q1": {
       "text": "Apa yang menarikmu ke tempat baru?",
       "a": "Kegembiraan dan petualangan",
-      "b": "Bertemu orang baru dan menyesuaikan diri",
+      "b": "Bertemu orang baru dan berbaur dengan mereka",
       "c": "Memahami budaya lokal secara mendalam",
-      "d": "Merasakan perasaan aneh pernah ke sana sebelumnya"
+      "d": "Perasaan aneh seperti pernah ke sana sebelumnya"
     },
     "q2": {
       "text": "Bagaimana kamu menangani konflik?",
       "a": "Lawan atau lari — naluri murni",
       "b": "Mencoba menang dengan mengikuti aturan",
       "c": "Mencari kompromi yang mempertimbangkan semua pihak",
-      "d": "Mengamati diam-diam, tahu akan selesai sendiri"
+      "d": "Mengamati diam-diam, karena tahu akan selesai sendiri"
     },
     "q3": {
       "text": "Apa yang paling penting dalam hidup?",
@@ -38,7 +38,7 @@
     "q4": {
       "text": "Seorang anak bertanya 'Mengapa kita ada?'",
       "a": "Untuk bersenang-senang!",
-      "b": "Untuk membuat sesuatu dari diri kita",
+      "b": "Untuk menciptakan sesuatu sendiri",
       "c": "Untuk belajar dan mencintai",
       "d": "Itulah misteri yang indah, bukan?"
     },
@@ -50,9 +50,9 @@
       "d": "Peradaban kuno — kebijaksanaan abadi"
     },
     "q6": {
-      "text": "Bagaimana perasaanmu tentang kematian?",
+      "text": "Apa pendapatmu tentang kematian?",
       "a": "Aku tidak memikirkannya",
-      "b": "Itu memotivasiku untuk mencapai lebih",
+      "b": "Itu memotivasiku untuk mencapai lebih banyak",
       "c": "Itu transisi alami",
       "d": "Rasanya seperti pulang ke rumah"
     },
@@ -73,29 +73,29 @@
     "q9": {
       "text": "Akhir pekan idealmu seperti...",
       "a": "Pesta, petualangan, rencana spontan",
-      "b": "Produktif — tujuan, gym, networking",
-      "c": "Waktu berkualitas dengan teman dekat, refleksi",
-      "d": "Kesendirian di alam, meditasi, memandang bintang"
+      "b": "Produktif: target, olahraga, bertemu kenalan",
+      "c": "Waktu berkualitas dengan teman dekat, merenung",
+      "d": "Menyendiri di alam, meditasi, memandang bintang"
     },
     "q10": {
-      "text": "Bagaimana perasaanmu tentang aturan dan otoritas?",
+      "text": "Apa pendapatmu tentang aturan dan otoritas?",
       "a": "Aturan membosankan, aku lakukan sesukaku",
       "b": "Aturan menciptakan ketertiban dan kesuksesan",
-      "c": "Aku mengikuti kompas moral sendiri",
-      "d": "Aturan adalah konstruksi manusia; kebenaran ada di dalam"
+      "c": "Aku mengikuti kompas moralku sendiri",
+      "d": "Aturan itu buatan manusia; kebenaran ada di dalam diri"
     },
     "q11": {
-      "text": "Kamu bermimpi jelas. Kamu berpikir...",
+      "text": "Kamu baru saja bermimpi sangat jelas. Yang terlintas di pikiranmu...",
       "a": "Aneh! Lanjutkan saja",
-      "b": "Apa artinya untuk tujuanku?",
+      "b": "Apa artinya untuk tujuanku, ya?",
       "c": "Ini menunjukkan sesuatu tentang dunia batinku",
       "d": "Jiwaku mengingat kehidupan lain"
     },
     "q12": {
       "text": "Bagaimana hubunganmu dengan waktu?",
-      "a": "YOLO — hidup untuk saat ini",
+      "a": "YOLO, nikmati saat ini",
       "b": "Waktu adalah uang — gunakan dengan bijak",
-      "c": "Waktu itu siklis — apa yang pergi akan kembali",
+      "c": "Waktu itu berputar, apa yang ditanam, itu yang dituai",
       "d": "Waktu adalah ilusi — semua momen ada sekaligus"
     }
   },
@@ -141,7 +141,7 @@
     "copied": "Tersalin!"
   },
   "nav": {
-    "back": "DopaBrain Beranda"
+    "back": "Beranda DopaBrain"
   },
   "about": {
     "toggle": "Tentang Tes Usia Jiwa",
@@ -157,8 +157,8 @@
     "faq2A": "A: Kami menjumlahkan poin setiap jawaban, dari 1 sampai 4. Totalnya antara 12 dan 48, dan angka itu menentukan jiwa serta usianya. Teksnya bergantung pada berapa banyak jawaban dari tiap jenis dan jawaban mana yang kamu pilih.",
     "faq3Q": "Q: Apakah usia jiwa berkaitan dengan usia fisik atau IQ?",
     "faq3A": "A: Tidak. Ini usia dalam cerita, hasil menjumlahkan poin jawabanmu. Kalau lain hari jawabanmu berbeda, usianya juga berubah.",
-    "faq4Q": "Q: Apakah jawaban saya disimpan di server?",
-    "faq4A": "A: Tidak pernah. Seluruh pemrosesan dilakukan secara lokal dan privat di perambanmu.",
+    "faq4Q": "Q: Apakah jawabanku disimpan di server?",
+    "faq4A": "A: Tidak. Poin hanya dijumlahkan di peramban yang kamu pakai. Jawaban dan hasilmu tidak dikirim ke server.",
     "reviewDate": "Terakhir diperbarui: Desember 2026",
     "reviewTeam": "Redaksi DopaBrain"
   },
@@ -174,7 +174,7 @@
   },
   "v2": {
     "back": "Pertanyaan sebelumnya",
-    "seen": "Yang mungkin dilihat jiwa seusia ini",
+    "seen": "Pemandangan yang mungkin pernah dilihat jiwa seusia ini",
     "ago": "sekitar {n} tahun lalu",
     "try": "Coba minggu ini",
     "pair": "Bandingkan dengan teman",
@@ -216,15 +216,15 @@
       },
       "animal": {
         "name": "Tes Kepribadian Hewan",
-        "line": "Temukan hewan batin Anda"
+        "line": "Temukan hewan di dalam dirimu"
       },
       "future": {
         "name": "10 Tahun Kemudian",
-        "line": "Temukan diri masa depan Anda"
+        "line": "Temukan dirimu di masa depan"
       },
       "zodiac": {
         "name": "Kecocokan Zodiak",
-        "line": "Periksa kecocokan zodiak Anda"
+        "line": "Cek kecocokan zodiakmu"
       }
     }
   },
@@ -334,7 +334,7 @@
       },
       "q4": {
         "a": "Anak itu langsung tertawa. Pertanyaan sulit kamu ubah jadi permainan.",
-        "b": "Kamu memberi tugas kepada keberadaan. Jawaban ini lebih percaya makna yang dibuat sendiri daripada yang diberikan.",
+        "b": "Kamu memberi tugas pada keberadaan itu sendiri. Jawaban ini lebih percaya makna yang dibuat sendiri daripada yang diberikan.",
         "c": "Dengan dua kata, kamu memberi anak itu PR dan hadiah. Saat memikirkannya, kamu membayangkan lebih dari satu orang.",
         "d": "Kamu mengembalikan tanda tanya. Bagi jawaban ini, tidak tahu pun tidak apa-apa."
       },
@@ -359,7 +359,7 @@
       "q8": {
         "a": "Kamu ingat tawanya sebelum namanya. Ujian pertama: bisa main bareng atau tidak.",
         "b": "Kamu membaca petunjuk luar dulu, seperti pakaian dan jabatan. Pilihan yang jujur, jadi si kucing mengangguk.",
-        "c": "Kamu mengukur kehangatan orangnya, bukan cuma kata-katanya. Di sini tulus yang kikuk menang atas sopan yang licin.",
+        "c": "Kamu mengukur kehangatan orangnya, bukan cuma kata-katanya. Di sini ketulusan yang kikuk menang atas keramahan yang dibuat-buat.",
         "d": "Kamu melihat mata sebelum mendengar kata. Kepada kucing, berkediplah pelan, dan itu sudah salam."
       },
       "q9": {
@@ -384,7 +384,7 @@
         "a": "Kamu memakai momen sekarang, bukan menyimpannya. Aku juga belum pernah menyisakan camilan untuk besok.",
         "b": "Kamu melihat waktu seperti melihat dompet. Teman yang terlambat mendapat tagihan diam-diam.",
         "c": "Menurutmu, yang kamu lakukan hari ini suatu saat kembali. Jadi kebaikan kecil pun mungkin tidak kamu lewatkan.",
-        "d": "Kamu menurunkan jam dari dinding. Simpan saja jam janji dengan teman, mereka akan berterima kasih."
+        "d": "Kamu menurunkan jam dari dinding. Cukup ingat jam janji dengan teman, dan mereka akan berterima kasih."
       }
     }
   }
