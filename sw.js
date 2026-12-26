@@ -1,4 +1,4 @@
-const CACHE_NAME = 'soul-age-v16-copy';
+const CACHE_NAME = 'soul-age-v17-tap';
 const urlsToCache = [
   './',
   './index.html',
